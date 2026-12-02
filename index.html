@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lazy Student — ingilis dili dərsliyi</title>
+<meta name="description" content="A1-dən B2-yə qədər dörd səviyyə: 64 dərs, 1720 interaktiv tapşırıq. Azərbaycan dilində izahla.">
+<meta property="og:title" content="Lazy Student — ingilis dili dərsliyi">
+<meta property="og:description" content="A1-dən B2-yə dörd səviyyə, 64 dərs, 1720 interaktiv tapşırıq.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316325C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FFC72C' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{
+  --page:#0E2446; --panel:#16325C; --raised:#1E3F6E; --deep:#0A1B35;
+  --fg:#EDF3FC; --muted:#A8BCD8; --faint:#7D93B4;
+  --line:rgba(237,243,252,.16); --line2:rgba(237,243,252,.08);
+  --y:#FFC72C; --g:#35BA73; --bl:#67A8E8;
+  --ink:#0C1C36; --sh:none;
+  color-scheme:dark;
+  --d:"Fraunces",Georgia,serif;
+  --b:"Inter",system-ui,-apple-system,sans-serif;
+  --m:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){ :root:not([data-theme="dark"]){
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --deep:#102847;
+  --fg:#1A1815; --muted:#58524A; --faint:#8A8274;
+  --line:rgba(26,24,21,.16); --line2:rgba(26,24,21,.07);
+  --sh:0 1px 2px rgba(10,20,40,.07),0 16px 38px -22px rgba(10,20,40,.40);
+  color-scheme:light;
+}}
+:root[data-theme="light"]{
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --deep:#102847;
+  --fg:#1A1815; --muted:#58524A; --faint:#8A8274;
+  --line:rgba(26,24,21,.16); --line2:rgba(26,24,21,.07);
+  --sh:0 1px 2px rgba(10,20,40,.07),0 16px 38px -22px rgba(10,20,40,.40);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--fg);font-family:var(--b);
+  font-size:17px;line-height:1.66;-webkit-font-smoothing:antialiased}
+img{max-width:100%}[hidden]{display:none!important}
+
+.band{padding-left:max(18px,env(safe-area-inset-left,0px));
+      padding-right:max(18px,env(safe-area-inset-right,0px))}
+.inner{max-width:760px;margin:0 auto}
+
+/* ---------- hero ---------- */
+.hero{padding-block:58px 30px}
+.hero .inner{max-width:760px}
+.rail{height:4px;border-radius:999px;margin-bottom:28px;max-width:200px;
+  background:linear-gradient(90deg,var(--y) 0 33%,var(--g) 33% 66%,var(--bl) 66% 100%)}
+.brandrow{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.brand{font-family:var(--d);font-weight:700;font-size:19px;letter-spacing:-.02em;color:#fff}
+.tag{font-family:var(--m);font-size:11.5px;font-weight:700;color:var(--ink);
+  background:var(--y);border-radius:4px;padding:2px 8px}
+h1{font-family:var(--d);font-weight:700;font-size:clamp(32px,6vw,50px);
+  line-height:1.06;letter-spacing:-.03em;margin:0 0 14px;color:#fff;text-wrap:balance}
+h1 em{font-style:normal;color:var(--y)}
+.lead{font-size:19px;color:#C4D4EA;margin:0 0 26px;max-width:58ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:9px;padding:9px 15px}
+.stat b{font-family:var(--m);font-size:17px;color:var(--y);display:block;line-height:1.2}
+.stat span{font-size:12.5px;color:#A8BCD8}
+
+/* ---------- səviyyə kartları ---------- */
+.levels{padding-block:16px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
+a.card{display:block;text-decoration:none;color:var(--fg);background:var(--panel);
+  border-radius:14px;padding:26px 26px 22px;box-shadow:var(--sh);
+  border:1px solid var(--line2);transition:transform .12s ease,box-shadow .12s ease}
+a.card:hover{transform:translateY(-2px)}
+a.card:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.card .top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.card .lv{font-family:var(--m);font-size:13px;font-weight:700;color:var(--aink,#0C1C36);
+  background:var(--acc);border-radius:6px;padding:3px 11px}
+.card .who{font-size:13px;color:var(--faint)}
+.card h2{font-family:var(--d);font-weight:600;font-size:23px;line-height:1.2;
+  letter-spacing:-.02em;margin:0 0 9px;color:var(--act)}
+.card p{margin:0 0 16px;font-size:15.5px;color:var(--muted)}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--m);font-size:12px;
+  color:var(--faint);border-top:1px solid var(--line);padding-top:13px}
+.card .meta b{color:var(--act)}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+  font-weight:700;font-size:14.5px;color:var(--act)}
+
+.c1{--acc:#FFC72C;--act:light-dark(#8A6600,#FFD35C);--aink:#0C1C36}
+.c2{--acc:#35BA73;--act:light-dark(#1C7A47,#6FD49A);--aink:#062510}
+.c3{--acc:#67A8E8;--act:light-dark(#1B5FA8,#8CBCF0);--aink:#0A1A2E}
+.c4{--acc:#C9A227;--act:light-dark(#7A5E0A,#E6C661);--aink:#0C1C36}
+
+/* ---------- necə işləyir ---------- */
+.how{padding-block:40px}
+.how .inner{background:var(--panel);border-radius:14px;padding:30px 30px 26px;
+  box-shadow:var(--sh);border:1px solid var(--line2)}
+.how h3{font-family:var(--m);font-size:11px;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--faint);margin:0 0 16px;
+  display:flex;align-items:center;gap:9px}
+.how h3::before{content:"";width:14px;height:2px;border-radius:2px;background:var(--y);flex:none}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.step{min-width:0}
+.step b{display:block;font-family:var(--m);font-size:12px;color:var(--y);margin-bottom:5px}
+.step span{font-size:15px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:18px;
+  border-top:1px solid var(--line)}
+.chip{font-family:var(--m);font-size:11.5px;font-weight:700;border-radius:4px;padding:5px 12px}
+.chip.s{background:rgba(103,168,232,.16);color:light-dark(#1B5FA8,#8CBCF0);border:1px solid #67A8E8}
+.chip.v{background:#FFC72C;color:#0C1C36}
+.chip.c{background:rgba(53,186,115,.16);color:light-dark(#1C7A47,#6FD49A);border:1px solid #35BA73}
+
+/* ---------- alt ---------- */
+.foot{padding-block:26px 70px;color:#A8BCD8;font-size:14.5px}
+.foot .inner{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
+.foot b{color:#fff}
+.foot a{color:var(--y)}
+
+@media (max-width:760px){
+  .hero{padding-block:38px 22px}
+  .grid{grid-template-columns:1fr}
+  a.card{padding:22px 20px 18px}
+  .how .inner{padding:24px 20px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero band"><div class="inner">
+  <div class="rail"></div>
+  <div class="brandrow"><span class="brand">Lazy Student</span><span class="tag">ingilis dili</span></div>
+  <h1>Sıfırdan <em>B2-yə</em> qədər<br>bir yerdə</h1>
+  <p class="lead">Dörd səviyyə, 64 dərs. Hər qayda azərbaycanca izah olunur —
+  nəyin niyə belə olduğu, bizim ən çox etdiyimiz səhvlər və onların səbəbi.
+  Tapşırıqlar səhifənin özündə yoxlanılır.</p>
+  <div class="stats">
+    <span class="stat"><b>4</b><span>səviyyə</span></span>
+    <span class="stat"><b>64</b><span>dərs</span></span>
+    <span class="stat"><b>16</b><span>təkrar bloku</span></span>
+    <span class="stat"><b>1720</b><span>tapşırıq</span></span>
+  </div>
+</div></header>
+
+<main class="levels band"><div class="inner">
+  <div class="grid">
+
+    <a class="card c1" href="a1.html">
+      <div class="top"><span class="lv">A1</span><span class="who">heç nə bilməyənlər üçün</span></div>
+      <h2>Başlanğıc</h2>
+      <p>«Mən müəlliməm» cümləsindən başlayır. to be, there is/are, indiki zamanlar,
+      artikllər, cəm formaları, əvəzliklər, can, ön sözlər, əmr forması.</p>
+      <div class="meta"><b>16 dərs</b> · <b>465 tapşırıq</b> · 4 təkrar bloku</div>
+      <span class="go">Başla →</span>
+    </a>
+
+    <a class="card c2" href="a2.html">
+      <div class="top"><span class="lv">A2</span><span class="who">əsasları bilənlər üçün</span></div>
+      <h2>Elementar</h2>
+      <p>Keçmiş və gələcək zamanlar, Present Perfect, müqayisə dərəcələri,
+      should / must / have to, şərt cümlələri, bağlayıcılar, who / which / that.</p>
+      <div class="meta"><b>16 dərs</b> · <b>454 tapşırıq</b> · 4 təkrar bloku</div>
+      <span class="go">Davam et →</span>
+    </a>
+
+    <a class="card c3" href="b1.html">
+      <div class="top"><span class="lv">B1</span><span class="who">danışmağa keçənlər üçün</span></div>
+      <h2>Orta</h2>
+      <p>Past Perfect, üç şərt cümləsi, passiv quruluş, dolayı nitq,
+      ehtimal modalları, relative clauses, phrasal verbs, söz düzəltmə.</p>
+      <div class="meta"><b>16 dərs</b> · <b>402 tapşırıq</b> · 4 təkrar bloku</div>
+      <span class="go">Dərinləş →</span>
+    </a>
+
+    <a class="card c4" href="b2.html">
+      <div class="top"><span class="lv">B2</span><span class="who">incəlikləri öyrənənlər üçün</span></div>
+      <h2>Yuxarı-orta</h2>
+      <p>Mixed conditionals, inversiya, causative, participle clauses,
+      vurğu quruluşları, kollokasiyalar, idiomlar, rəsmi və qeyri-rəsmi üslub.</p>
+      <div class="meta"><b>16 dərs</b> · <b>399 tapşırıq</b> · 4 təkrar bloku</div>
+      <span class="go">Tamamla →</span>
+    </a>
+
+  </div></div>
+</main>
+
+<section class="how band"><div class="inner">
+  <h3>Dərslik necə qurulub</h3>
+  <div class="steps">
+    <div class="step"><b>01 · QAYDA</b><span>Qayda qutusu və cümlə blokları —
+      hansı hissənin nə işi gördüyü rənglə göstərilir.</span></div>
+    <div class="step"><b>02 · NÜMUNƏ</b><span>Altı cümlə, hər birinin azərbaycanca
+      qarşılığı ilə. Quru qayda deyil, işlək nümunə.</span></div>
+    <div class="step"><b>03 · SƏHVLƏR</b><span>Azərbaycan dilindən tərcümə edəndə
+      etdiyimiz dörd tipik səhv və hər birinin səbəbi.</span></div>
+    <div class="step"><b>04 · TAPŞIRIQ</b><span>24 sual: boşluq doldurma, variant seçmə,
+      tərcümə və söz kartlarından cümlə qurma.</span></div>
+  </div>
+  <div class="legend">
+    <span class="chip s">KİM</span>
+    <span class="chip v">FEL</span>
+    <span class="chip c">NƏ / HARADA</span>
+    <span style="font-size:14px;color:var(--faint);align-self:center">
+      — bu üç rəng bütün kitab boyu eyni mənanı daşıyır</span>
+  </div>
+</div></section>
+
+<footer class="foot band"><div class="inner">
+  <p style="margin:0 0 10px"><b>Lazy Student</b> — ingilis dili, azərbaycanca izahla.</p>
+  <p style="margin:0;color:#8FA6C6;font-size:13.5px">Dərsliklər cihazınızda işləyir,
+  qeydiyyat tələb olunmur. Tapşırıqların nəticəsi yalnız sizin brauzerinizdə saxlanılır.</p>
+</div></footer>
+
+</body>
+</html>
