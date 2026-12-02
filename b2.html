@@ -304,6 +304,20 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
   .bub{max-width:93%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- səsləndirmə ---------- */
+.say{display:none}
+.tts .say{display:inline-flex;align-items:center;justify-content:center;
+  width:19px;height:19px;margin-left:7px;vertical-align:-4px;flex:none;
+  border:0;border-radius:50%;padding:0;cursor:pointer;background:transparent;
+  color:var(--acc);opacity:.78;transition:opacity .14s,background .14s,transform .14s}
+.tts .say svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+.tts .say:hover{opacity:1;background:rgba(127,127,127,.16)}
+.tts .say.on{opacity:1;background:rgba(127,127,127,.22);transform:scale(1.12)}
+.tts .say:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.tts .ex .en,.tts .bub .en{text-wrap:pretty}
+@media print{.say{display:none!important}}
 </style>
 
 <div class="wrap">
@@ -367,18 +381,18 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <h3>Qayda</h3>
       <div class="rule">
         <div class="forms">
-          <span class="p">davam edəcək</span><span class="v">will be working</span><span class="a">işləyir olacağam</span>
+          <span class="p">davam edəcək</span><span class="v">will be working</span><span class="a">işləyəcəyəm (işləməkdə olacağam)</span>
           <span class="p">bitmiş olacaq</span><span class="v">will have finished</span><span class="a">bitirmiş olacağam</span>
-          <span class="p">müddət + bitmiş</span><span class="v">will have been working</span><span class="a">işləyirəm olacaq</span>
+          <span class="p">müddət + bitmiş</span><span class="v">will have been working</span><span class="a">işləməyimin on ili tamam olacaq</span>
         </div>
       </div>
 
       <h3>İkisinin fərqi</h3>
       <div class="grid3">
         <div class="cell"><div class="h">Future Continuous</div><div class="m">
-          At six I <b>will be working</b>.<br><span style="color:var(--faint);font-family:var(--b);font-size:13px">Altıda iş gedəcək.</span></div></div>
+          At six I <b>will be working</b>.<br><span style="color:var(--faint);font-family:var(--b);font-size:13px">Altıda işləyəcəyəm (işləməkdə olacağam).</span></div></div>
         <div class="cell"><div class="h">Future Perfect</div><div class="m">
-          By six I <b>will have finished</b>.<br><span style="color:var(--faint);font-family:var(--b);font-size:13px">Altıya qədər bitəcək.</span></div></div>
+          By six I <b>will have finished</b>.<br><span style="color:var(--faint);font-family:var(--b);font-size:13px">Altıya qədər bitirmiş olacağam.</span></div></div>
       </div>
       <p>Ayırd etmək üçün ön sözə baxın: <b>at</b> — həmin an davam edir,
       <b>by</b> — həmin ana qədər bitir. B1-in 14-cü dərsindəki
@@ -386,11 +400,11 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
 
       <h3>Nümunələr</h3>
       <div class="ex">
-        <div class="row"><span class="en">At ten tomorrow I <b>will be flying</b> to Istanbul.</span><span class="az">Sabah onda İstanbula uçuram olacağam.</span></div>
+        <div class="row"><span class="en">At ten tomorrow I <b>will be flying</b> to Istanbul.</span><span class="az">Sabah saat onda İstanbula uçacağam (uçmaqda olacağam).</span></div>
         <div class="row"><span class="en">By Friday we <b>will have completed</b> the project.</span><span class="az">Cüməyə qədər layihəni bitirmiş olacağıq.</span></div>
-        <div class="row"><span class="en">Don't call at eight — I <b>will be driving</b>.</span><span class="az">Səkkizdə zəng etmə, maşın sürürəm olacağam.</span></div>
-        <div class="row"><span class="en">By 2030 he <b>will have worked</b> here for twenty years.</span><span class="az">2030-a qədər burada iyirmi il işləmiş olacaq.</span></div>
-        <div class="row"><span class="en">This time next week I <b>will be lying</b> on a beach.</span><span class="az">Gələn həftə bu vaxt çimərlikdə uzanıram olacağam.</span></div>
+        <div class="row"><span class="en">Don't call at eight — I <b>will be driving</b>.</span><span class="az">Səkkizdə zəng etmə, maşın sürəcəyəm (sürməkdə olacağam).</span></div>
+        <div class="row"><span class="en">By 2030 he <b>will have worked</b> here for twenty years.</span><span class="az">2030-cu ilə qədər burada iyirmi il işləmiş olacaq.</span></div>
+        <div class="row"><span class="en">This time next week I <b>will be lying</b> on a beach.</span><span class="az">Gələn həftə bu vaxt çimərlikdə uzanacağam (uzanmaqda olacağam).</span></div>
         <div class="row"><span class="en">She <b>won't have finished</b> by then.</span><span class="az">O vaxta qədər bitirməmiş olacaq.</span></div>
       </div>
 
@@ -399,7 +413,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       «Will you...?» xahiş kimi səslənir, «Will you be...?» isə sadəcə məlumat soruşur.</p>
       <div class="ex">
         <div class="row"><span class="en"><b>Will you be using</b> the car tonight?</span><span class="az">Bu gecə maşından istifadə edəcəksən? (sadəcə soruşuram)</span></div>
-        <div class="row"><span class="en"><b>Will you use</b> the car tonight?</span><span class="az">Maşını işlət. (xahiş kimi səslənir)</span></div>
+        <div class="row"><span class="en"><b>Will you use</b> the car tonight?</span><span class="az">Bu gecə maşını işlədəcəksən? (xahiş kimi səslənir)</span></div>
       </div>
 
       <h3>Ən çox edilən səhvlər</h3>
@@ -445,7 +459,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
         <div class="bub a"><div class="en">Will the report be ready by Friday?</div><div class="az">Hesabat cüməyə hazır olacaq?</div></div>
         <div class="bub b"><div class="en">Yes, we'll have finished it by Thursday evening.</div><div class="az">Bəli, cümə axşamı bitirmiş olacağıq.</div></div>
         <div class="bub a"><div class="en">Can I call you at nine tomorrow?</div><div class="az">Sabah doqquzda zəng edə bilərəm?</div></div>
-        <div class="bub b"><div class="en">I'll be travelling then. Try after eleven.</div><div class="az">O vaxt yolda olacağam. On birdən sonra yoxla.</div></div>
+        <div class="bub b"><div class="en">I'll be travelling then. Try after eleven.</div><div class="az">O vaxt yolda olacağam. On birdən sonra zəng et.</div></div>
       </div>
 
       <div class="task">
@@ -471,7 +485,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <div class="rule">
         <div class="forms">
           <span class="p">keçmiş → indiki</span><span class="v">If I had ... , I would ...</span><span class="a">etsəydim, indi ...olardı</span>
-          <span class="p">indiki → keçmiş</span><span class="v">If I were ... , I would have ...</span><span class="a">olsaydım, o vaxt ...edərdim</span>
+          <span class="p">indiki → keçmiş</span><span class="v">If I were ... , I would have ...</span><span class="a">olsaydım, o vaxt ...etmiş olardım</span>
         </div>
       </div>
 
@@ -491,8 +505,8 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <div class="ex">
         <div class="row"><span class="en">If I <b>had taken</b> that job, I <b>would be</b> in Baku now.</span><span class="az">O işi qəbul etsəydim, indi Bakıda olardım.</span></div>
         <div class="row"><span class="en">If she <b>had saved</b> money, she <b>wouldn't be</b> in debt.</span><span class="az">Pul yığsaydı, indi borcda olmazdı.</span></div>
-        <div class="row"><span class="en">If he <b>weren't</b> so shy, he <b>would have asked</b> her.</span><span class="az">Bu qədər utancaq olmasaydı, ondan soruşardı.</span></div>
-        <div class="row"><span class="en">If I <b>spoke</b> German, I <b>would have got</b> that job.</span><span class="az">Almanca bilsəydim, o işi alardım.</span></div>
+        <div class="row"><span class="en">If he <b>weren't</b> so shy, he <b>would have asked</b> her.</span><span class="az">Bu qədər utancaq olmasaydı, ondan soruşmuş olardı.</span></div>
+        <div class="row"><span class="en">If I <b>spoke</b> German, I <b>would have got</b> that job.</span><span class="az">Almanca bilsəydim, o işi almış olardım.</span></div>
         <div class="row"><span class="en">If we <b>had left</b> earlier, we <b>would be</b> there already.</span><span class="az">Tez çıxsaydıq, indi orada olardıq.</span></div>
         <div class="row"><span class="en">If I <b>didn't have</b> a meeting, I <b>would have come</b>.</span><span class="az">İclasım olmasaydı, gələrdim.</span></div>
       </div>
@@ -539,7 +553,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
         <div class="bub a"><div class="en">Do you regret not taking that job?</div><div class="az">O işi qəbul etmədiyinə peşmansan?</div></div>
         <div class="bub b"><div class="en">Sometimes. If I had taken it, I would be in Baku now.</div><div class="az">Bəzən. Qəbul etsəydim, indi Bakıda olardım.</div></div>
         <div class="bub a"><div class="en">You could still apply again.</div><div class="az">Yenidən müraciət edə bilərsən.</div></div>
-        <div class="bub b"><div class="en">If I weren't so busy, I would have applied already.</div><div class="az">Bu qədər məşğul olmasaydım, artıq müraciət etmişdim.</div></div>
+        <div class="bub b"><div class="en">If I weren't so busy, I would have applied already.</div><div class="az">Bu qədər məşğul olmasaydım, artıq müraciət etmiş olardım.</div></div>
       </div>
 
       <div class="task">
@@ -585,7 +599,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <div class="ex">
         <div class="row"><span class="en"><b>Never have I seen</b> such a thing.</span><span class="az">Belə bir şeyi heç vaxt görməmişəm.</span></div>
         <div class="row"><span class="en"><b>Rarely does he</b> arrive on time.</span><span class="az">O, nadir hallarda vaxtında gəlir.</span></div>
-        <div class="row"><span class="en"><b>Not only did she</b> call, but she also came.</span><span class="az">O, təkcə zəng etmədi, həm də gəldi.</span></div>
+        <div class="row"><span class="en"><b>Not only did she</b> call, but she also came.</span><span class="az">O, təkcə zəng etməklə qalmadı, həm də gəldi.</span></div>
         <div class="row"><span class="en"><b>No sooner had I</b> left than it started to rain.</span><span class="az">Çıxan kimi yağış başladı.</span></div>
         <div class="row"><span class="en"><b>Little did we know</b> what would happen.</span><span class="az">Nə olacağını heç ağlımıza gətirmirdik.</span></div>
         <div class="row"><span class="en"><b>Only after the meeting did I</b> understand.</span><span class="az">Yalnız iclasdan sonra başa düşdüm.</span></div>
@@ -640,7 +654,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <h3>Qısa dialoq</h3>
       <div class="dlg">
         <div class="bub a"><div class="en">How was the presentation?</div><div class="az">Təqdimat necə keçdi?</div></div>
-        <div class="bub b"><div class="en">Not only did it go well, but we also got the contract.</div><div class="az">Təkcə yaxşı keçmədi, həm də müqaviləni aldıq.</div></div>
+        <div class="bub b"><div class="en">Not only did it go well, but we also got the contract.</div><div class="az">Təkcə yaxşı keçməklə qalmadı, həm də müqaviləni aldıq.</div></div>
         <div class="bub a"><div class="en">That's impressive.</div><div class="az">Təsir edicidir.</div></div>
         <div class="bub b"><div class="en">Rarely do we close a deal so quickly.</div><div class="az">Nadir hallarda bu qədər tez razılaşma bağlayırıq.</div></div>
       </div>
@@ -919,7 +933,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
         <div class="row"><span class="en">He <b>admits stealing</b> the money.</span><span class="az">Pulu oğurladığını etiraf edir. (ümumi)</span></div>
         <div class="row"><span class="en">He <b>admits having stolen</b> the money.</span><span class="az">Oğurlamış olduğunu etiraf edir. (əvvəl olub, vurğulu)</span></div>
         <div class="row"><span class="en">She seems <b>to be</b> tired.</span><span class="az">Yorğun görünür. (indi)</span></div>
-        <div class="row"><span class="en">She seems <b>to have been</b> tired.</span><span class="az">Yorğun olduğu görünür. (o vaxt)</span></div>
+        <div class="row"><span class="en">She seems <b>to have been</b> tired.</span><span class="az">Görünür, o vaxt yorğun olub.</span></div>
       </div>
 
       <h3>Ən çox işlənən yerlər</h3>
@@ -935,7 +949,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
       <h3>Nümunələr</h3>
       <div class="ex">
         <div class="row"><span class="en">He denies <b>having taken</b> the money.</span><span class="az">Pulu götürdüyünü inkar edir.</span></div>
-        <div class="row"><span class="en">She seems <b>to have left</b> already.</span><span class="az">Artıq getdiyi görünür.</span></div>
+        <div class="row"><span class="en">She seems <b>to have left</b> already.</span><span class="az">Görünür, artıq gedib.</span></div>
         <div class="row"><span class="en">I regret <b>not having told</b> him.</span><span class="az">Ona demədiyimə peşmanam.</span></div>
         <div class="row"><span class="en">He is thought <b>to have been</b> abroad.</span><span class="az">Xaricdə olduğu düşünülür.</span></div>
         <div class="row"><span class="en">After <b>having checked</b> everything, we left.</span><span class="az">Hər şeyi yoxladıqdan sonra çıxdıq.</span></div>
@@ -988,7 +1002,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
         <div class="bub a"><div class="en">Did he explain the delay?</div><div class="az">Gecikməni izah etdi?</div></div>
         <div class="bub b"><div class="en">He admitted having forgotten the deadline.</div><div class="az">Son müddəti unutduğunu etiraf etdi.</div></div>
         <div class="bub a"><div class="en">And the missing file?</div><div class="az">İtkin fayl?</div></div>
-        <div class="bub b"><div class="en">He denies having deleted it. It seems to have been moved.</div><div class="az">Sildiyini inkar edir. Yerinin dəyişdirildiyi görünür.</div></div>
+        <div class="bub b"><div class="en">He denies having deleted it. It seems to have been moved.</div><div class="az">Sildiyini inkar edir. Görünür, yeri dəyişdirilib.</div></div>
       </div>
 
       <div class="task">
@@ -1632,7 +1646,7 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
         <div class="bub a"><div class="en">Who is the person I should contact?</div><div class="az">Əlaqə saxlamalı olduğum şəxs kimdir?</div></div>
         <div class="bub b"><div class="en">The manager to whom I sent the report.</div><div class="az">Hesabatı göndərdiyim menecer.</div></div>
         <div class="bub a"><div class="en">And the project you mentioned?</div><div class="az">Bəs dediyin layihə?</div></div>
-        <div class="bub b"><div class="en">We had three, two of which were cancelled.</div><div class="az">Üçü var idi, ikisi ləğv olundu.</div></div>
+        <div class="bub b"><div class="en">We had three, two of which were cancelled.</div><div class="az">Üç layihəmiz var idi, ikisi ləğv olundu.</div></div>
       </div>
 
       <div class="task">
@@ -2126,19 +2140,19 @@ input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
 /* ---------- tapşırıq bankı ---------- */
 const TASKS = {
  t1:[
-  {k:'fill', q:'At ten tomorrow I will ___ flying to Istanbul.', az:'Sabah onda İstanbula uçuram olacağam.',
+  {k:'fill', q:'At ten tomorrow I will ___ flying to Istanbul.', az:'Sabah saat onda İstanbula uçacağam (uçmaqda olacağam).',
    a:['be'], why:'Future Continuous: will be + -ing.'},
   {k:'fill', q:'By Friday we will have ___ the project.', az:'Cüməyə qədər layihəni bitirmiş olacağıq. (complete)',
    a:['completed'], why:'will have + 3-cü forma.'},
-  {k:'fill', q:'Don’t call at eight — I will be ___.', az:'Səkkizdə zəng etmə, maşın sürürəm olacağam. (drive)',
+  {k:'fill', q:'Don’t call at eight — I will be ___.', az:'Səkkizdə zəng etmə, maşın sürəcəyəm (sürməkdə olacağam). (drive)',
    a:['driving'], why:'will be + -ing.'},
-  {k:'fill', q:'By 2030 he will have ___ here for twenty years.', az:'2030-a qədər burada iyirmi il işləmiş olacaq. (work)',
+  {k:'fill', q:'By 2030 he will have ___ here for twenty years.', az:'2030-cu ilə qədər burada iyirmi il işləmiş olacaq. (work)',
    a:['worked'], why:'will have + worked.'},
   {k:'fill', q:'She ___ have finished by then.', az:'O vaxta qədər bitirməmiş olacaq.',
    a:["won't",'will not'], why:'İnkar: won’t have + 3-cü forma.'},
   {k:'fill', q:'By the time you ___, I will have left.', az:'Sən çatana kimi mən getmiş olacağam. (arrive)',
    a:['arrive'], why:'Zaman bağlayıcısından sonra indiki zaman.'},
-  {k:'fill', q:'This time next week I will be ___ on a beach.', az:'Gələn həftə bu vaxt çimərlikdə uzanıram olacağam. (lie)',
+  {k:'fill', q:'This time next week I will be ___ on a beach.', az:'Gələn həftə bu vaxt çimərlikdə uzanacağam (uzanmaqda olacağam). (lie)',
    a:['lying'], why:'lie → lying.'},
   {k:'fill', q:'We will have ___ the deadline by Monday.', az:'Bazar ertəsinə son müddətə çatmış olacağıq. (meet)',
    a:['met'], why:'meet → met → met.'},
@@ -2168,7 +2182,7 @@ const TASKS = {
   {k:'tr', q:'Cüməyə qədər layihəni bitirmiş olacağıq.', a:['we will have completed the project by friday',
     "we'll have completed the project by friday",'by friday we will have completed the project'],
    why:'will have + completed.'},
-  {k:'tr', q:'Səkkizdə maşın sürürəm olacağam.', a:['i will be driving at eight',
+  {k:'tr', q:'Səkkizdə maşın sürəcəyəm (sürməkdə olacağam).', a:['i will be driving at eight',
     "i'll be driving at eight",'at eight i will be driving'],
    why:'will be + driving.'},
   {k:'tr', q:'O vaxta qədər bitirməmiş olacaq.', a:["she won't have finished by then",
@@ -2179,7 +2193,7 @@ const TASKS = {
    a:['By Friday we will have completed the project'], az:'Cüməyə qədər layihəni bitirmiş olacağıq.',
    why:'by + Future Perfect.'},
   {k:'wo', w:['At ten tomorrow','I will be','flying','to Istanbul'],
-   a:['At ten tomorrow I will be flying to Istanbul'], az:'Sabah onda İstanbula uçuram olacağam.',
+   a:['At ten tomorrow I will be flying to Istanbul'], az:'Sabah saat onda İstanbula uçacağam (uçmaqda olacağam).',
    why:'at + Future Continuous.'},
   {k:'wo', w:['By the time','you arrive','I will have','left'],
    a:['By the time you arrive I will have left'], az:'Sən çatana kimi mən getmiş olacağam.',
@@ -2190,9 +2204,9 @@ const TASKS = {
    a:['would',"'d"], why:'İndiki nəticə → would + sadə fel.'},
   {k:'fill', q:'If she had saved money, she ___ be in debt.', az:'Pul yığsaydı, indi borcda olmazdı.',
    a:["wouldn't",'would not'], why:'Mənfi indiki nəticə.'},
-  {k:'fill', q:'If he ___ so shy, he would have asked her.', az:'Bu qədər utancaq olmasaydı, ondan soruşardı.',
+  {k:'fill', q:'If he ___ so shy, he would have asked her.', az:'Bu qədər utancaq olmasaydı, ondan soruşmuş olardı.',
    a:["weren't",'were not',"wasn't",'was not'], why:'Xəyali indiki şərt → keçmiş forma.'},
-  {k:'fill', q:'If I spoke German, I would ___ got that job.', az:'Almanca bilsəydim, o işi alardım.',
+  {k:'fill', q:'If I spoke German, I would ___ got that job.', az:'Almanca bilsəydim, o işi almış olardım.',
    a:['have'], why:'Keçmiş nəticə → would have + 3-cü forma.'},
   {k:'fill', q:'If we ___ left earlier, we would be there already.', az:'Tez çıxsaydıq, indi orada olardıq.',
    a:['had',"'d"], why:'Keçmiş şərt → had + 3-cü forma.'},
@@ -2236,7 +2250,7 @@ const TASKS = {
    a:['if we had left earlier we would be there now',
      "if we'd left earlier we would be there now"],
    why:'had left + would be.'},
-  {k:'tr', q:'Almanca bilsəydim, o işi alardım.',
+  {k:'tr', q:'Almanca bilsəydim, o işi almış olardım.',
    a:['if i spoke german i would have got that job',
      'if i spoke german i would have gotten that job'],
    why:'spoke + would have got.'},
@@ -2245,7 +2259,7 @@ const TASKS = {
    az:'O işi qəbul etsəydim, indi Bakıda olardım.', why:'Keçmiş şərt → indiki nəticə.'},
   {k:'wo', w:['If','he were not so shy','he would have','asked her'],
    a:['If he were not so shy he would have asked her'],
-   az:'Bu qədər utancaq olmasaydı, ondan soruşardı.', why:'İndiki şərt → keçmiş nəticə.'},
+   az:'Bu qədər utancaq olmasaydı, ondan soruşmuş olardı.', why:'İndiki şərt → keçmiş nəticə.'},
   {k:'wo', w:['If','she had saved money','she would not be','in debt'],
    a:['If she had saved money she would not be in debt'],
    az:'Pul yığsaydı, indi borcda olmazdı.', why:'had saved + would not be.'}
@@ -2255,7 +2269,7 @@ const TASKS = {
    why:'İnversiya: köməkçi fel qabağa keçir.'},
   {k:'fill', q:'Rarely ___ he arrive on time.', az:'O, nadir hallarda vaxtında gəlir.', a:['does'],
    why:'Köməkçi yoxdursa «does» əlavə olunur.'},
-  {k:'fill', q:'Not only ___ she call, but she also came.', az:'O, təkcə zəng etmədi, həm də gəldi.',
+  {k:'fill', q:'Not only ___ she call, but she also came.', az:'O, təkcə zəng etməklə qalmadı, həm də gəldi.',
    a:['did'], why:'Keçmiş → did.'},
   {k:'fill', q:'No sooner ___ I left than it started to rain.', az:'Çıxan kimi yağış başladı.',
    a:['had'], why:'No sooner + had + şəxs.'},
@@ -2294,7 +2308,7 @@ const TASKS = {
   {k:'tr', q:'O, nadir hallarda vaxtında gəlir. (inversiya ilə)',
    a:['rarely does he arrive on time','seldom does he arrive on time'],
    why:'Rarely + does + he + arrive.'},
-  {k:'tr', q:'Təkcə zəng etmədi, həm də gəldi.',
+  {k:'tr', q:'Təkcə zəng etməklə qalmadı, həm də gəldi.',
    a:['not only did she call but she also came',
      'not only did he call but he also came'],
    why:'Not only + did + şəxs.'},
@@ -2415,7 +2429,7 @@ const TASKS = {
  t6:[
   {k:'fill', q:'He denies ___ taken the money.', az:'Pulu götürdüyünü inkar edir.', a:['having'],
    why:'deny + perfect gerund.'},
-  {k:'fill', q:'She seems to ___ left already.', az:'Artıq getdiyi görünür.', a:['have'],
+  {k:'fill', q:'She seems to ___ left already.', az:'Görünür, artıq gedib.', a:['have'],
    why:'to have + 3-cü forma.'},
   {k:'fill', q:'I regret ___ having told him.', az:'Ona demədiyimə peşmanam.', a:['not'],
    why:'«not» quruluşdan əvvəl.'},
@@ -2425,7 +2439,7 @@ const TASKS = {
    a:['having'], why:'Ön sözdən sonra perfect gerund.'},
   {k:'fill', q:'They admitted ___ made a mistake.', az:'Səhv etdiklərini etiraf etdilər.',
    a:['having'], why:'admit + having + 3-cü forma.'},
-  {k:'fill', q:'He seems to have ___ abroad.', az:'Xaricə getdiyi görünür. (go)', a:['gone'],
+  {k:'fill', q:'He seems to have ___ abroad.', az:'Görünür, xaricə gedib. (go)', a:['gone'],
    why:'Üçüncü forma: gone.'},
   {k:'fill', q:'She apologised for ___ been late.', az:'Gecikdiyinə görə üzr istədi.',
    a:['having'], why:'for + having + 3-cü forma.'},
@@ -2452,7 +2466,7 @@ const TASKS = {
   {k:'tr', q:'Pulu götürdüyünü inkar edir.', a:['he denies having taken the money',
     'she denies having taken the money'],
    why:'deny + having taken.'},
-  {k:'tr', q:'Artıq getdiyi görünür.', a:['she seems to have left already',
+  {k:'tr', q:'Görünür, artıq gedib.', a:['she seems to have left already',
     'he seems to have left already'],
    why:'seem + to have left.'},
   {k:'tr', q:'Səhv etdiklərini etiraf etdilər.', a:['they admitted having made a mistake'],
@@ -2461,7 +2475,7 @@ const TASKS = {
    a:['He denies having taken the money'], az:'Pulu götürdüyünü inkar edir.',
    why:'deny + perfect gerund.'},
   {k:'wo', w:['She','seems','to have','left already'], a:['She seems to have left already'],
-   az:'Artıq getdiyi görünür.', why:'to have + 3-cü forma.'},
+   az:'Görünür, artıq gedib.', why:'to have + 3-cü forma.'},
   {k:'wo', w:['After','having checked','everything','we left'],
    a:['After having checked everything we left'], az:'Hər şeyi yoxladıqdan sonra çıxdıq.',
    why:'Ön söz + perfect gerund.'}
@@ -2645,7 +2659,7 @@ const TASKS = {
    why:'do + sadə fel — vurğu.'},
   {k:'fill', q:'She ___ call, but you were out.', az:'O, zəng etdi, amma sən yox idin.',
    a:['did'], why:'Keçmiş vurğu → did.'},
-  {k:'fill', q:'It was yesterday ___ Ali called me.', az:'Əlinin mənə zəng etdiyi dünən idi.',
+  {k:'fill', q:'It was yesterday ___ Ali called me.', az:'Əli mənə məhz dünən zəng etdi.',
    a:['that'], why:'Zaman → that.'},
   {k:'fill', q:'___ happened was a mistake.', az:'Baş verən bir səhv idi.', a:['what'],
    why:'What + fel.'},
@@ -2815,7 +2829,7 @@ const TASKS = {
    a:['meeting'], why:'suggest + -ing.'},
   {k:'fill', q:'He explained the problem ___ me.', az:'Problemi mənə izah etdi.', a:['to'],
    why:'explain + nə + to + kim.'},
-  {k:'fill', q:'She warned me ___ to touch it.', az:'Ona toxunmamağımı xəbərdar etdi.',
+  {k:'fill', q:'She warned me ___ to touch it.', az:'Ona toxunmamağımı tapşırdı.',
    a:['not'], why:'warn + şəxs + not to.'},
   {k:'mc', q:'Hansı düzgündür?',
    o:['He suggested me to go.','He suggested that I go.','He suggested me going.'], c:1,
@@ -2957,7 +2971,7 @@ const TASKS = {
    a:['postponed'], why:'put off → postpone.'},
   {k:'fill', q:'I would be ___ if you could reply.', az:'Cavab versəniz, minnətdar olaram.',
    a:['grateful'], why:'I would be grateful if.'},
-  {k:'fill', q:'With ___ to your request, we need more details.', az:'Müraciətinizlə bağlı...',
+  {k:'fill', q:'With ___ to your request, we need more details.', az:'Müraciətinizlə bağlı daha çox detal lazımdır.',
    a:['regard'], why:'with regard to.'},
   {k:'fill', q:'We ___ for the delay.', az:'Gecikməyə görə üzr istəyirik. (sorry → ?)',
    a:['apologise','apologize'], why:'sorry about → apologise for.'},
@@ -3012,7 +3026,7 @@ const TASKS = {
  r1:[
   {k:'fill', q:'By Friday we will have ___ the project.', az:'Cüməyə qədər layihəni bitirmiş olacağıq. (complete)',
    a:['completed'], why:'will have + 3-cü forma.'},
-  {k:'fill', q:'At ten tomorrow I will ___ flying to Istanbul.', az:'Sabah onda uçuram olacağam.',
+  {k:'fill', q:'At ten tomorrow I will ___ flying to Istanbul.', az:'Sabah saat onda uçacağam (uçmaqda olacağam).',
    a:['be'], why:'will be + -ing.'},
   {k:'fill', q:'If I had taken that job, I ___ be in Baku now.', az:'O işi qəbul etsəydim, indi Bakıda olardım.',
    a:['would',"'d"], why:'Mixed conditional — indiki nəticə.'},
@@ -3024,7 +3038,7 @@ const TASKS = {
    why:'It is said that.'},
   {k:'fill', q:'He is said ___ be rich.', az:'Onun varlı olduğu deyilir.', a:['to'],
    why:'is said to be.'},
-  {k:'fill', q:'If he ___ so shy, he would have asked her.', az:'Bu qədər utancaq olmasaydı, soruşardı.',
+  {k:'fill', q:'If he ___ so shy, he would have asked her.', az:'Bu qədər utancaq olmasaydı, soruşmuş olardı.',
    a:["weren't",'were not',"wasn't",'was not'], why:'İndiki şərt → keçmiş forma.'},
   {k:'mc', q:'Hansı düzgündür?',
    o:['By Friday we will complete it.','By Friday we will have completed it.',
@@ -3075,7 +3089,7 @@ const TASKS = {
    a:['painted'], why:'Causative.'},
   {k:'fill', q:'He denies ___ taken the money.', az:'Pulu götürdüyünü inkar edir.', a:['having'],
    why:'deny + perfect gerund.'},
-  {k:'fill', q:'She seems to ___ left already.', az:'Artıq getdiyi görünür.', a:['have'],
+  {k:'fill', q:'She seems to ___ left already.', az:'Görünür, artıq gedib.', a:['have'],
    why:'to have + 3-cü forma.'},
   {k:'fill', q:'My father is in ___ with flu.', az:'Atam qriplə xəstəxanadadır.', a:['hospital'],
    why:'Xəstə kimi → artiklsiz.'},
@@ -3107,7 +3121,7 @@ const TASKS = {
   {k:'tr', q:'Dünən saçımı kəsdirdim.', a:['i had my hair cut yesterday',
     'i got my hair cut yesterday'],
    why:'Causative.'},
-  {k:'tr', q:'Artıq getdiyi görünür.', a:['she seems to have left already',
+  {k:'tr', q:'Görünür, artıq gedib.', a:['she seems to have left already',
     'he seems to have left already'],
    why:'seem + to have + 3-cü forma.'},
   {k:'tr', q:'Problemi həll edə bildim.', a:['i was able to solve the problem',
@@ -3455,6 +3469,61 @@ const io = new IntersectionObserver(es => {
   });
 }, { rootMargin: '-25% 0px -65% 0px' });
 document.querySelectorAll('main section').forEach(s => io.observe(s));
+
+/* ---------- səsləndirmə (en-GB) ---------- */
+(function(){
+  if (!('speechSynthesis' in window)) return;
+  var synth = window.speechSynthesis, voice = null, armed = false;
+  var ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">' +
+    '<path d="M8.4 2.6 5 5.4H2.4v5.2H5l3.4 2.8z"/>' +
+    '<path d="M11 5.6a3.4 3.4 0 0 1 0 4.8"/><path d="M12.9 3.6a6.1 6.1 0 0 1 0 8.8"/></svg>';
+
+  function pick(){
+    var v = [];
+    try { v = synth.getVoices() || []; } catch (e) { return false; }
+    if (!v.length) return false;
+    var en = v.filter(function(x){ return /^en(-|_|$)/i.test(x.lang || ''); });
+    if (!en.length) return false;
+    voice = en.filter(function(x){ return /^en[-_]GB/i.test(x.lang); })[0] ||
+            en.filter(function(x){ return /^en[-_](AU|IE|NZ|ZA)/i.test(x.lang); })[0] ||
+            en[0];
+    return true;
+  }
+  function arm(){ if (!armed && pick()) { armed = true; document.documentElement.classList.add('tts'); } }
+
+  function deck(el){
+    var t = (el.textContent || '').replace(/→/g, '.').replace(/\s+/g, ' ').trim();
+    if (!t || el.querySelector('.say')) return;
+    var b = document.createElement('button');
+    b.className = 'say'; b.type = 'button';
+    b.setAttribute('aria-label', 'Tələffüzü dinlə'); b.title = 'Tələffüzü dinlə';
+    b.innerHTML = ICON;
+    b.setAttribute('data-say', t);
+    el.appendChild(b);
+  }
+  ['.words .w', '.ex .row .en', '.bub .en'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(deck);
+  });
+
+  document.addEventListener('click', function(ev){
+    var b = ev.target && ev.target.closest ? ev.target.closest('.say') : null;
+    if (!b) return;
+    ev.preventDefault(); ev.stopPropagation();
+    try {
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(b.getAttribute('data-say'));
+      if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = 'en-GB'; }
+      u.rate = 0.92; u.pitch = 1;
+      b.classList.add('on');
+      u.onend = u.onerror = function(){ b.classList.remove('on'); };
+      synth.speak(u);
+    } catch (e) { b.classList.remove('on'); }
+  });
+
+  arm();
+  try { synth.onvoiceschanged = arm; } catch (e) {}
+  setTimeout(arm, 400); setTimeout(arm, 1400);
+})();
 </script>
 
 </body>
