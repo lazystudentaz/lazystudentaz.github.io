@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>Lazy Student — Dinləmə</title>
+<meta name="description" content="16 dinləmə vahidi: səs, suallar, transkript və tərcümə.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316325C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FFC72C' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{
+  --page:#0E2446; --panel:#16325C; --raised:#1E3F6E; --line:rgba(255,255,255,.13);
+  --fg:#EDF3FC; --muted:#C4D4EA; --faint:#A8BCD8;
+  --y:#FFC72C; --g:#2FA866; --bl:#4A8FD8; --rd:#E06A6A; --ink:#0C1C36;
+  --d:"Fraunces",Georgia,serif; --b:"Inter","Trebuchet MS",system-ui,sans-serif;
+  --m:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --line:rgba(26,24,21,.14);
+  --fg:#1A1815; --muted:#3A342A; --faint:#6B6355; --ink:#FFFFFF; color-scheme:light;}}
+:root[data-theme="light"]{
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --line:rgba(26,24,21,.14);
+  --fg:#1A1815; --muted:#3A342A; --faint:#6B6355; --ink:#FFFFFF; color-scheme:light;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--fg);font-family:var(--b);-webkit-text-size-adjust:100%}
+.band{padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+.inner{max-width:820px;margin:0 auto}
+.hero{padding-block:44px 26px}
+.rail{width:62px;height:5px;border-radius:3px;background:var(--y);margin-bottom:19px}
+.brandrow{display:flex;align-items:baseline;gap:10px;margin-bottom:13px;flex-wrap:wrap}
+.brand{font-family:var(--d);font-weight:700;font-size:16.5px;color:#EDF3FC}
+.tagx{font-family:var(--m);font-size:10.5px;font-weight:700;letter-spacing:.17em;color:var(--y);
+  border:1px solid var(--y);border-radius:4px;padding:2px 7px}
+h1{font-family:var(--d);font-weight:700;font-size:clamp(30px,6.4vw,44px);line-height:1.06;
+  color:#EDF3FC;letter-spacing:-.025em}
+.lead{color:#C4D4EA;font-size:15.5px;line-height:1.6;margin-top:14px;max-width:620px}
+.lead b{color:var(--y);font-weight:600}
+.home{display:inline-block;margin-top:17px;font-family:var(--m);font-size:12.5px;font-weight:700;
+  letter-spacing:.1em;color:#C4D4EA;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);
+  padding-bottom:2px}
+.home:hover{color:var(--y);border-color:var(--y)}
+.tools{position:sticky;top:0;z-index:30;background:var(--page);padding-block:11px}
+.tools .inner{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.tab{font-family:var(--m);font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;
+  background:var(--raised);color:var(--muted);border:1px solid var(--line);border-radius:8px;
+  padding:9px 14px;text-transform:uppercase}
+.tab:hover{color:var(--fg)}
+.tab.on{background:var(--y);color:var(--ink);border-color:var(--y)}
+.cn{font-family:var(--m);font-size:11.5px;color:var(--faint);margin-left:auto}
+main{padding-block:8px 70px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:13px;margin-bottom:10px;
+  overflow:hidden}
+.head{display:flex;align-items:flex-start;gap:12px;padding:16px 17px;cursor:pointer;width:100%;
+  background:none;border:0;text-align:left;color:var(--fg);font-family:var(--b)}
+.head:hover{background:var(--raised)}
+.head:focus-visible{outline:2px solid var(--y);outline-offset:-2px}
+.nn{font-family:var(--m);font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--ink);
+  background:var(--y);border-radius:4px;padding:4px 7px;flex:none;margin-top:2px}
+.ht{flex:1;min-width:0}
+.ht b{display:block;font-family:var(--d);font-weight:700;font-size:18px;letter-spacing:-.015em;
+  line-height:1.25}
+.ht span{display:block;font-family:var(--m);font-size:10.5px;font-weight:700;letter-spacing:.13em;
+  color:var(--faint);text-transform:uppercase;margin-top:5px}
+.ar{flex:none;color:var(--faint);font-size:15px;margin-top:3px;transition:transform .18s}
+.item.open .ar{transform:rotate(90deg)}
+.body{padding:0 17px 18px;border-top:1px solid var(--line)}
+.body[hidden]{display:none}
+.sub{font-family:var(--m);font-size:10.5px;font-weight:700;letter-spacing:.16em;
+  color:var(--faint);text-transform:uppercase;margin:18px 0 9px}
+.sub:first-child{margin-top:16px}
+.play{display:flex;align-items:center;gap:13px;background:var(--raised);border:1px solid var(--line);
+  border-radius:12px;padding:13px;margin-top:16px}
+.play button.pb{width:48px;height:48px;flex:none;border-radius:50%;border:0;cursor:pointer;
+  background:var(--y);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.play button.pb svg{width:19px;height:19px;fill:currentColor}
+.play .t{min-width:0}
+.play .t b{display:block;font-size:14.5px;font-weight:600}
+.play .t span{display:block;font-size:12.5px;color:var(--faint);margin-top:2px}
+audio{width:100%;margin-top:11px}
+.bank{display:grid;gap:8px}
+.bk{background:var(--raised);border-radius:9px;padding:10px 13px;border-left:3px solid var(--bl)}
+.bk .e{font-family:var(--d);font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  line-height:1.45}
+.bk .a{color:var(--faint);font-size:13px;margin-top:3px;line-height:1.45}
+.q{font-size:15.5px;line-height:1.55;color:var(--fg)}
+.opts{display:grid;gap:8px;margin-top:11px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:var(--raised);border:1px solid var(--line);
+  border-radius:9px;padding:11px 13px;cursor:pointer;font-size:14.5px;line-height:1.5;color:var(--fg);
+  text-align:left;font-family:var(--b)}
+.opt:hover{border-color:var(--faint)}
+.opt.ok{border-color:var(--g);background:rgba(47,168,102,.14)}
+.opt.no{border-color:var(--rd);background:rgba(224,106,106,.12)}
+.opt .l{font-family:var(--m);font-size:11px;font-weight:700;color:var(--faint);flex:none;margin-top:2px}
+.gap{display:grid;gap:10px}
+.gi{background:var(--raised);border:1px solid var(--line);border-radius:9px;padding:11px 13px}
+.gi .qq{font-size:14.5px;line-height:1.5;margin-bottom:8px}
+.gi input{width:100%;background:var(--panel);color:var(--fg);border:1px solid var(--line);
+  border-radius:7px;padding:9px 11px;font-family:var(--b);font-size:14.5px;outline:none}
+.gi input:focus{border-color:var(--y)}
+.gi input.ok{border-color:var(--g)}
+.gi input.no{border-color:var(--rd)}
+.gi .sol{font-size:13px;color:var(--g);margin-top:6px}
+.gi .sol[hidden]{display:none}
+button.act{font-family:var(--m);font-size:12px;font-weight:700;letter-spacing:.09em;cursor:pointer;
+  background:var(--raised);color:var(--fg);border:1px solid var(--line);border-radius:9px;
+  padding:11px 16px;text-transform:uppercase}
+button.act:hover{border-color:var(--y)}
+button.act:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+button.act.main{background:var(--y);color:var(--ink);border-color:var(--y)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tr{background:var(--raised);border-left:3px solid var(--g);border-radius:0 10px 10px 0;
+  padding:14px 15px;margin-top:12px}
+.ln{display:grid;grid-template-columns:auto 1fr;gap:4px 11px;margin-bottom:11px}
+.ln:last-child{margin-bottom:0}
+.ln .sp{font-family:var(--m);font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--faint);
+  text-transform:uppercase;padding-top:4px;white-space:nowrap}
+.ln .e{font-family:var(--d);font-size:15px;line-height:1.55;display:flex;align-items:flex-start;
+  gap:8px;flex-wrap:wrap}
+.ln .a{grid-column:2;color:var(--faint);font-size:13px;line-height:1.5}
+.say{display:none}
+.tts .say{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;
+  flex:none;border:0;border-radius:50%;padding:0;cursor:pointer;background:transparent;
+  color:var(--y);opacity:.85;margin-top:2px}
+.tts .say svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+.tts .say:hover{opacity:1;background:rgba(127,127,127,.2)}
+.tts .say.on{opacity:1;background:rgba(127,127,127,.3)}
+.foot{border-top:1px solid var(--line);padding-block:24px 38px;color:var(--faint);
+  font-family:var(--m);font-size:11.5px;letter-spacing:.07em}
+</style>
+</head>
+<body>
+
+<header class="hero band"><div class="inner">
+  <div class="rail"></div>
+  <div class="brandrow"><span class="brand">Lazy Student</span><span class="tagx">DİNLƏMƏ</span></div>
+  <h1>Dinləmə</h1>
+  <p class="lead"><b>16 vahid</b> — kafedən iclasa, telefon zəngindən xəbər bülleteninə qədər.
+  Hər vahiddə iki mərhələ: əvvəl ümumi məna, sonra detallar. Transkript və azərbaycanca tərcümə
+  cavabları yoxladıqdan sonra açılır.</p>
+  <a class="home" href="index.html">← Bütün bölmələr</a>
+</div></header>
+
+<div class="tools band"><div class="inner">
+  <button class="tab on" data-f="all">Hamısı</button>
+  <button class="tab" data-f="A2">A2</button>
+  <button class="tab" data-f="B1">B1</button>
+  <button class="tab" data-f="B2">B2</button>
+  <span class="cn" id="cn"></span>
+</div></div>
+
+<main class="band"><div class="inner" id="list"></div></main>
+
+<div class="band"><div class="inner foot">Lazy Student · dinləmə modulu</div></div>
+
+<script>
+const D = [{"n":"01","t":"Kafedə sifariş","lvl":"A2","tip":"dialoq","sure":"28 san","soz":[["coffee to go","özü ilə aparmaq üçün qəhvə"],["Anything else?","Başqa bir şey?"],["That'll be…","Cəmi … olur"]],"skript":[["Assistant","Morning! What can I get you?"],["Customer","Morning. Could I have a large flat white, please?"],["Assistant","Of course. To have in or take away?"],["Customer","Take away, please."],["Assistant","Anything else? The almond croissants are fresh this morning."],["Customer","Go on then, I'll take one."],["Assistant","Lovely. That'll be seven pounds forty."],["Customer","Can I pay by card?"],["Assistant","Yes, just tap there when you're ready."],["Customer","Thanks very much."]],"terc":[["İşçi","Sabahınız xeyir! Sizə nə verə bilərəm?"],["Müştəri","Sabahınız xeyir. Bir böyük flat white ala bilərəmmi?"],["İşçi","Əlbəttə. Burada içəcəksiniz, yoxsa özünüzlə aparacaqsınız?"],["Müştəri","Özümlə aparacağam."],["İşçi","Başqa bir şey? Badamlı kruassanlar bu səhər təzədir."],["Müştəri","Yaxşı, onda bir dənə götürüm."],["İşçi","Çox gözəl. Cəmi yeddi funt qırx olur."],["Müştəri","Kartla ödəyə bilərəm?"],["İşçi","Bəli, hazır olanda ora toxundurun."],["Müştəri","Çox sağ olun."]],"umumi":{"q":"Müştəri nə edir?","o":[["a","Masa sifariş edir"],["b","İçki və yemək alıb özü ilə aparır"],["c","Səhv sifarişdən şikayət edir"]],"ok":"b"},"detal":[["Müştəri hansı içkini sifariş edir?","flat white|large flat white|böyük flat white"],["Nə əlavə olaraq götürür?","croissant|almond croissant|kruassan|badamlı kruassan"],["Cəmi nə qədər ödəyir?","7.40|7 funt 40|seven pounds forty|7,40|7.40 funt"],["Necə ödəyir?","card|kartla|kart|by card"]],"ifade":[["What can I get you?","Sizə nə verə bilərəm? — kafedə ən çox eşidiləcək ilk cümlə."],["To have in or take away?","Burada, yoxsa özünüzlə? — cavabı bir sözlə verin: «take away»."],["Go on then.","Yaxşı, onda. — təklifi yumşaq qəbul etmək üçün britaniya ifadəsi."]]},{"n":"02","t":"Yol soruşmaq","lvl":"A2","tip":"dialoq","sure":"42 san","soz":[["turn left","sola dön"],["opposite","üzbəüz"],["You can't miss it.","Səhv salmazsan."]],"skript":[["Tourist","Excuse me, could you tell me how to get to the National Museum?"],["Local","The National Museum? Yes — go straight down this road to the traffic lights."],["Tourist","Straight down, OK."],["Local","At the lights, turn left into Rashid Street. Keep going for about five minutes."],["Tourist","Five minutes walking?"],["Local","Yes, walking. The museum is on your right, opposite a small park. It's a big grey building — you can't miss it."],["Tourist","Is it open on Mondays?"],["Local","I think it's closed on Mondays, actually. Tuesday to Sunday, ten to six."],["Tourist","Thank you so much."],["Local","No problem. Enjoy your visit."]],"terc":[["Turist","Bağışlayın, Milli Muzeyə necə getmək olar, deyə bilərsinizmi?"],["Yerli sakin","Milli Muzey? Bəli — bu yolla düz işıqforlara qədər gedin."],["Turist","Düz gedim, yaxşı."],["Yerli sakin","İşıqforda sola, Rəşid küçəsinə dönün. Təxminən beş dəqiqə davam edin."],["Turist","Beş dəqiqə piyada?"],["Yerli sakin","Bəli, piyada. Muzey sağ tərəfdə, kiçik parkın üzbəüzündədir. Böyük boz binadır — səhv salmazsınız."],["Turist","Bazar ertəsi açıqdır?"],["Yerli sakin","Deyəsən, bazar ertəsi bağlıdır. Çərşənbə axşamından bazara qədər, ondan altıya."],["Turist","Çox sağ olun."],["Yerli sakin","Dəyməz. Səfəriniz xoş keçsin."]],"umumi":{"q":"Turist nəyi öyrənmək istəyir?","o":[["a","Muzeyə necə getməyi"],["b","Bilet qiymətini"],["c","Avtobus nömrəsini"]],"ok":"a"},"detal":[["İşıqforda hansı tərəfə dönməlidir?","left|sola|sol"],["Küçənin adı nədir?","rashid|rashid street|rəşid|rəşid küçəsi"],["Muzey nəyin üzbəüzündədir?","park|a small park|kiçik park|parkın"],["Muzey hansı gün bağlıdır?","monday|mondays|bazar ertəsi"]],"ifade":[["Could you tell me how to get to…?","…-a necə getmək olar? — yol soruşmağın ən nəzakətli formasıdır."],["You can't miss it.","Səhv salmazsınız. — ünvan çox görünən olanda deyilir."],["Opposite a small park.","Kiçik parkın üzbəüzündə. — «opposite» ardınca «to» gəlmir."]]},{"n":"03","t":"Mağazada dəyişdirmə","lvl":"A2","tip":"dialoq","sure":"33 san","soz":[["receipt","qəbz"],["refund","pulun qaytarılması"],["It doesn't fit.","Uyğun gəlmir, olmur."]],"skript":[["Customer","Hello. I bought this jumper here on Saturday, but it doesn't fit."],["Assistant","No problem. Have you got the receipt with you?"],["Customer","Yes, here it is."],["Assistant","Thank you. Would you like a different size, or a refund?"],["Customer","A bigger size, if you have one. This is a medium."],["Assistant","Let me check… I'm afraid we've only got small and extra large in that colour."],["Customer","Oh. What about the grey one?"],["Assistant","Grey we have in large. Would that work?"],["Customer","Yes, that's fine. Thank you."],["Assistant","Great. I'll just swap it over for you — one moment."]],"terc":[["Müştəri","Salam. Bu sviteri şənbə günü buradan almışam, amma mənə olmur."],["İşçi","Problem yoxdur. Qəbz yanınızdadır?"],["Müştəri","Bəli, buyurun."],["İşçi","Təşəkkür edirəm. Başqa ölçü istəyirsiniz, yoxsa pulun qaytarılmasını?"],["Müştəri","Daha böyük ölçü, varsa. Bu, mediumdur."],["İşçi","Baxım… Təəssüf ki, o rəngdə yalnız small və extra large var."],["Müştəri","Hmm. Boz olan necə?"],["İşçi","Bozu large ölçüdə var. Bu uyğundurmu?"],["Müştəri","Bəli, olar. Təşəkkür edirəm."],["İşçi","Əla. İndi dəyişdirim — bir dəqiqə."]],"umumi":{"q":"Müştəri nəticədə nə alır?","o":[["a","Pulunu geri alır"],["b","Eyni rəngdə böyük ölçü"],["c","Boz rəngdə böyük ölçü"]],"ok":"c"},"detal":[["Nə alıb?","jumper|a jumper|sviter"],["Nə vaxt alıb?","saturday|şənbə|on saturday"],["Hazırkı ölçüsü nədir?","medium|m"],["Nəhayət hansı rəngi götürür?","grey|boz|gray"]],"ifade":[["It doesn't fit.","Mənə olmur. — ölçü üçün «fit», zövq üçün «suit» deyilir."],["Have you got the receipt?","Qəbz yanınızdadır? — britaniya variantı; Amerikada «Do you have…»."],["I'll swap it over for you.","Sizin üçün dəyişdirim. — «swap» mübadilə etmək, danışıq dilidir."]]},{"n":"04","t":"Qəbul vaxtını dəyişmək","lvl":"A2–B1","tip":"telefon","sure":"40 san","soz":[["appointment","qəbul vaxtı"],["something's come up","bir iş çıxdı"],["Would … suit you?","… sizə uyğun gələrdimi?"]],"skript":[["Receptionist","Good morning, Riverside Dental, Emma speaking. How can I help?"],["Caller","Morning. I've got an appointment on Thursday at half past two, but something's come up at work. Could I move it?"],["Receptionist","Of course. Can I take your name, please?"],["Caller","Yes, it's Kamran Aliyev."],["Receptionist","Thank you. I can see it — Thursday the twelfth, two thirty, with Doctor Shaw. When would suit you?"],["Caller","Would Friday morning be possible?"],["Receptionist","Friday's quite full, I'm afraid. I've got nine fifteen, or ten o'clock."],["Caller","Ten o'clock is better."],["Receptionist","Lovely. So that's Friday the thirteenth at ten. You'll get a text to confirm."],["Caller","Great, thank you very much."]],"terc":[["Qəbul işçisi","Sabahınız xeyir, Riverside Dental, Emma danışır. Necə kömək edə bilərəm?"],["Zəng edən","Sabahınız xeyir. Cümə axşamı saat 14:30-a qəbulum var, amma işdə bir iş çıxdı. Onu keçirə bilərəmmi?"],["Qəbul işçisi","Əlbəttə. Adınızı ala bilərəmmi?"],["Zəng edən","Bəli, Kamran Əliyev."],["Qəbul işçisi","Təşəkkür edirəm. Görürəm — cümə axşamı, ayın 12-si, 14:30, doktor Şou ilə. Sizə nə vaxt uyğun gələrdi?"],["Zəng edən","Cümə səhəri mümkündürmü?"],["Qəbul işçisi","Təəssüf ki, cümə kifayət qədər doludur. 9:15 və ya saat 10 var."],["Zəng edən","Saat 10 daha yaxşıdır."],["Qəbul işçisi","Çox gözəl. Deməli, cümə, ayın 13-ü, saat 10. Təsdiq üçün mesaj gələcək."],["Zəng edən","Əla, çox sağ olun."]],"umumi":{"q":"Zəng edən adam nə istəyir?","o":[["a","İlk dəfə qeydiyyatdan keçmək"],["b","Qəbul vaxtını başqa günə keçirmək"],["c","Qəbulu tamamilə ləğv etmək"]],"ok":"b"},"detal":[["Əvvəlki qəbul hansı gün və saatda idi?","cümə axşamı 14:30|thursday 2.30|thursday half past two|cümə axşamı saat 14:30|cümə axşamı 2:30"],["Həkimin soyadı nədir?","shaw|dr shaw|doctor shaw"],["Cümə günü təklif olunan ikinci vaxt hansıdır?","10|10:00|ten|ten o'clock|saat 10"],["Təsdiq necə gələcək?","sms|sms ilə|mesajla|text|mesaj"]],"ifade":[["Something's come up.","Bir iş çıxdı. — səbəbi açmadan vaxtı dəyişməyin ən işlək yoludur."],["When would suit you?","Sizə nə vaxt uyğun gələrdi? — «When do you want?» kobud səslənir."],["Friday's quite full, I'm afraid.","Təəssüf ki, cümə doludur. — «I'm afraid» pis xəbəri yumşaldır."]]},{"n":"05","t":"Hava limanında qeydiyyat","lvl":"B1","tip":"dialoq","sure":"45 san","soz":[["hand luggage","əl yükü"],["excess baggage","artıq baqaj"],["boarding pass","minik talonu"]],"skript":[["Agent","Good afternoon. Passport and booking reference, please."],["Passenger","Here you are. I'm on the four forty to Istanbul."],["Agent","Thank you. Just the one bag to check in?"],["Passenger","Yes, this one."],["Agent","Let's see… I'm afraid that's twenty-six kilos. Your allowance is twenty-three."],["Passenger","Oh. How much is the excess?"],["Agent","It's fifteen euros per kilo, so forty-five. Or you could move three kilos into your hand luggage, if there's room."],["Passenger","I'll do that. Can I open it here?"],["Agent","Of course, take your time. Just step to the side and come back when you're ready."],["Passenger","Thanks. And which gate is it?"],["Agent","Gate twelve, but it may change — keep an eye on the screens. Boarding starts at four o'clock."]],"terc":[["İşçi","Günortanız xeyir. Pasport və rezervasiya kodunu verin."],["Sərnişin","Buyurun. Saat 16:40 İstanbul reysindəyəm."],["İşçi","Təşəkkür edirəm. Təhvil veriləcək yalnız bir çanta?"],["Sərnişin","Bəli, bu."],["İşçi","Baxaq… Təəssüf ki, iyirmi altı kiloqramdır. Normanız iyirmi üç kiloqramdır."],["Sərnişin","Hmm. Artıq çəki nə qədərdir?"],["İşçi","Kiloqramı on beş avrodur, yəni qırx beş. Ya da yer varsa, üç kiloqramı əl yükünə keçirə bilərsiniz."],["Sərnişin","Elə edim. Burada aça bilərəm?"],["İşçi","Əlbəttə, tələsməyin. Sadəcə kənara çəkilin və hazır olanda qayıdın."],["Sərnişin","Sağ olun. Hansı qapıdır?"],["İşçi","On ikinci qapı, amma dəyişə bilər — ekranlara göz qoyun. Minik saat dörddə başlayır."]],"umumi":{"q":"Sərnişinin hansı problemi var?","o":[["a","Pasportu bitib"],["b","Çantası normadan ağırdır"],["c","Reysi ləğv olunub"]],"ok":"b"},"detal":[["Çanta neçə kiloqramdır?","26|26 kq|twenty-six|iyirmi altı"],["Norma neçə kiloqramdır?","23|23 kq|twenty-three|iyirmi üç"],["Artıq çəkinin kiloqramı neçə avrodur?","15|15 avro|fifteen|on beş"],["Sərnişin hansı yolu seçir?","əl yükünə keçirmək|hand luggage|əl yükü|çantaya keçirir|3 kq keçirir"]],"ifade":[["Your allowance is twenty-three kilos.","Normanız 23 kiloqramdır. — «allowance» icazə verilən hədd."],["Take your time.","Tələsməyin. — nəzakətli, təzyiqsiz ifadə."],["Keep an eye on the screens.","Ekranlara göz qoyun. — «keep an eye on» izləmək deməkdir."]]},{"n":"06","t":"Həkim qəbulunda","lvl":"B1","tip":"dialoq","sure":"55 san","soz":[["symptoms","əlamətlər"],["painkiller","ağrıkəsici"],["It comes and goes.","Gah olur, gah keçir."]],"skript":[["Doctor","Come in, have a seat. What seems to be the problem?"],["Patient","I've had a headache for about five days now. It comes and goes."],["Doctor","I see. Is it on one side, or all over?"],["Patient","Mostly behind my eyes. It's worse in the afternoon."],["Doctor","Any other symptoms? Fever, sickness, problems with your vision?"],["Patient","No fever. My eyes feel tired, but I work at a screen all day."],["Doctor","How much sleep are you getting?"],["Patient","Five, maybe six hours."],["Doctor","That may well be part of it. I'd like to check your blood pressure first, and I'll give you something for the pain. If it hasn't improved in a week, come back and we'll look at your eyes properly."],["Patient","Should I stop working at the computer?"],["Doctor","Not stop — but take a proper break every hour. Look out of the window for a minute. It sounds simple; it works."]],"terc":[["Həkim","Gəlin, əyləşin. Problem nədir?"],["Xəstə","Təxminən beş gündür başım ağrıyır. Gah olur, gah keçir."],["Həkim","Aydındır. Bir tərəfdədir, yoxsa hər yerində?"],["Xəstə","Əsasən gözlərimin arxasında. Günortadan sonra pisləşir."],["Həkim","Başqa əlamət var? Hərarət, ürəkbulanma, görmə problemi?"],["Xəstə","Hərarət yoxdur. Gözlərim yorulur, amma bütün günü ekran arxasında işləyirəm."],["Həkim","Nə qədər yatırsınız?"],["Xəstə","Beş, bəlkə altı saat."],["Həkim","Çox güman ki, səbəbin bir hissəsi budur. Əvvəlcə təzyiqinizi yoxlamaq istəyirəm, ağrı üçün də bir şey verəcəyəm. Bir həftəyə yaxşılaşmasa, qayıdın, gözlərinizə ciddi baxaq."],["Xəstə","Kompüterdə işləməyi dayandırmalıyam?"],["Həkim","Dayandırmaq yox — amma hər saat normal fasilə verin. Bir dəqiqə pəncərədən çölə baxın. Sadə səslənir, amma işləyir."]],"umumi":{"q":"Həkim əsas səbəb kimi nəyi görür?","o":[["a","İnfeksiyanı"],["b","Yuxusuzluq və ekran yüklənməsini"],["c","Görmə itkisini"]],"ok":"b"},"detal":[["Baş ağrısı neçə gündür davam edir?","5|beş|five|5 gün|five days"],["Ağrı harada hiss olunur?","gözlərin arxasında|behind my eyes|behind the eyes|gözlərimin arxasında"],["Xəstə gecə neçə saat yatır?","5-6|beş altı|five or six|5 və ya 6|5|6"],["Həkim əvvəlcə nəyi yoxlamaq istəyir?","təzyiq|blood pressure|qan təzyiqi"]],"ifade":[["What seems to be the problem?","Problem nədir? — həkimin standart açılış sualı, «What is your problem?»dan yumşaqdır."],["It comes and goes.","Gah olur, gah keçir. — davamlı olmayan ağrını təsvir edir."],["Take a proper break.","Normal fasilə verin. — «proper» burada «əsl, lazımi» mənasındadır."]]},{"n":"07","t":"Komandaya qısa brifinq","lvl":"B1","tip":"monoloq","sure":"52 san","soz":[["deadline","son tarix"],["get in touch","əlaqə saxlamaq"],["bear with me","səbir edin"]],"skript":[["Manager","Right, everyone, two minutes and then I'll let you get on."],["Manager","First: the client moved the deadline. The final files now need to be with them by Wednesday the twelfth, not Friday. That's two days earlier, so please plan accordingly."],["Manager","Second: Aysel is away next week, so if you need anything from the design side, get in touch with Rauf instead."],["Manager","Third — and bear with me, this one is boring but important: please stop sending drafts by email. Everything goes in the shared folder now. We lost a version last month because three people were editing three different copies."],["Manager","Finally, the office will be closed on Monday for maintenance, so work from home that day."],["Manager","Any questions, grab me after this or drop me a message. Thanks, everyone."]],"terc":[["Rəhbər","Yaxşı, hamıya iki dəqiqə, sonra işinizə qayıdarsınız."],["Rəhbər","Birincisi: müştəri son tarixi dəyişdi. Yekun fayllar artıq cümə yox, ayın 12-si, çərşənbəyə qədər onlarda olmalıdır. Bu, iki gün tezdir, ona görə planınızı buna uyğunlaşdırın."],["Rəhbər","İkincisi: Aysel gələn həftə olmayacaq, ona görə dizayn tərəfindən nəsə lazım olsa, onun yerinə Raufla əlaqə saxlayın."],["Rəhbər","Üçüncüsü — səbir edin, bu, darıxdırıcıdır, amma vacibdir: xahiş edirəm, qaralamaları e-poçtla göndərməyi dayandırın. Hər şey artıq ortaq qovluğa gedir. Keçən ay bir versiyanı itirdik, çünki üç nəfər üç fərqli nüsxəni redaktə edirdi."],["Rəhbər","Sonuncusu, bazar ertəsi ofis texniki işlərə görə bağlı olacaq, həmin gün evdən işləyin."],["Rəhbər","Sualı olan bundan sonra məni tutsun və ya mesaj atsın. Hamıya sağ olun."]],"umumi":{"q":"Brifinqin əsas məqsədi nədir?","o":[["a","Yeni layihə təqdim etmək"],["b","Bir neçə dəyişikliyi elan etmək"],["c","Komandanın işini tənqid etmək"]],"ok":"b"},"detal":[["Yeni son tarix hansı gündür?","çərşənbə|wednesday|çərşənbə 12|ayın 12-si|wednesday the twelfth"],["Aysel olmayanda kimə müraciət etmək lazımdır?","rauf|raufa"],["Qaralamalar bundan sonra hara qoyulmalıdır?","ortaq qovluq|shared folder|ortaq qovluğa|paylaşılan qovluq"],["Bazar ertəsi ofis niyə bağlıdır?","təmir|maintenance|texniki işlər|texniki iş"]],"ifade":[["I'll let you get on.","İşinizə qayıtmağa imkan verəcəyəm. — qısa yığıncağı başlayarkən deyilir."],["Bear with me.","Səbir edin. — uzun və ya darıxdırıcı hissədən əvvəl işlənir."],["Grab me after this.","Bundan sonra məni tutun. — danışıq dilində «mənimlə danış» deməkdir."]]},{"n":"08","t":"Oteldə şikayət","lvl":"B1","tip":"dialoq","sure":"57 san","soz":[["It's not working.","İşləmir."],["I'll look into it.","Baxacağam, araşdıracağam."],["as a gesture","üzr əlaməti olaraq"]],"skript":[["Guest","Hello. I'm in room three-one-four. I'm afraid there's a problem with the air conditioning — it's not working at all."],["Receptionist","I'm very sorry to hear that. Since when?"],["Guest","Since we arrived yesterday evening. I did mention it to someone last night."],["Receptionist","Let me check… I can't see a note, I'm afraid. I do apologise."],["Guest","The room was thirty degrees last night. We hardly slept."],["Receptionist","That's not acceptable, and I'm sorry. I have two options: I can send our engineer up within the hour, or I can move you to a room on the fourth floor, which is free from today."],["Guest","We'd rather move, honestly."],["Receptionist","Of course. It's a slightly larger room, and there'll be no extra charge. As a gesture, I'll also take last night's dinner off your bill."],["Guest","Thank you, that's very fair."],["Receptionist","I'll have the new keys ready in ten minutes. Again, I'm sorry about last night."]],"terc":[["Qonaq","Salam. Mən 314-cü otaqdayam. Təəssüf ki, kondisionerlə bağlı problem var — ümumiyyətlə işləmir."],["Qəbul işçisi","Bunu eşitdiyimə çox təəssüf edirəm. Nə vaxtdan?"],["Qonaq","Dünən axşam gəldiyimizdən. Dünən gecə kiməsə demişdim."],["Qəbul işçisi","Yoxlayım… Təəssüf ki, heç bir qeyd görmürəm. Üzr istəyirəm."],["Qonaq","Dünən gecə otaq otuz dərəcə idi. Demək olar ki, yatmadıq."],["Qəbul işçisi","Bu, qəbuledilməzdir, üzr istəyirəm. İki variantım var: bir saat ərzində ustamızı göndərə bilərəm, ya da sizi bu gündən boş olan dördüncü mərtəbədəki otağa keçirə bilərəm."],["Qonaq","Düzü, keçməyi üstün tutardıq."],["Qəbul işçisi","Əlbəttə. Bir az daha böyük otaqdır və əlavə ödəniş olmayacaq. Üzr əlaməti olaraq dünənki şam yeməyini də hesabınızdan silirəm."],["Qonaq","Təşəkkür edirəm, bu, çox ədalətlidir."],["Qəbul işçisi","On dəqiqəyə yeni açarlar hazır olacaq. Dünən gecəyə görə bir daha üzr istəyirəm."]],"umumi":{"q":"Məsələ necə həll olunur?","o":[["a","Usta gəlib kondisioneri təmir edir"],["b","Qonaqlar başqa otağa keçirilir"],["c","Qonaqlar oteli tərk edir"]],"ok":"b"},"detal":[["Qonağın otaq nömrəsi nədir?","314|three-one-four|üç yüz on dörd"],["Problem nədir?","kondisioner|air conditioning|kondisioner işləmir|aircon"],["Yeni otaq hansı mərtəbədədir?","4|dördüncü|fourth|fourth floor|4-cü"],["Hesabdan nə silinir?","şam yeməyi|dinner|dünənki şam yeməyi|last night's dinner"]],"ifade":[["I'm afraid there's a problem with…","Təəssüf ki, … ilə bağlı problem var. — şikayəti nəzakətlə açmağın standart yoludur."],["That's not acceptable, and I'm sorry.","Bu qəbuledilməzdir, üzr istəyirəm. — güclü, səmimi üzr forması."],["We'd rather move.","Keçməyi üstün tutardıq. — «would rather» ardınca «to»suz fel gəlir."]]},{"n":"09","t":"Vakansiya barədə zəng","lvl":"B1","tip":"telefon","sure":"53 san","soz":[["vacancy","vakansiya"],["shortlist","qısa siyahı"],["get back to you","sizə cavab qaytarmaq"]],"skript":[["Caller","Good morning. I'm calling about the office administrator vacancy advertised on your website."],["HR","Good morning. Yes, that one's still open. How can I help?"],["Caller","I wanted to check two things before I apply. Is it full-time?"],["HR","It's four days a week, thirty hours. Monday to Thursday."],["Caller","That's good to know. And the advert mentions 'some accounting experience' — how much do you actually need?"],["HR","Honestly, not a great deal. If you've handled invoices and can use a spreadsheet properly, that's enough. We'll train the rest."],["Caller","That's reassuring. When is the closing date?"],["HR","Friday the twenty-second. We'll shortlist the following week and interview at the start of June."],["Caller","And should I send a cover letter?"],["HR","Yes, please — and keep it to one page. We read them, so make it count. Send everything to jobs at the company address, and we'll get back to you either way."],["Caller","Thank you, that's very helpful."]],"terc":[["Zəng edən","Sabahınız xeyir. Saytınızda yerləşdirilmiş ofis administratoru vakansiyası ilə bağlı zəng edirəm."],["HR","Sabahınız xeyir. Bəli, o, hələ açıqdır. Necə kömək edə bilərəm?"],["Zəng edən","Müraciət etməzdən əvvəl iki şeyi dəqiqləşdirmək istəyirdim. Tam iş günüdürmü?"],["HR","Həftədə dörd gün, otuz saatdır. Bazar ertəsindən cümə axşamına qədər."],["Zəng edən","Yaxşı oldu, bildim. Elanda «müəyyən mühasibatlıq təcrübəsi» yazılıb — əslində nə qədər lazımdır?"],["HR","Düzünü desəm, elə də çox yox. Fakturalarla işləmisinizsə və cədvəldən normal istifadə edirsinizsə, kifayətdir. Qalanını biz öyrədərik."],["Zəng edən","Bu, ürəkaçandır. Son müraciət tarixi nə vaxtdır?"],["HR","Ayın 22-si, cümə. Növbəti həftə qısa siyahı tərtib edəcəyik, müsahibələr iyunun əvvəlindədir."],["Zəng edən","Müraciət məktubu göndərməliyəm?"],["HR","Bəli, zəhmət olmasa — bir səhifədən çox olmasın. Biz onları oxuyuruq, ona görə dəyərli yazın. Hər şeyi şirkətin jobs ünvanına göndərin, necə olursa olsun sizə cavab qaytaracağıq."],["Zəng edən","Təşəkkür edirəm, çox faydalı oldu."]],"umumi":{"q":"Zəng edən adam nə üçün zəng edir?","o":[["a","Müsahibə təyin etmək üçün"],["b","Müraciətdən əvvəl iki sualı dəqiqləşdirmək üçün"],["c","Rədd cavabının səbəbini soruşmaq üçün"]],"ok":"b"},"detal":[["İş həftədə neçə gündür?","4|dörd|four|4 gün|four days"],["Həftəlik neçə saatdır?","30|otuz|thirty|30 saat"],["Son müraciət tarixi hansı gündür?","22|cümə 22|friday the twenty-second|ayın 22-si|22-si"],["Müraciət məktubu neçə səhifə olmalıdır?","1|bir|one|bir səhifə|one page"]],"ifade":[["I'm calling about the vacancy advertised on your website.","Saytınızdakı vakansiya ilə bağlı zəng edirəm. — zəngin səbəbini ilk cümlədə deyin."],["Honestly, not a great deal.","Düzünü desəm, elə də çox yox. — «not a great deal» = az."],["We'll get back to you either way.","Necə olursa olsun sizə cavab qaytaracağıq. — müsbət də, mənfi də."]]},{"n":"10","t":"Stansiyada elan və söhbət","lvl":"B1","tip":"elan + dialoq","sure":"54 san","soz":[["platform","platforma"],["delayed","gecikmiş"],["replacement bus","əvəzedici avtobus"]],"skript":[["Announcement","We are sorry to announce that the fourteen forty-two service to Manchester Piccadilly has been delayed by approximately forty minutes. This is due to a signalling fault near Stockport. We apologise for the inconvenience."],["Passenger","Did you catch that? Forty minutes?"],["Staff","That's right. Forty at the moment, but it may get worse — they're still working on the signals."],["Passenger","I've got a connection at Piccadilly at half four."],["Staff","You won't make that one, I'm afraid. But your ticket will be valid on the next one, and you can also use the replacement bus from platform one if you'd rather not wait."],["Passenger","How long does the bus take?"],["Staff","About two hours, so longer than the train even with the delay. I'd wait, personally."],["Passenger","Right. Is there somewhere I can get a coffee?"],["Staff","Up the stairs, turn right. And keep an eye on the boards — the platform may change."]],"terc":[["Elan","Təəssüf edirik ki, Mançester Pikadilli istiqamətində saat 14:42 reysi təxminən qırx dəqiqə gecikir. Bu, Stokport yaxınlığında siqnal nasazlığı ilə bağlıdır. Narahatlıq üçün üzr istəyirik."],["Sərnişin","Eşitdinizmi? Qırx dəqiqə?"],["İşçi","Düzdür. Hazırda qırx, amma arta bilər — siqnallar üzərində hələ işləyirlər."],["Sərnişin","Pikadillidə saat 16:30-a qatar dəyişməliyəm."],["İşçi","Təəssüf ki, ona çatmayacaqsınız. Amma biletiniz növbəti reysdə etibarlı olacaq; gözləmək istəmirsinizsə, birinci platformadan əvəzedici avtobusdan da istifadə edə bilərsiniz."],["Sərnişin","Avtobus nə qədər çəkir?"],["İşçi","Təxminən iki saat, yəni gecikməylə belə qatardan uzundur. Mən olsam, gözləyərdim."],["Sərnişin","Yaxşı. Qəhvə ala biləcəyim yer var?"],["İşçi","Pilləkənlə yuxarı, sonra sağa. Lövhələrə də göz qoyun — platforma dəyişə bilər."]],"umumi":{"q":"İşçi sərnişinə nə məsləhət görür?","o":[["a","Avtobusa minməyi"],["b","Qatarı gözləməyi"],["c","Bileti geri qaytarmağı"]],"ok":"b"},"detal":[["Qatar neçə dəqiqə gecikir?","40|qırx|forty|40 dəqiqə"],["Gecikmənin səbəbi nədir?","siqnal nasazlığı|signalling fault|siqnal|signal fault|nasazlıq"],["Əvəzedici avtobus hansı platformadandır?","1|bir|one|platform 1|birinci"],["Avtobus nə qədər çəkir?","2 saat|iki saat|two hours|2"]],"ifade":[["We are sorry to announce that…","Təəssüf edirik ki… — stansiya elanlarının standart açılışıdır."],["You won't make that one.","Ona çatmayacaqsınız. — «make» burada «çatmaq, yetişmək» deməkdir."],["I'd wait, personally.","Mən olsam, gözləyərdim. — şəxsi məsləhəti yumşaltmağın yoludur."]]},{"n":"11","t":"İş müsahibəsindən parça","lvl":"B2","tip":"dialoq","sure":"1:15","soz":[["strengths","güclü tərəflər"],["handle pressure","təzyiqlə bacarmaq"],["walk me through","addım-addım izah edin"]],"skript":[["Interviewer","Thanks for coming in. Let's start with something practical — walk me through a time when a project went wrong."],["Candidate","Last year we migrated our reporting to a new system. I was leading it. We went live on a Monday and by Tuesday afternoon half the figures were wrong."],["Interviewer","What had happened?"],["Candidate","Two departments had been entering dates in different formats, and the new system read them literally. Nobody had checked that during testing — including me."],["Interviewer","And how did you handle it?"],["Candidate","I rolled us back to the old system the same afternoon, which cost us two weeks, but it meant nobody was making decisions on bad numbers. Then we wrote a validation step and went live again three weeks later. It has run without incident since."],["Interviewer","What would you do differently?"],["Candidate","I'd test with the messiest real data first, not with the clean sample. The clean sample is what convinced us we were ready, and it was the thing that misled us."],["Interviewer","That's a fair answer. How do you handle pressure generally?"],["Candidate","Badly, if I haven't slept. Reasonably well otherwise — I write everything down and deal with it in order rather than trying to hold it all in my head."]],"terc":[["Müsahib","Gəldiyinizə görə sağ olun. Praktik bir şeylə başlayaq — layihənin səhv getdiyi bir anı addım-addım izah edin."],["Namizəd","Keçən il hesabatlılığımızı yeni sistemə köçürdük. Rəhbəri mən idim. Bazar ertəsi işə saldıq, çərşənbə axşamı günortadan sonra rəqəmlərin yarısı səhv idi."],["Müsahib","Nə baş vermişdi?"],["Namizəd","İki şöbə tarixləri fərqli formatda daxil edirmiş və yeni sistem onları hərfi oxuyurdu. Sınaq zamanı bunu heç kim yoxlamamışdı — mən də daxil olmaqla."],["Müsahib","Bəs necə həll etdiniz?"],["Namizəd","Elə həmin günortadan sonra köhnə sistemə qayıtdıq, bu bizə iki həftə baha başa gəldi, amma heç kim səhv rəqəmlərlə qərar vermədi. Sonra yoxlama addımı yazdıq və üç həftə sonra yenidən işə saldıq. O vaxtdan heç bir nasazlıq olmayıb."],["Müsahib","Nəyi fərqli edərdiniz?"],["Namizəd","Əvvəlcə ən qarışıq real məlumatla sınaqdan keçirərdim, təmiz nümunə ilə yox. Bizi hazır olduğumuza inandıran da elə təmiz nümunə idi və bizi yanıldan da o oldu."],["Müsahib","Ədalətli cavabdır. Ümumiyyətlə, təzyiqlə necə davranırsınız?"],["Namizəd","Yatmamışamsa, pis. Əks halda kifayət qədər yaxşı — hər şeyi yazıram və hamısını başımda saxlamağa çalışmaq əvəzinə ardıcıllıqla həll edirəm."]],"umumi":{"q":"Namizəd problemi necə həll etdi?","o":[["a","Yeni sistemdə davam etdi və səhvləri sonra düzəltdi"],["b","Köhnə sistemə qayıtdı, sonra yoxlama əlavə edib yenidən başladı"],["c","Məsuliyyəti iki şöbənin üzərinə atdı"]],"ok":"b"},"detal":[["Səhvin texniki səbəbi nə idi?","tarix formatı|date format|fərqli tarix formatı|different date formats|format"],["Geri qayıtmaq neçə həftəyə başa gəldi?","2|iki|two|2 həftə|two weeks"],["Neçə həftə sonra yenidən işə saldılar?","3|üç|three|3 həftə|three weeks"],["Namizəd gələcəkdə nəyi fərqli edərdi?","real məlumatla sınaq|messiest real data|qarışıq real məlumat|real data|çirkli məlumatla"]],"ifade":[["Walk me through a time when…","…bir anı addım-addım izah edin. — müsahibədə ən çox verilən sual formasıdır."],["Including me.","Mən də daxil olmaqla. — məsuliyyəti bölüşmək güclü cavab əlamətidir."],["What would you do differently?","Nəyi fərqli edərdiniz? — cavabda mütləq konkret dəyişiklik adlandırın."]]},{"n":"12","t":"İclasda fikir ayrılığı","lvl":"B2","tip":"dialoq","sure":"1:07","soz":[["I take your point","Fikrinizi başa düşürəm"],["push back","etiraz etmək"],["compromise","güzəşt, orta yol"]],"skript":[["Rauf","So the proposal is to cut the testing phase from four weeks to two, to hit the launch date."],["Nigar","I take your point about the date, but I'd push back on that. Two weeks isn't testing, it's hoping."],["Rauf","I hear you, but the client has already announced the launch publicly."],["Nigar","That's their problem, with respect. If we ship something broken, the announcement makes it worse, not better."],["Sam","Can I come in here? There might be a middle way. What if we keep four weeks, but test in two streams rather than one?"],["Rauf","Meaning what, exactly?"],["Sam","Functional testing and user testing run at the same time instead of one after the other. Same coverage, roughly half the calendar time."],["Nigar","That could work, as long as we have enough people. I'd want two extra testers for that fortnight."],["Rauf","I can probably get two from the support team. Let me check today."],["Sam","Then can we agree in principle, subject to Rauf confirming the people by Thursday?"],["Nigar","Yes, I'm happy with that."],["Rauf","Agreed. I'll come back to you both on Thursday."]],"terc":[["Rauf","Təklif ondan ibarətdir ki, buraxılış tarixinə çatmaq üçün sınaq mərhələsini dörd həftədən iki həftəyə endirək."],["Nigar","Tarixlə bağlı fikrinizi başa düşürəm, amma buna etiraz edərdim. İki həftə sınaq deyil, ümid etməkdir."],["Rauf","Sizi eşidirəm, amma müştəri buraxılışı artıq açıq şəkildə elan edib."],["Nigar","Hörmətlə deyirəm, bu, onların problemidir. Nasaz məhsul buraxsaq, elan vəziyyəti yaxşılaşdırmır, pisləşdirir."],["Sem","Mən bir söz deyə bilərəm? Bəlkə orta yol var. Dörd həftəni saxlayıb bir axın əvəzinə iki axında sınaq keçirsək necə?"],["Rauf","Dəqiq nəyi nəzərdə tutursunuz?"],["Sem","Funksional sınaq və istifadəçi sınağı bir-birinin ardınca yox, eyni vaxtda gedir. Eyni əhatə, təxminən yarısı qədər təqvim vaxtı."],["Nigar","Bu, işləyə bilər, bir şərtlə ki, kifayət qədər adamımız olsun. Həmin iki həftə üçün iki əlavə sınaqçı istərdim."],["Rauf","Yəqin ki, dəstək komandasından iki nəfər ala bilərəm. Qoy bu gün yoxlayım."],["Sem","Onda Raufun cümə axşamına qədər adamları təsdiqləməsi şərti ilə prinsipcə razılaşa bilərikmi?"],["Nigar","Bəli, mən razıyam."],["Rauf","Razılaşdıq. Cümə axşamı hər ikinizə cavab verərəm."]],"umumi":{"q":"Müzakirə necə bitir?","o":[["a","Sınaq iki həftəyə endirilir"],["b","Dörd həftə qalır, sınaq paralel iki axında aparılır"],["c","Buraxılış tarixi təxirə salınır"]],"ok":"b"},"detal":[["İlkin təklif sınağı neçə həftəyə endirmək idi?","2|iki|two|2 həftə"],["Sem hansı həlli təklif edir?","paralel sınaq|two streams|iki axın|eyni vaxtda sınaq|paralel"],["Nigar neçə əlavə sınaqçı istəyir?","2|iki|two|2 nəfər"],["Rauf nə vaxta cavab verəcək?","cümə axşamı|thursday|cümə axşamına"]],"ifade":[["I take your point, but I'd push back on that.","Fikrinizi başa düşürəm, amma etiraz edərdim. — iclasda etirazın ən təhlükəsiz forması."],["Can I come in here?","Mən bir söz deyə bilərəm? — söhbətə girmək üçün nəzakətli yol."],["Subject to Rauf confirming the people.","Raufun adamları təsdiqləməsi şərti ilə. — şərtli razılıq üçün rəsmi ifadə."]]},{"n":"13","t":"Müştəri şikayəti zəngi","lvl":"B2","tip":"telefon","sure":"1:09","soz":[["escalate","yuxarı qaldırmaq"],["put you on hold","növbədə saxlamaq"],["make it right","düzəltmək, kompensasiya etmək"]],"skript":[["Customer","I've been passed around three times this morning, so please don't transfer me again."],["Agent","I won't. You're through to me now and I'll stay with it. Can I take the order number?"],["Customer","Three-three-eight-two. It was due on the tenth. It's the twenty-fourth."],["Agent","I can see it. It's been sitting at our warehouse since the eleventh, marked 'awaiting address confirmation'."],["Customer","Nobody asked me to confirm anything."],["Agent","No, and they should have. An automated message went to an old email address that you changed in March. That's our fault — the system should have used the current one."],["Customer","So what happens now?"],["Agent","I'm releasing it this afternoon on next-day delivery, so it reaches you tomorrow. I'm refunding the delivery charge, and I'm adding a credit for the two weeks you've lost."],["Customer","And how do I know this won't happen again?"],["Agent","Fair question. I've flagged the address issue to our systems team today. I'll also email you my direct line, so you come straight to me rather than the queue."],["Customer","All right. That's better than I expected, I'll be honest."],["Agent","I'd rather fix it properly than apologise twice."]],"terc":[["Müştəri","Bu səhər üç dəfə o yan-bu yana ötürülmüşəm, ona görə xahiş edirəm, məni bir daha başqasına bağlamayın."],["Operator","Bağlamayacağam. İndi mənə düşmüsünüz və məsələni sona qədər aparacağam. Sifariş nömrəsini ala bilərəmmi?"],["Müştəri","Üç-üç-səkkiz-iki. Ayın 10-na olmalı idi. Bu gün 24-dür."],["Operator","Görürəm. Ayın 11-dən anbarımızda qalıb, «ünvan təsdiqi gözlənilir» qeydi ilə."],["Müştəri","Heç kim məndən nəyisə təsdiqləməyi istəməyib."],["Operator","Bəli, istəməyiblər, amma istəməli idilər. Avtomatik mesaj martda dəyişdirdiyiniz köhnə e-poçt ünvanına gedib. Bu, bizim günahımızdır — sistem cari ünvanı işlətməli idi."],["Müştəri","Bəs indi nə olacaq?"],["Operator","Bu gün günortadan sonra onu ertəsi gün çatdırılma ilə göndərirəm, yəni sabah sizə çatacaq. Çatdırılma haqqını qaytarıram və itirdiyiniz iki həftəyə görə kredit əlavə edirəm."],["Müştəri","Bunun bir daha təkrarlanmayacağını haradan bilim?"],["Operator","Haqlı sualdır. Ünvan məsələsini bu gün sistem komandasına bildirmişəm. Həmçinin birbaşa nömrəmi e-poçtla göndərəcəyəm ki, növbə yerinə birbaşa mənə müraciət edəsiniz."],["Müştəri","Yaxşı. Düzünü desəm, gözlədiyimdən yaxşıdır."],["Operator","İki dəfə üzr istəməkdənsə, məsələni düz-əməlli həll etməyi üstün tuturam."]],"umumi":{"q":"Gecikmənin əsl səbəbi nə idi?","o":[["a","Anbarda mal yox idi"],["b","Sistem köhnə e-poçt ünvanına yazmışdı"],["c","Müştəri ödənişi etməmişdi"]],"ok":"b"},"detal":[["Sifariş nömrəsi nədir?","3382|üç min üç yüz səksən iki|three three eight two"],["Sifariş hansı tarixə olmalı idi?","10|onuna|ayın 10-na|the tenth|10-u"],["Müştəri e-poçt ünvanını nə vaxt dəyişib?","mart|march|martda"],["Operator hansı iki kompensasiyanı verir?","çatdırılma haqqı və kredit|delivery refund and credit|çatdırılma və kredit|pul qaytarılması və kredit"]],"ifade":[["You're through to me now and I'll stay with it.","İndi mənə düşmüsünüz və məsələni sona qədər aparacağam. — müştərini sakitləşdirən ən güclü cümlədir."],["That's our fault.","Bu, bizim günahımızdır. — qısa və açıq; bəhanə uzadılmır."],["Fair question.","Haqlı sualdır. — çətin sualı müdafiəsiz qəbul etmək."]]},{"n":"14","t":"Podkast: diqqəti saxlamaq","lvl":"B2","tip":"monoloq","sure":"1:03","soz":[["attention span","diqqət müddəti"],["switch tasks","işlər arasında keçmək"],["a myth","mif, yanlış inanc"]],"skript":[["Host","There's a figure you've probably heard: that the human attention span has fallen to eight seconds, shorter than a goldfish. It gets quoted in conference talks, in articles, everywhere."],["Host","It's a myth. Nobody has ever found the study it supposedly comes from, and attention doesn't work as a single number anyway. You can lose focus after thirty seconds of something boring and stay with something interesting for three hours."],["Host","But the thing underneath the myth is real. We do switch tasks far more than we used to. One study at the University of California followed office workers and found they changed activity roughly every three minutes, and that after an interruption it took them over twenty minutes to get back to what they were doing."],["Host","Twenty minutes. That's the part people underestimate. The cost isn't the interruption itself, it's the tail it leaves behind."],["Host","So the practical advice is not 'train your attention span'. It's much more boring: reduce the number of times you are interrupted, and group the interruptions you can't avoid. Answer messages twice a day rather than forty times. It sounds obvious. Almost nobody does it."]],"terc":[["Aparıcı","Yəqin eşitdiyiniz bir rəqəm var: insanın diqqət müddəti səkkiz saniyəyə — qızılbalığınkından da aşağı düşüb. Bunu konfranslarda, məqalələrdə, hər yerdə sitat gətirirlər."],["Aparıcı","Bu, mifdir. Guya mənbəyi olan tədqiqatı indiyə qədər heç kim tapa bilməyib, üstəlik diqqət onsuz da tək bir rəqəmlə ölçülmür. Darıxdırıcı bir şeydə otuz saniyədən sonra fokusu itirə, maraqlı bir şeylə isə üç saat qala bilərsiniz."],["Aparıcı","Amma mifin altındakı məsələ realdır. Biz əvvəlkinə nisbətən həqiqətən daha çox iş dəyişirik. Kaliforniya Universitetində aparılan bir tədqiqat ofis işçilərini izləyib və məlum olub ki, onlar təxminən hər üç dəqiqədən bir məşğuliyyətini dəyişir, kəsilmədən sonra isə əvvəlki işə qayıtmaq iyirmi dəqiqədən çox vaxt aparır."],["Aparıcı","İyirmi dəqiqə. İnsanların az qiymətləndirdiyi hissə elə budur. Xərc kəsilmənin özü deyil, onun arxasınca qoyduğu quyruqdur."],["Aparıcı","Yəni praktik məsləhət «diqqət müddətinizi məşq etdirin» deyil. Çox daha darıxdırıcıdır: kəsilmə sayını azaldın və qarşısını ala bilmədiklərinizi bir yerə yığın. Mesajlara qırx dəfə yox, gündə iki dəfə cavab verin. Aydın səslənir. Demək olar ki, heç kim etmir."]],"umumi":{"q":"Aparıcının əsas fikri nədir?","o":[["a","Diqqət müddəti həqiqətən səkkiz saniyəyə düşüb"],["b","Mif yanlışdır, amma kəsilmələrin qiyməti realdır"],["c","Ofis işi diqqət üçün zərərlidir"]],"ok":"b"},"detal":[["Hansı rəqəm mif adlandırılır?","8 saniyə|səkkiz saniyə|eight seconds|8"],["Ofis işçiləri nə qədər bir müddətdə məşğuliyyətini dəyişir?","3 dəqiqə|üç dəqiqə|three minutes|hər üç dəqiqədən bir"],["Kəsilmədən sonra qayıtmaq nə qədər çəkir?","20 dəqiqə|iyirmi dəqiqə|twenty minutes|20"],["Aparıcı hansı praktik məsləhəti verir?","kəsilmələri azaltmaq|reduce interruptions|mesajlara gündə iki dəfə cavab vermək|kəsilmələri qruplaşdırmaq"]],"ifade":[["It gets quoted everywhere.","Hər yerdə sitat gətirilir. — passiv «get» ilə, danışıq dilində çox işlənir."],["The thing underneath the myth is real.","Mifin altındakı məsələ realdır. — iddianı rədd edib nüvəsini saxlamaq."],["It sounds obvious. Almost nobody does it.","Aydın səslənir. Demək olar ki, heç kim etmir. — qısa cümlələrlə vurğu yaratmaq."]]},{"n":"15","t":"Rəqəmlərlə təqdimat","lvl":"B2","tip":"monoloq","sure":"1:06","soz":[["figures","rəqəmlər"],["a sharp rise","kəskin artım"],["level off","sabitləşmək"]],"skript":[["Speaker","If you look at the first slide, these are our figures for the last four quarters."],["Speaker","Revenue rose steadily through the first half of the year — up eleven per cent in Q1 and a further seven in Q2. Then there was a sharp rise in Q3, almost twenty per cent, which came almost entirely from the two new regional offices."],["Speaker","In Q4 it levelled off. We finished the year up thirty-four per cent overall, which is ahead of the target of twenty-five."],["Speaker","Now, the figure I'd ask you to look at twice is not revenue but cost per order. That went up as well — from nine manats to just under fourteen. Most of that is delivery, and most of the delivery increase is the same two regions."],["Speaker","So we are growing, and we are growing in the right places, but each new order is costing us more than the last. If that line keeps climbing at the same rate, the growth stops paying for itself some time next autumn."],["Speaker","That's the question I'd like us to spend the rest of the hour on."]],"terc":[["Natiq","Birinci slayda baxsanız, bunlar son dörd rübün rəqəmləridir."],["Natiq","Gəlir ilin birinci yarısında sabit şəkildə artdı — birinci rübdə on bir faiz, ikinci rübdə daha yeddi faiz. Sonra üçüncü rübdə kəskin artım oldu, təxminən iyirmi faiz; bu, demək olar ki, tamamilə iki yeni regional ofisdən gəldi."],["Natiq","Dördüncü rübdə sabitləşdi. İli ümumilikdə otuz dörd faiz artımla bitirdik, bu da iyirmi beş faizlik hədəfdən yüksəkdir."],["Natiq","İndi iki dəfə baxmağınızı xahiş edəcəyim rəqəm gəlir deyil, sifariş başına xərcdir. O da artdı — doqquz manatdan təxminən on dörd manata. Bunun çoxu çatdırılmadır və çatdırılma artımının çoxu elə həmin iki regiondur."],["Natiq","Yəni biz böyüyürük və düzgün yerlərdə böyüyürük, amma hər yeni sifariş bizə əvvəlkindən baha başa gəlir. Həmin xətt eyni sürətlə qalxmağa davam etsə, artım gələn payızın hansısa nöqtəsində özünü ödəməyi dayandırır."],["Natiq","Qalan bir saatı sərf etməyimizi istədiyim sual budur."]],"umumi":{"q":"Natiq dinləyicilərin diqqətini əsasən nəyə yönəldir?","o":[["a","Gəlir artımına"],["b","Sifariş başına düşən xərcin artmasına"],["c","Yeni ofislərin açılmasına"]],"ok":"b"},"detal":[["Üçüncü rübdə gəlir neçə faiz artdı?","20|iyirmi|twenty|20%|təxminən 20"],["İl ümumilikdə neçə faiz artımla bitdi?","34|otuz dörd|thirty-four|34%"],["Hədəf neçə faiz idi?","25|iyirmi beş|twenty-five|25%"],["Sifariş başına xərc nədən nəyə qalxdı?","9-dan 14-ə|9 to 14|doqquzdan on dördə|9 manatdan 14 manata|nine to fourteen"]],"ifade":[["Revenue rose steadily.","Gəlir sabit şəkildə artdı. — qrafik təsvirində «steadily, sharply, slightly» işlənir."],["In Q4 it levelled off.","Dördüncü rübdə sabitləşdi. — artım dayanıb düz xətt alanda."],["The figure I'd ask you to look at twice.","İki dəfə baxmağınızı xahiş edəcəyim rəqəm. — diqqəti yönəltməyin zərif yolu."]]},{"n":"16","t":"Xəbər bülleteni","lvl":"B2","tip":"monoloq","sure":"58 san","soz":[["due to come into force","qüvvəyə minməsi gözlənilir"],["critics argue","tənqidçilər iddia edir"],["figures released","açıqlanan rəqəmlər"]],"skript":[["Newsreader","Good evening. The main stories this hour."],["Newsreader","New rules on short-term rentals are due to come into force next month. Landlords in the city centre will need to register and will be limited to ninety nights a year. The council says the change will return around two thousand flats to long-term tenants. Critics argue that owners will simply move outside the registered zone, and that enforcement will be almost impossible with the current number of inspectors."],["Newsreader","Figures released this morning show unemployment has fallen for the fourth month running, down to five point two per cent. However, most of the new positions are part-time, and average hours worked per person have fallen slightly."],["Newsreader","And finally — the national library has finished digitising its manuscript collection. Some forty thousand pages, a few of them over six hundred years old, are now available online free of charge. The project took eleven years."],["Newsreader","That's it from me. More at ten."]],"terc":[["Diktor","Axşamınız xeyir. Bu saatın əsas xəbərləri."],["Diktor","Qısamüddətli kirayə ilə bağlı yeni qaydaların gələn ay qüvvəyə minməsi gözlənilir. Şəhər mərkəzindəki ev sahibləri qeydiyyatdan keçməli olacaq və ildə doxsan gecə ilə məhdudlaşdırılacaqlar. Şəhər şurası bildirir ki, dəyişiklik təxminən iki min mənzili uzunmüddətli kirayəçilərə qaytaracaq. Tənqidçilər isə iddia edir ki, sahiblər sadəcə qeydiyyat zonasından kənara çıxacaq və hazırkı müfəttiş sayı ilə icranı təmin etmək demək olar ki, mümkün olmayacaq."],["Diktor","Bu səhər açıqlanan rəqəmlər göstərir ki, işsizlik ardıcıl dördüncü aydır azalır və beş tam onda iki faizə düşüb. Bununla belə, yeni iş yerlərinin çoxu yarımştatdır və adambaşına düşən orta iş saatı bir qədər azalıb."],["Diktor","Və sonda — milli kitabxana əlyazma kolleksiyasının rəqəmsallaşdırılmasını başa çatdırıb. Təxminən qırx min səhifə, onlardan bir neçəsi altı yüz ildən qədimdir, artıq onlayn və pulsuz əlçatandır. Layihə on bir il çəkib."],["Diktor","Məndən bu qədər. Ətraflı saat onda."]],"umumi":{"q":"İşsizlik xəbərində hansı qeyd-şərt var?","o":[["a","Rəqəmlər hələ təsdiqlənməyib"],["b","Yeni iş yerlərinin çoxu yarımştatdır"],["c","İşsizlik yalnız paytaxtda azalıb"]],"ok":"b"},"detal":[["Ev sahibləri ildə neçə gecə ilə məhdudlaşır?","90|doxsan|ninety|90 gecə"],["Şura neçə mənzilin qayıdacağını deyir?","2000|iki min|two thousand|2 min"],["İşsizlik neçə faizə düşüb?","5.2|5,2|beş tam onda iki|five point two|5.2%"],["Rəqəmsallaşdırma layihəsi neçə il çəkib?","11|on bir|eleven|11 il"]],"ifade":[["…are due to come into force next month.","…gələn ay qüvvəyə minməsi gözlənilir. — xəbər dilində qanun üçün standart ifadə."],["Critics argue that…","Tənqidçilər iddia edir ki… — qarşı mövqeyi neytral vermək."],["for the fourth month running","ardıcıl dördüncü aydır — «running» burada «ardıcıl» deməkdir."]]}];
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const ICO = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8.4 2.6 5 5.4H2.4v5.2H5l3.4 2.8z"/>'
+  + '<path d="M11 5.6a3.4 3.4 0 0 1 0 4.8"/><path d="M12.9 3.6a6.1 6.1 0 0 1 0 8.8"/></svg>';
+const say = t => '<button class="say" type="button" data-say="' + esc(t)
+  + '" aria-label="Dinlə" title="Dinlə">' + ICO + '</button>';
+const nrm = s => s.toLowerCase().trim().replace(/[.,!?:;]/g, '')
+  .replace(/[ıİI]/g,'i').replace(/[əƏ]/g,'e').replace(/[öÖ]/g,'o').replace(/[üÜ]/g,'u')
+  .replace(/[çÇ]/g,'c').replace(/[şŞ]/g,'s').replace(/[ğĞ]/g,'g').replace(/\s+/g,' ');
+
+/* ---- səsləndirmə motoru ---- */
+let VOICE = null, ARMED = false;
+const SY = ('speechSynthesis' in window) ? window.speechSynthesis : null;
+function pick(){
+  if (!SY) return false;
+  let v = []; try { v = SY.getVoices() || []; } catch(e){ return false; }
+  const en = v.filter(x => /^en(-|_|$)/i.test(x.lang || ''));
+  if (!en.length) return false;
+  VOICE = en.find(x => /^en[-_]GB/i.test(x.lang)) || en.find(x => /^en[-_](AU|IE|NZ)/i.test(x.lang)) || en[0];
+  return true;
+}
+function arm(){ if (!ARMED && pick()){ ARMED = true; document.documentElement.classList.add('tts'); } }
+if (SY){ arm(); try { SY.onvoiceschanged = arm; } catch(e){} setTimeout(arm, 400); setTimeout(arm, 1400); }
+document.addEventListener('click', ev => {
+  const b = ev.target.closest && ev.target.closest('.say'); if (!b || !SY) return;
+  ev.preventDefault();
+  try {
+    SY.cancel();
+    const u = new SpeechSynthesisUtterance(b.dataset.say);
+    if (VOICE){ u.voice = VOICE; u.lang = VOICE.lang; } else { u.lang = 'en-GB'; }
+    u.rate = .92; b.classList.add('on');
+    u.onend = u.onerror = () => b.classList.remove('on');
+    SY.speak(u);
+  } catch(e){ b.classList.remove('on'); }
+});
+
+function govde(d){
+  return '<div class="play" data-pl><button class="pb" type="button" aria-label="Dinlə">'
+    + '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>'
+    + '<div class="t"><b>' + esc(d.t) + '</b><span class="st">' + esc(d.tip) + ' · ' + esc(d.sure)
+    + '</span></div></div><audio preload="none" hidden></audio>'
+  + '<div class="sub">Dinləmədən əvvəl bu üç ifadəyə baxın</div><div class="bank">'
+  + d.soz.map(s => '<div class="bk"><div class="e">' + esc(s[0]) + say(s[0]) + '</div><div class="a">'
+      + esc(s[1]) + '</div></div>').join('') + '</div>'
+  + '<div class="sub">Birinci dinləmə — ümumi məna</div><div class="q">' + esc(d.umumi.q) + '</div>'
+  + '<div class="opts" data-ok="' + d.umumi.ok + '">'
+  + d.umumi.o.map(o => '<button class="opt" type="button" data-k="' + o[0] + '"><span class="l">'
+      + o[0].toUpperCase() + '</span>' + esc(o[1]) + '</button>').join('') + '</div>'
+  + '<div class="sub">İkinci dinləmə — detallar</div><div class="gap">'
+  + d.detal.map((q, i) => '<div class="gi"><div class="qq">' + (i+1) + '. ' + esc(q[0]) + '</div>'
+      + '<input data-a="' + esc(q[1]) + '" placeholder="cavabınız">'
+      + '<div class="sol" hidden>Düzgün: ' + esc(q[1].split('|')[0]) + '</div></div>').join('')
+  + '</div><div class="btns"><button class="act main" data-chk>Yoxla</button>'
+  + '<button class="act" data-tr>Transkript</button></div>'
+  + '<div class="trw" hidden><div class="tr">'
+  + d.skript.map((l, i) => '<div class="ln"><span class="sp">' + esc(l[0]) + '</span>'
+      + '<span class="e">' + esc(l[1]) + say(l[1]) + '</span>'
+      + '<span class="a">' + esc(d.terc[i] ? d.terc[i][1] : '') + '</span></div>').join('')
+  + '</div><div class="sub">Bu mətndən götürüləsi üç ifadə</div><div class="bank">'
+  + d.ifade.map(f => '<div class="bk"><div class="e">' + esc(f[0]) + say(f[0]) + '</div><div class="a">'
+      + esc(f[1]) + '</div></div>').join('') + '</div></div>';
+}
+
+const list = document.getElementById('list'), cn = document.getElementById('cn');
+let fil = 'all';
+function ciz(){
+  const v = D.filter(d => fil === 'all' || d.lvl.indexOf(fil) === 0);
+  list.innerHTML = v.map(d => '<div class="item" data-n="' + d.n + '">'
+    + '<button class="head" type="button"><span class="nn">' + esc(d.n) + '</span>'
+    + '<span class="ht"><b>' + esc(d.t) + '</b><span>' + esc(d.lvl) + ' · ' + esc(d.tip)
+    + ' · ' + esc(d.sure) + '</span></span><span class="ar">›</span></button>'
+    + '<div class="body" hidden></div></div>').join('');
+  cn.textContent = v.length + ' vahid';
+}
+
+/* MP3 varsa onu oxu, tapılmasa brauzer səsinə keç */
+function qurPlayer(bd, d){
+  const au = bd.querySelector('audio'), pl = bd.querySelector('[data-pl]');
+  const btn = pl.querySelector('.pb'), st = pl.querySelector('.st');
+  const adi = d.tip + ' · ' + d.sure;
+  let mode = 'audio', oxuyur = false;
+  au.src = 'audio/d' + d.n + '.mp3';
+  au.addEventListener('canplay', () => { au.hidden = false; });
+  au.addEventListener('ended', () => { st.textContent = adi; });
+  au.addEventListener('error', () => { mode = 'speech'; au.hidden = true; });
+
+  function danis(){
+    if (!SY){ st.textContent = 'bu brauzerdə səs yoxdur'; return; }
+    if (oxuyur){ SY.cancel(); oxuyur = false; st.textContent = 'dayandırıldı'; return; }
+    oxuyur = true; let i = 0; st.textContent = 'brauzer səsi ilə oxunur…';
+    const vs = SY.getVoices().filter(v => /^en/i.test(v.lang));
+    (function next(){
+      if (i >= d.skript.length || !oxuyur){ oxuyur = false; st.textContent = adi; return; }
+      const u = new SpeechSynthesisUtterance(d.skript[i][1]);
+      u.lang = 'en-GB'; u.rate = .92;
+      if (vs.length > 1) u.voice = vs[i % 2];
+      else if (vs.length) u.voice = vs[0];
+      u.onend = () => { i++; setTimeout(next, 260); };
+      u.onerror = () => { oxuyur = false; st.textContent = 'səs oxunmadı'; };
+      SY.speak(u);
+    })();
+  }
+
+  btn.addEventListener('click', () => {
+    if (mode === 'speech'){ danis(); return; }
+    if (!au.paused){ au.pause(); st.textContent = adi; return; }
+    const v = au.play();
+    if (v && v.then){
+      v.then(() => { au.hidden = false; st.textContent = 'oxunur…'; })
+       .catch(() => { mode = 'speech'; au.hidden = true; danis(); });
+    } else { st.textContent = 'oxunur…'; }
+  });
+}
+
+list.addEventListener('click', e => {
+  const h = e.target.closest('.head');
+  if (h){
+    const it = h.parentElement, bd = it.querySelector('.body');
+    if (!bd.innerHTML){
+      const d = D.find(x => x.n === it.dataset.n);
+      bd.innerHTML = govde(d);
+      qurPlayer(bd, d);
+    }
+    bd.hidden = !bd.hidden; it.classList.toggle('open', !bd.hidden);
+    return;
+  }
+  const o = e.target.closest('.opt');
+  if (o){
+    const g = o.closest('.opts');
+    g.querySelectorAll('.opt').forEach(x => x.classList.remove('ok','no'));
+    o.classList.add(o.dataset.k === g.dataset.ok ? 'ok' : 'no');
+    if (o.dataset.k !== g.dataset.ok) g.querySelector('[data-k="' + g.dataset.ok + '"]').classList.add('ok');
+    return;
+  }
+  const c = e.target.closest('[data-chk]');
+  if (c){
+    c.closest('.body').querySelectorAll('.gi').forEach(gi => {
+      const i = gi.querySelector('input');
+      const ok = i.dataset.a.split('|').some(a => nrm(a) === nrm(i.value));
+      i.classList.toggle('ok', ok);
+      i.classList.toggle('no', !ok && i.value.trim() !== '');
+      gi.querySelector('.sol').hidden = ok || i.value.trim() === '';
+    });
+    return;
+  }
+  const t = e.target.closest('[data-tr]');
+  if (t){
+    const el = t.closest('.body').querySelector('.trw');
+    el.hidden = !el.hidden;
+    t.textContent = el.hidden ? 'Transkript' : 'Transkripti gizlət';
+  }
+});
+
+document.querySelector('.tools').addEventListener('click', e => {
+  const b = e.target.closest('.tab'); if (!b) return;
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); fil = b.dataset.f; ciz();
+});
+ciz();
+</script>
+</body>
+</html>
