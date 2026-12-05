@@ -1,0 +1,7 @@
+# Lazy Student
+# Saytın bütün səhifələrində <meta name="robots" content="noindex"> var.
+# Ona görə burada heç nə bağlanmır: axtarış botu səhifəni oxuya bilməsə,
+# "noindex" göstərişini də görməz və ünvanı yenə siyahıya sala bilər.
+
+User-agent: *
+Allow: /
