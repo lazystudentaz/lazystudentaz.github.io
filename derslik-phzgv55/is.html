@@ -1,0 +1,1798 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>Lazy Student — İş ingiliscəsi</title>
+<meta name="description" content="Lazy Student · İş ingiliscəsi — 8 modul: e-mail, zəng, iclas, təqdimat, hesabat, müsahibə, üslub. Hər modulda sadə və irəli pillə.">
+<meta property="og:title" content="Lazy Student — İş ingiliscəsi">
+<meta property="og:description" content="Lazy Student · İş ingiliscəsi — 8 modul: e-mail, zəng, iclas, təqdimat, hesabat, müsahibə, üslub. Hər modulda sadə və irəli pillə.">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316325C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FFC72C' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+img{max-width:100%}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<title>Lazy Student — İş ingiliscəsi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Lazy Student — dörd rəng: tünd göy, ağ, sarı, yaşıl.
+   Səhifə göydür, məzmun ağ panellərin üstündə oturur.
+   Dərs vurğuları eyni ailədən seçilir: sarı → yaşıl → mavi → göy. */
+:root{
+  --page:#0E2446; --panel:#16325C; --raised:#1E3F6E; --deep:#0A1B35;
+  --fg:#EDF3FC; --muted:#A8BCD8; --faint:#7D93B4;
+  --line:rgba(237,243,252,.16); --line2:rgba(237,243,252,.08);
+  --y:#FFC72C; --g:#2FA866; --bl:#4A8FD8;
+  --yt:#FFD35C; --gt:#6FD49A; --blt:#8CBCF0;
+  --bad:#FF9B8A; --badt:#FF9B8A; --badbg:rgba(255,155,138,.14);
+  --goodbg:rgba(111,212,154,.14);
+  --ink:#0C1C36; --sh:none;
+  color-scheme:dark;
+  --d:"Fraunces",Georgia,serif;
+  --b:"Inter",system-ui,-apple-system,sans-serif;
+  --m:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:light){ :root:not([data-theme="dark"]){
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --deep:#102847;
+  --fg:#1A1815; --muted:#58524A; --faint:#8A8274;
+  --line:rgba(26,24,21,.16); --line2:rgba(26,24,21,.07);
+  --yt:#8A6600; --gt:#1C7A47; --blt:#1B5FA8;
+  --badt:#AC3A28; --badbg:rgba(172,58,40,.08);
+  --goodbg:rgba(28,122,71,.09);
+  --sh:0 1px 2px rgba(10,20,40,.07),0 16px 38px -22px rgba(10,20,40,.40);
+  color-scheme:light;
+}}
+:root[data-theme="light"]{
+  --page:#16325C; --panel:#FFFDF8; --raised:#F4EFE3; --deep:#102847;
+  --fg:#1A1815; --muted:#58524A; --faint:#8A8274;
+  --line:rgba(26,24,21,.16); --line2:rgba(26,24,21,.07);
+  --yt:#8A6600; --gt:#1C7A47; --blt:#1B5FA8;
+  --badt:#AC3A28; --badbg:rgba(172,58,40,.08);
+  --goodbg:rgba(28,122,71,.09);
+  --sh:0 1px 2px rgba(10,20,40,.07),0 16px 38px -22px rgba(10,20,40,.40);
+  color-scheme:light;
+}
+
+/* dərs vurğuları — dörd rəngin daxilində fırlanır */
+.p0,.p1,.p4,.p7,.p10,.p13,.p16{--acc:#FFC72C;--act:light-dark(#8A6600,#FFD35C);--aink:#0C1C36}
+.pr{--acc:light-dark(#16325C,#C9D7EC);--act:light-dark(#16325C,#C9D7EC);--aink:light-dark(#FFFFFF,#0C1C36)}
+.p2,.p5,.p8,.p11,.p14{--acc:#35BA73;--act:light-dark(#1C7A47,#6FD49A);--aink:#062510}
+.p3,.p6,.p9,.p12,.p15{--acc:#67A8E8;--act:light-dark(#1B5FA8,#8CBCF0);--aink:#0A1A2E}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--fg);font-family:var(--b);
+  font-size:17px;line-height:1.66;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);
+  z-index:30;background:var(--deep)}
+
+.wrap{display:grid;grid-template-columns:286px minmax(0,1fr);
+  max-width:1240px;margin:0 auto;align-items:start}
+
+/* ---------- indeks ---------- */
+.idx{position:sticky;top:env(safe-area-inset-top,0px);height:100dvh;overflow-y:auto;
+  background:var(--deep);border-right:1px solid rgba(255,255,255,.07);
+  padding-block:30px 40px;
+  padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:22px;
+  color:#EDF3FC}
+.brandrow{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+.brand{font-family:var(--d);font-weight:600;font-size:20px;letter-spacing:-.02em;color:#fff}
+.lvl{font-family:var(--m);font-size:11.5px;font-weight:700;color:#0C1C36;
+  background:var(--y);border-radius:4px;padding:2px 8px}
+.idx .cap{font-size:13px;color:#8FA6C6;margin-bottom:22px}
+.idx ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1px}
+.idx a{display:grid;grid-template-columns:26px 1fr 14px;gap:10px;align-items:center;
+  text-decoration:none;color:#B6C8E2;padding:9px 11px;border-radius:6px;
+  font-size:14.5px;line-height:1.3;border-left:2px solid transparent}
+.idx a .no{font-family:var(--m);font-size:11px;font-weight:500;color:#6F86A8}
+.idx a:hover{background:rgba(255,255,255,.05);color:#fff}
+.idx a.live .no{color:var(--acc)}
+.idx a.on{background:rgba(255,255,255,.07);border-left-color:var(--acc);color:#fff}
+.idx a .tick{font-size:12px;color:#6FD49A;opacity:0;text-align:center}
+.idx a.done .tick{opacity:1}
+.idx a.rv{font-size:13.5px;font-style:italic}
+.idx a.rv .no{font-style:normal}
+.idx a.soon{opacity:.36;pointer-events:none}
+
+/* ---------- saytdaxili naviqasiya ---------- */
+.sitenav{display:flex;flex-direction:column;gap:6px;margin:20px 0 0;
+  padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
+.sitenav a{display:block;text-decoration:none;font-size:13.5px;font-weight:600;
+  color:#C4D4EA;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:7px;padding:8px 12px}
+.sitenav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.sitenav a:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.sitenav a.home{color:#0C1C36;background:var(--y);border-color:var(--y)}
+.sitenav a.home:hover{background:#FFD35C;color:#0C1C36}
+@media (max-width:880px){ .sitenav{display:none} .idx.open .sitenav{display:flex} }
+.idxfoot{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);
+  font-size:12.5px;color:#8FA6C6;line-height:1.5}
+
+/* ---------- çərçivə ---------- */
+.main{min-width:0}
+.band{padding-block:14px;
+  padding-left:max(18px,env(safe-area-inset-left,0px));
+  padding-right:max(18px,env(safe-area-inset-right,0px))}
+.inner{max-width:720px;margin:0 auto;background:var(--panel);
+  border-radius:12px;padding:44px 46px;box-shadow:var(--sh)}
+.hero .inner,.foot .inner{background:none;box-shadow:none;padding:0}
+.hero .kbd{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.28);color:#fff}
+.hero{padding-block:46px 26px}
+.foot{padding-block:22px 72px}
+
+/* ---------- hero ---------- */
+.rail{height:4px;border-radius:999px;margin-bottom:26px;
+  background:linear-gradient(90deg,var(--y) 0 33%,var(--g) 33% 66%,var(--bl) 66% 100%)}
+h1{font-family:var(--d);font-weight:600;font-size:clamp(32px,5.6vw,46px);
+  line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;color:#fff;text-wrap:balance}
+h1 em{font-style:normal;color:var(--y)}
+.lead{font-size:18.5px;color:#C4D4EA;margin:0 0 20px;max-width:60ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--m);font-size:11.5px;font-weight:700;border-radius:4px;padding:5px 12px}
+.chip.s{background:rgba(74,143,216,.2);color:#9CC6F2;border:1px solid #4A8FD8}
+.chip.v{background:var(--y);color:#0C1C36}
+.chip.c{background:rgba(47,168,102,.2);color:#7FDCA8;border:1px solid #2FA866}
+
+/* ---------- panel daxili ---------- */
+.lhead{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.lno{font-family:var(--m);font-size:12px;font-weight:700;color:var(--aink);
+  background:var(--acc);border-radius:5px;padding:3px 10px}
+.lcode{font-family:var(--m);font-size:12.5px;color:var(--faint)}
+h2{font-family:var(--d);font-weight:600;font-size:clamp(25px,3.8vw,33px);
+  line-height:1.15;letter-spacing:-.02em;margin:0 0 13px;color:var(--act);text-wrap:balance}
+h3{display:flex;align-items:center;gap:9px;font-family:var(--m);font-size:11px;
+  font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);
+  margin:36px 0 13px}
+h3::before{content:"";width:14px;height:2px;border-radius:2px;background:var(--acc);flex:none}
+p{margin:0 0 15px}
+.kbd{font-family:var(--m);font-size:.92em;background:var(--raised);
+  border:1px solid var(--line);border-radius:4px;padding:1px 7px;white-space:nowrap}
+b{font-weight:700}
+
+/* qayda */
+.rule{background:var(--raised);border:1px solid var(--line);
+  border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:19px 22px;margin:16px 0}
+.forms{display:grid;grid-template-columns:auto auto 1fr;gap:12px 18px;align-items:center}
+.forms .p{font-size:15.5px;color:var(--muted);text-align:right}
+.forms .v{font-family:var(--m);font-size:17px;font-weight:700;color:var(--aink);
+  background:var(--acc);border-radius:5px;padding:3px 15px;justify-self:start;white-space:nowrap}
+.forms .a{font-size:14px;color:var(--faint)}
+
+/* cümlə blokları — KİM mavi, FEL sarı, NƏ yaşıl (bütün kitabda sabit) */
+.blocks{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.blk{display:flex;flex-direction:column;gap:5px;align-items:center;
+  padding:11px 17px;border-radius:8px;min-width:0;border:1.5px solid}
+.blk .w{font-family:var(--m);font-size:17.5px;font-weight:700;line-height:1.15}
+.blk .t{font-size:10px;font-weight:800;letter-spacing:.14em;opacity:.78}
+.blk.s{background:color-mix(in srgb,var(--bl) 13%,transparent);border-color:var(--bl);color:var(--blt)}
+.blk.v{background:var(--y);border-color:var(--y);color:#0C1C36}
+.blk.c{background:color-mix(in srgb,var(--g) 15%,transparent);border-color:var(--g);color:var(--gt)}
+.blk.q{background:var(--raised);border-color:var(--line);color:var(--muted)}
+
+/* nümunələr */
+.ex{display:flex;flex-direction:column;gap:1px;margin:14px 0;
+  background:var(--line2);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ex .row{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:baseline;
+  padding:11px 16px;background:var(--raised)}
+.ex .en{font-family:var(--m);font-size:15.5px}
+.ex .en b{color:var(--yt);font-weight:700}
+.ex .en i{font-style:normal;color:var(--blt);font-weight:700}
+.ex .az{font-size:13.5px;color:var(--faint);text-align:right}
+
+/* forma şəbəkəsi */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:9px;margin:14px 0}
+.cell{background:var(--raised);border:1px solid var(--line);border-radius:8px;padding:14px 15px}
+.cell .h{font-family:var(--m);font-size:10.5px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.cell .m{font-family:var(--m);font-size:15px;line-height:1.7}
+.cell .m b{color:var(--act)}
+
+/* səhv / düz */
+.pair{display:flex;flex-direction:column;gap:7px;margin:16px 0 0}
+.pair .r{display:flex;align-items:center;gap:11px;padding:11px 16px;border-radius:8px;
+  font-family:var(--m);font-size:15.5px;line-height:1.4;background:var(--raised);
+  border:1px solid var(--line)}
+.pair .r .s{font-family:var(--b);font-weight:800;font-size:15px;flex:none;width:13px}
+.pair .r.x{border-left:3px solid var(--bad);color:var(--badt);background:var(--badbg)}
+.pair .r.v{border-left:3px solid var(--g);color:var(--gt);background:var(--goodbg)}
+.why{font-size:15px;color:var(--muted);margin:9px 0 24px}
+.why b{color:var(--act);font-weight:600}
+
+/* söz bazası */
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:14px 0}
+.words div{background:var(--raised);padding:10px 14px}
+.words .w{font-family:var(--m);font-size:14.5px;font-weight:700;color:var(--fg)}
+.words .t{font-size:13px;color:var(--faint)}
+
+/* dialoq */
+.dlg{display:flex;flex-direction:column;gap:9px;margin:14px 0}
+.bub{max-width:84%;padding:11px 16px;border-radius:12px;border:1px solid var(--line)}
+.bub .en{font-family:var(--m);font-size:15px}
+.bub .az{font-size:13px;color:var(--faint);margin-top:2px}
+.bub.a{align-self:flex-start;background:color-mix(in srgb,var(--bl) 12%,transparent);
+  border-color:color-mix(in srgb,var(--bl) 45%,transparent);border-bottom-left-radius:3px}
+.bub.b{align-self:flex-end;background:color-mix(in srgb,var(--g) 13%,transparent);
+  border-color:color-mix(in srgb,var(--g) 45%,transparent);border-bottom-right-radius:3px}
+
+/* tapşırıq */
+.task{background:var(--raised);border:1px solid var(--line);
+  border-top:3px solid var(--acc);border-radius:10px;padding:22px;margin:24px 0 0}
+.task h3{margin-top:0}
+.q{padding:14px 0;border-bottom:1px solid var(--line)}
+.q:last-of-type{border-bottom:0;padding-bottom:2px}
+.qt{font-family:var(--m);font-size:15.5px;line-height:1.8;margin-bottom:8px}
+.qt .n{color:var(--faint);font-weight:700}
+.qt .az{font-family:var(--b);font-size:13.5px;color:var(--faint);display:block;margin-top:2px}
+.qt .big{font-family:var(--b);font-size:16px;color:var(--fg)}
+input.fill{font-family:var(--m);font-size:15.5px;font-weight:700;width:9ch;
+  background:var(--panel);color:var(--fg);
+  border:1.5px solid color-mix(in srgb,var(--act) 45%,transparent);
+  border-radius:6px;padding:3px 9px;text-align:center}
+input.fill.wide{width:min(100%,32ch);text-align:left;margin-top:5px}
+input.fill:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+input.fill.ok{border-color:var(--g);color:var(--gt);background:var(--goodbg)}
+input.fill.no{border-color:var(--bad);color:var(--badt);background:var(--badbg)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:3px}
+.opt{font-family:var(--m);font-size:14.5px;font-weight:600;background:var(--panel);
+  color:var(--fg);border:1.5px solid var(--line);border-radius:7px;padding:7px 15px;cursor:pointer}
+.opt:hover{border-color:var(--acc)}
+.opt:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.opt.ok{background:var(--goodbg);border-color:var(--g);color:var(--gt)}
+.opt.no{background:var(--badbg);border-color:var(--bad);color:var(--badt)}
+.opt[disabled]{cursor:default}
+.fb{font-size:14.5px;margin-top:8px;display:none;line-height:1.55;padding:8px 12px;border-radius:7px}
+.fb.show{display:block}
+.fb.ok{color:var(--gt);background:var(--goodbg)}
+.fb.no{color:var(--badt);background:var(--badbg)}
+.fb i{font-style:normal;color:var(--muted)}
+.wo{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.slot{min-height:46px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;
+  padding:8px 10px;border-radius:8px;background:var(--panel);
+  border:1.5px dashed color-mix(in srgb,var(--act) 45%,transparent)}
+.slot:empty::before{content:attr(data-ph);color:var(--faint);font-size:14px;font-family:var(--b)}
+.bank{display:flex;flex-wrap:wrap;gap:6px}
+.chipw{font-family:var(--m);font-size:14.5px;font-weight:600;background:var(--panel);
+  color:var(--fg);border:1.5px solid var(--line);border-radius:7px;
+  padding:6px 13px;cursor:pointer}
+.chipw:hover{border-color:var(--acc)}
+.chipw:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.slot .chipw{background:color-mix(in srgb,var(--acc) 18%,transparent);
+  border-color:color-mix(in srgb,var(--acc) 50%,transparent)}
+.wo.ok .slot{border-style:solid;border-color:var(--g);background:var(--goodbg)}
+.wo.no .slot{border-style:solid;border-color:var(--bad);background:var(--badbg)}
+.taskfoot{display:flex;flex-wrap:wrap;gap:11px;align-items:center;
+  margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.btn{font-family:var(--b);font-size:14.5px;font-weight:700;background:var(--acc);
+  color:var(--aink);border:0;border-radius:7px;padding:10px 20px;cursor:pointer}
+.btn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--muted);border:1.5px solid var(--line)}
+.score{font-family:var(--m);font-size:14px;color:var(--faint)}
+.score b{color:var(--act);font-size:16px}
+
+.endnote{margin:0;color:#A8BCD8;font-size:15px}
+
+/* telefon */
+.navbtn{display:none}
+@media (max-width:880px){
+  .wrap{grid-template-columns:1fr}
+  .idx{position:static;height:auto;border-right:0;
+    border-bottom:1px solid rgba(255,255,255,.08);padding-block:20px}
+  .idx ol,.idxfoot{display:none}
+  .idx.open ol{display:flex}
+  .idx.open .idxfoot{display:block}
+  .navbtn{display:inline-flex;align-items:center;gap:7px;margin-top:11px;
+    font-family:var(--b);font-size:14px;font-weight:700;color:#0C1C36;
+    background:var(--y);border:0;border-radius:7px;padding:9px 16px;cursor:pointer}
+  .inner{padding:28px 20px;border-radius:10px}
+  .band{padding-block:9px;
+    padding-left:max(12px,env(safe-area-inset-left,0px));
+    padding-right:max(12px,env(safe-area-inset-right,0px))}
+  .hero{padding-block:28px 18px}
+  .hero .inner,.foot .inner{padding:0 6px}
+  .foot{padding-block:16px 56px}
+  .ex .row{grid-template-columns:1fr;gap:2px}
+  .ex .az{text-align:left}
+  .forms{grid-template-columns:auto auto;gap:9px 14px;justify-content:start}
+  .forms .v{white-space:normal}
+  .kbd{white-space:normal}
+  .forms .a{grid-column:1/-1;text-align:left;margin:-7px 0 5px;width:0;min-width:100%}
+  .forms .p{text-align:left}
+  .bub{max-width:93%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- səsləndirmə ---------- */
+.say{display:none}
+.tts .say{display:inline-flex;align-items:center;justify-content:center;
+  width:19px;height:19px;margin-left:7px;vertical-align:-4px;flex:none;
+  border:0;border-radius:50%;padding:0;cursor:pointer;background:transparent;
+  color:var(--acc);opacity:.78;transition:opacity .14s,background .14s,transform .14s}
+.tts .say svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+.tts .say:hover{opacity:1;background:rgba(127,127,127,.16)}
+.tts .say.on{opacity:1;background:rgba(127,127,127,.22);transform:scale(1.12)}
+.tts .say:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.tts .ex .en,.tts .bub .en{text-wrap:pretty}
+@media print{.say{display:none!important}}
+</style>
+
+<div class="wrap">
+
+  <nav class="idx" id="idx">
+    <div class="brandrow"><span class="brand">Lazy Student</span><span class="lvl">İŞ</span></div>
+    <div class="cap">8 modul · 2 təkrar · 240 tapşırıq</div>
+    <button class="navbtn" id="navbtn" aria-expanded="false">Mündəricat ▾</button>
+    <ol id="toc">
+      <li><a href="#d1" class="live p1"><span class="no">01</span><span>E-mail — açılış və bağlanış</span><span class="tick">✓</span></a></li>
+      <li><a href="#d2" class="live p2"><span class="no">02</span><span>E-mail — xahiş, razılıq, imtina</span><span class="tick">✓</span></a></li>
+      <li><a href="#d3" class="live p3"><span class="no">03</span><span>Telefon və onlayn zəng</span><span class="tick">✓</span></a></li>
+      <li><a href="#d4" class="live p4"><span class="no">04</span><span>İclas — fikir bildirmək</span><span class="tick">✓</span></a></li>
+      <li><a href="#rev1" class="live pr rv"><span class="no">↻</span><span>Təkrar · 1–4</span><span class="tick">✓</span></a></li>
+      <li><a href="#d5" class="live p5"><span class="no">05</span><span>Təqdimat — rəqəmlər və qrafiklər</span><span class="tick">✓</span></a></li>
+      <li><a href="#d6" class="live p6"><span class="no">06</span><span>Hesabat dili</span><span class="tick">✓</span></a></li>
+      <li><a href="#d7" class="live p7"><span class="no">07</span><span>Müsahibə və CV</span><span class="tick">✓</span></a></li>
+      <li><a href="#d8" class="live p8"><span class="no">08</span><span>Rəsmi və qeyri-rəsmi üslub</span><span class="tick">✓</span></a></li>
+      <li><a href="#rev2" class="live pr rv"><span class="no">↻</span><span>Təkrar · 5–8</span><span class="tick">✓</span></a></li>
+    </ol>
+    <nav class="sitenav">
+      <a class="home" href="index.html">← Bütün səviyyələr</a>
+      <a href="b2.html">← B2 səviyyəsi</a>
+    </nav>
+    <div class="idxfoot">İş ingiliscəsi — qrammatika yox, vəziyyət ardıcıllığı ilə.<br>Tövsiyə olunan başlanğıc: B1.</div>
+  </nav>
+
+  <main class="main">
+
+    <div class="hero band p0"><div class="inner">
+      <div class="rail"></div>
+      <h1>İş ingiliscəsi</h1>
+      <p class="lead">Burada qrammatika yox, <b>vəziyyətlər</b> öyrənilir: məktub yazmaq, zəng etmək, iclasda fikir bildirmək, hesabat qurmaq. Hər modulda hazır ifadə bankı iki pillədə verilir — <b>sadə</b> və <b>irəli</b> — sonra nümunə, azərbaycanlının etdiyi tipik səhv və tapşırıqlar. Tövsiyə olunan başlanğıc A2-nin sonu, B1-in əvvəlidir.</p>
+      <div class="legend">
+        <span class="chip c">SADƏ</span>
+        <span class="chip s">İRƏLİ</span>
+        <span class="chip v">TİPİK SƏHV</span>
+      </div>
+    </div></div>
+
+    <!-- ============================ MODUL 1 ============================ -->
+    <section id="d1" class="band p1"><div class="inner">
+      <div class="lhead"><span class="lno">01</span><span class="lcode">İŞ-01</span></div>
+      <h2>E-mail — açılış və bağlanış</h2>
+      <p>Bir məktubun tonunu ilk və son sətir həll edir. Ortadakı mətn qüsursuz olsa belə,
+      «Respected Mr Aliyev» yazdınızsa, oxuyan adam ilk saniyədə anlayır ki, qarşısında
+      tərcümə var. Bu modul məhz o iki sətri bağlayır — gündə on dəfə lazım olan iki sətri.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">adını bilmirsən</span><span class="v">Dear Sir or Madam,</span><span class="a">ən rəsmi · nadir hallarda</span>
+          <span class="p">soyadını bilirsən</span><span class="v">Dear Mr Aliyev,</span><span class="a">rəsmi · ən təhlükəsiz</span>
+          <span class="p">adı ilə tanışsan</span><span class="v">Dear Leyla,</span><span class="a">yarı-rəsmi · ən çox işlənən</span>
+          <span class="p">komanda daxilində</span><span class="v">Hi Leyla,</span><span class="a">qeyri-rəsmi · gündəlik</span>
+        </div>
+      </div>
+      <p>Bağlanış açılışa bağlıdır — hansı açılışdan sonra hansı bağlanışın gəldiyi
+      aşağıdakı cədvəldədir.</p>
+
+      <h3>Bağlanış</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">Dear Sir or Madam,</span><span class="v">Yours faithfully,</span><span class="a">alıcının adını bilmirsiniz</span>
+          <span class="p">Dear Mr Aliyev,</span><span class="v">Yours sincerely,</span><span class="a">alıcının adını bilirsiniz</span>
+          <span class="p">Dear Leyla, · Hi Leyla,</span><span class="v">Best regards,</span><span class="a">gündəlik yazışma</span>
+        </div>
+      </div>
+      <p>Bağlanış sətrindən sonra <b>öz adınızı</b> ayrıca sətirdə yazırsınız — aşağıdakı
+      nümunədə göründüyü kimi. Yuxarıdakı bölgü britaniya üslubudur; amerikan yazışmasında
+      <span class="kbd">faithfully</span> demək olar ki, işlənmir, hər iki halda
+      <span class="kbd">Sincerely,</span> və ya <span class="kbd">Best regards,</span> yazılır.
+      İkisi də düzdür, amma bir məktubun içində qarışdırmayın.</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>Dear Mr Aliyev,</b></span><span class="az">Hörmətli cənab Əliyev,</span></div>
+        <div class="row"><span class="en"><b>I am writing to</b> ask about the report.</span><span class="az">Hesabatla bağlı soruşmaq üçün yazıram.</span></div>
+        <div class="row"><span class="en"><b>Thank you for</b> your email.</span><span class="az">Məktubunuza görə təşəkkür edirəm.</span></div>
+        <div class="row"><span class="en"><b>I have attached</b> the file.</span><span class="az">Faylı əlavə etmişəm.</span></div>
+        <div class="row"><span class="en"><b>Best regards,</b></span><span class="az">Hörmətlə,</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I hope this email finds you well.</b></span><span class="az">Ümid edirəm, yaxşısınız.</span></div>
+        <div class="row"><span class="en"><b>I am writing with regard to</b> your request.</span><span class="az">Müraciətinizlə bağlı yazıram.</span></div>
+        <div class="row"><span class="en"><b>Further to</b> our conversation yesterday, ...</span><span class="az">Dünənki söhbətimizin davamı olaraq...</span></div>
+        <div class="row"><span class="en"><b>I look forward to hearing from you.</b></span><span class="az">Cavabınızı gözləyirəm.</span></div>
+        <div class="row"><span class="en"><b>Yours sincerely,</b><br>Esmira Məmmədova</span><span class="az">Hörmətlə,<br>Esmira Məmmədova</span></div>
+      </div>
+
+      <p><span class="kbd">Please find attached ...</span> rəsmi qəlibdir və iş yazışmasında
+      çox işlənir, amma qısa sözlə bir az ağır səslənir: <span class="kbd">Please find attached
+      the file</span> düzgündür, lakin uzun ifadə ilə daha təbii çıxır —
+      <span class="kbd">Please find attached the draft for your review</span>. Gündəlik
+      yazışmada <span class="kbd">I have attached ...</span> həmişə təhlükəsizdir.</p>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Dear Ms Hasanova,</span><span class="az">Hörmətli xanım Həsənova,</span></div>
+        <div class="row"><span class="en">I am writing with regard to the quarterly report.</span><span class="az">Rüblük hesabatla bağlı yazıram.</span></div>
+        <div class="row"><span class="en">Please find attached the draft for your review.</span><span class="az">Baxışınız üçün layihəni əlavədə göndərirəm.</span></div>
+        <div class="row"><span class="en">I would be grateful for your comments by Friday.</span><span class="az">Cüməyə qədər rəyinizi versəniz, minnətdar olaram.</span></div>
+        <div class="row"><span class="en">Yours sincerely,<br>Esmira</span><span class="az">Hörmətlə,<br>Esmira</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Respected Mr Aliyev,</div>
+        <div class="r v"><span class="s">✓</span>Dear Mr Aliyev,</div>
+      </div>
+      <p class="why">«Hörmətli» sözünü <b>birbaşa çevirmək olmur</b>. İngiliscə məktubda yeganə
+      normal açılış <b>Dear</b>-dır — bu, «əziz» demək deyil, sadəcə məktubun başlanğıc sözüdür.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Dear Mr Rashad,</div>
+        <div class="r v"><span class="s">✓</span>Dear Mr Aliyev, / Dear Rashad,</div>
+      </div>
+      <p class="why"><b>Mr</b> yalnız soyadla işlənir. Adla işlədəndə «cənab Rəşad» kimi
+      yöndəmsiz çıxır — ya soyadı yazın, ya da sadəcə adı.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I am writing for ask about the report.</div>
+        <div class="r v"><span class="s">✓</span>I am writing to ask about the report.</div>
+      </div>
+      <p class="why">Məqsəd bildirəndə <b>to + fel</b> gəlir. <b>for</b>-dan sonra isim gələ bilər
+      (<span class="kbd">for information</span>), fel yox.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Should I write "Dear Sir or Madam"?</div><div class="az">«Dear Sir or Madam» yazım?</div></div>
+        <div class="bub b"><div class="en">Only if you don't know the name. Try to find it first.</div><div class="az">Yalnız adı bilmirsənsə. Əvvəlcə tapmağa çalış.</div></div>
+        <div class="bub a"><div class="en">I know her surname — Hasanova.</div><div class="az">Soyadını bilirəm — Həsənova.</div></div>
+        <div class="bub b"><div class="en">Then write "Dear Ms Hasanova" and close with "Yours sincerely".</div><div class="az">Onda «Dear Ms Hasanova» yaz, sonda «Yours sincerely».</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">attach</div><div class="t">əlavə etmək</div></div>
+        <div><div class="w">attachment</div><div class="t">əlavə (fayl)</div></div>
+        <div><div class="w">draft</div><div class="t">layihə, ilkin variant</div></div>
+        <div><div class="w">review</div><div class="t">baxış, nəzərdən keçirmə</div></div>
+        <div><div class="w">regards</div><div class="t">salamlar (bağlanışda)</div></div>
+        <div><div class="w">recipient</div><div class="t">alıcı</div></div>
+        <div><div class="w">subject line</div><div class="t">mövzu sətri</div></div>
+        <div><div class="w">reply</div><div class="t">cavab vermək</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t1"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t1">Yoxla</button>
+          <button class="btn ghost" data-reset="t1">Təmizlə</button>
+          <span class="score" id="s-t1"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 2 ============================ -->
+    <section id="d2" class="band p2"><div class="inner">
+      <div class="lhead"><span class="lno">02</span><span class="lcode">İŞ-02</span></div>
+      <h2>E-mail — xahiş, razılıq, imtina</h2>
+      <p>Azərbaycanca xahiş birbaşa olur: «bunu göndərin». İngiliscə eyni cümlə
+      <span class="kbd">Send me this</span> kimi çıxır və əmr səslənir. Fərq nəzakətdə deyil,
+      <b>quruluşdadır</b>: ingilis dilində xahiş sual formasına salınır. İmtina da belədir —
+      «yox» sözü demədən imtina etmək burada normadır.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">adi xahiş</span><span class="v">Could you send ...?</span><span class="a">göndərə bilərsinizmi?</span>
+          <span class="p">yumşaq xahiş</span><span class="v">Would you mind sending ...?</span><span class="a">zəhmət olmasa, göndərərsinizmi?</span>
+          <span class="p">rəsmi xahiş</span><span class="v">I would be grateful if you could ...</span><span class="a">...etsəniz, minnətdar olaram</span>
+          <span class="p">imtina</span><span class="v">I'm afraid I won't be able to ...</span><span class="a">təəssüf ki, bacarmayacağam</span>
+        </div>
+      </div>
+      <p>Bir qayda yadda saxlayın: <b>xahiş nə qədər uzundursa, bir o qədər nəzakətlidir</b>.
+      <span class="kbd">Send it.</span> → <span class="kbd">Can you send it?</span> →
+      <span class="kbd">Could you send it?</span> → <span class="kbd">I would be grateful if you could send it.</span>
+      Uzunluq burada vaxt itkisi deyil, hörmət ölçüsüdür.</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>Could you</b> check this, please?</span><span class="az">Bunu yoxlaya bilərsinizmi?</span></div>
+        <div class="row"><span class="en"><b>Can you let me know</b> by Friday?</span><span class="az">Cüməyə qədər xəbər verə bilərsinizmi?</span></div>
+        <div class="row"><span class="en"><b>Of course,</b> I'll do it today.</span><span class="az">Əlbəttə, bu gün edəcəyəm.</span></div>
+        <div class="row"><span class="en"><b>I'm afraid</b> I can't today.</span><span class="az">Təəssüf ki, bu gün bacarmıram.</span></div>
+        <div class="row"><span class="en"><b>Sorry for the delay.</b></span><span class="az">Gecikməyə görə üzr istəyirəm.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>Would you mind</b> sending it again?</span><span class="az">Zəhmət olmasa, bir də göndərərsinizmi?</span></div>
+        <div class="row"><span class="en"><b>I would be grateful if you could</b> confirm.</span><span class="az">Təsdiqləsəniz, minnətdar olaram.</span></div>
+        <div class="row"><span class="en"><b>Unfortunately, we are unable to</b> meet that deadline.</span><span class="az">Təəssüf ki, o müddətə çata bilmirik.</span></div>
+        <div class="row"><span class="en"><b>Would it be possible to</b> move the meeting?</span><span class="az">İclası köçürmək mümkündürmü?</span></div>
+        <div class="row"><span class="en"><b>I apologise for</b> the inconvenience.</span><span class="az">Narahatlığa görə üzr istəyirəm.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Dear Rashad,</span><span class="az">Hörmətli Rəşad,</span></div>
+        <div class="row"><span class="en">Thank you for sending the figures.</span><span class="az">Rəqəmləri göndərdiyinizə görə təşəkkür edirəm.</span></div>
+        <div class="row"><span class="en">Would it be possible to add last year's data as well?</span><span class="az">Keçən ilin məlumatlarını da əlavə etmək mümkündürmü?</span></div>
+        <div class="row"><span class="en">I'm afraid we won't be able to finish without it.</span><span class="az">Təəssüf ki, onsuz bitirə bilməyəcəyik.</span></div>
+        <div class="row"><span class="en">Thank you in advance.</span><span class="az">Əvvəlcədən təşəkkür edirəm.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I want you to send the report.</div>
+        <div class="r v"><span class="s">✓</span>Could you send the report, please?</div>
+      </div>
+      <p class="why">«İstəyirəm» azərbaycanca normaldır, ingiliscə isə <b>I want you to</b>
+      rəhbərin işçiyə dediyi tondur. Həmkara yazanda sual forması seçin.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>No, I can't come.</div>
+        <div class="r v"><span class="s">✓</span>I'm afraid I won't be able to come.</div>
+      </div>
+      <p class="why">İş yazışmasında <b>«No»</b> ilə başlamaq kəskindir. <b>I'm afraid</b> cümləni
+      yumşaldır və imtinanı qəbul edilən edir — bizdəki «təəssüf ki»nin eynisi.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Would you mind to send it?</div>
+        <div class="r v"><span class="s">✓</span>Would you mind sending it?</div>
+      </div>
+      <p class="why"><b>mind</b> felindən sonra həmişə <b>-ing</b> gəlir. Bunu B1-in 12-ci
+      dərsində görmüşük — burada sadəcə iş yazışmasına düşür.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Could you look at the file before the meeting?</div><div class="az">İclasdan əvvəl fayla baxa bilərsinizmi?</div></div>
+        <div class="bub b"><div class="en">I'm afraid I won't have time today.</div><div class="az">Təəssüf ki, bu gün vaxtım olmayacaq.</div></div>
+        <div class="bub a"><div class="en">Would tomorrow morning work?</div><div class="az">Sabah səhər uyğundurmu?</div></div>
+        <div class="bub b"><div class="en">Yes, that works. I'll send my comments by ten.</div><div class="az">Bəli, uyğundur. Ona qədər rəyimi göndərərəm.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">confirm</div><div class="t">təsdiqləmək</div></div>
+        <div><div class="w">request</div><div class="t">xahiş, müraciət</div></div>
+        <div><div class="w">approve</div><div class="t">təsdiq etmək</div></div>
+        <div><div class="w">postpone</div><div class="t">təxirə salmaq</div></div>
+        <div><div class="w">inconvenience</div><div class="t">narahatlıq</div></div>
+        <div><div class="w">in advance</div><div class="t">əvvəlcədən</div></div>
+        <div><div class="w">urgent</div><div class="t">təcili</div></div>
+        <div><div class="w">as soon as possible</div><div class="t">mümkün qədər tez</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t2"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t2">Yoxla</button>
+          <button class="btn ghost" data-reset="t2">Təmizlə</button>
+          <span class="score" id="s-t2"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 3 ============================ -->
+    <section id="d3" class="band p3"><div class="inner">
+      <div class="lhead"><span class="lno">03</span><span class="lcode">İŞ-03</span></div>
+      <h2>Telefon və onlayn zəng</h2>
+      <p>Zəngdə mətni görmürsən, düzəltməyə vaxt yoxdur və qarşı tərəf gözləyir. Ona görə
+      burada söz ehtiyatı yox, <b>hazır cümlələr</b> işləyir. Aşağıdakı on-on beş cümləni
+      əzbər bilsəniz, zənglərin doxsan faizini keçirsiniz.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">cavab verirsən</span><span class="v">Hello, Esmira speaking.</span><span class="a">Salam, Esmiradır.</span>
+          <span class="p">kimliyi soruşursan</span><span class="v">Who's calling, please?</span><span class="a">Kimdir, zəhmət olmasa?</span>
+          <span class="p">eşitmədin</span><span class="v">Sorry, could you repeat that?</span><span class="a">Bağışlayın, təkrar edə bilərsiniz?</span>
+          <span class="p">gözlətmək</span><span class="v">Could you hold on a moment?</span><span class="a">Bir az gözləyə bilərsiniz?</span>
+        </div>
+      </div>
+      <p>Əlaqə pisdirsə, günah sizdə deyil — amma onu demək də sizin işinizdir:
+      <span class="kbd">You're breaking up</span> (səs kəsilir),
+      <span class="kbd">I can't hear you very well</span> (yaxşı eşitmirəm),
+      <span class="kbd">Let me call you back</span> (geri zəng edim).</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>Hello, this is</b> Esmira from the Central Branch.</span><span class="az">Salam, Mərkəzi Filialdan Esmiradır.</span></div>
+        <div class="row"><span class="en"><b>Can I speak to</b> Mr Aliyev, please?</span><span class="az">Cənab Əliyevlə danışa bilərəmmi?</span></div>
+        <div class="row"><span class="en"><b>Sorry, I didn't catch that.</b></span><span class="az">Bağışlayın, tuta bilmədim.</span></div>
+        <div class="row"><span class="en"><b>Could you speak more slowly, please?</b></span><span class="az">Daha yavaş danışa bilərsinizmi?</span></div>
+        <div class="row"><span class="en"><b>Thanks for calling.</b></span><span class="az">Zəng etdiyinizə görə sağ olun.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I'm calling about</b> the invoice we received.</span><span class="az">Aldığımız hesab-faktura ilə bağlı zəng edirəm.</span></div>
+        <div class="row"><span class="en"><b>Would you like me to</b> send that by email?</span><span class="az">Onu e-mail ilə göndərimmi?</span></div>
+        <div class="row"><span class="en"><b>Let me just check</b> and get back to you.</span><span class="az">Yoxlayıb sizə qayıdım.</span></div>
+        <div class="row"><span class="en"><b>Sorry, you're breaking up.</b></span><span class="az">Bağışlayın, səsiniz kəsilir.</span></div>
+        <div class="row"><span class="en"><b>Just to confirm,</b> the meeting is at ten.</span><span class="az">Təsdiqləmək üçün: iclas saat ondadır.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Good morning, Central Branch, Esmira speaking.</span><span class="az">Sabahınız xeyir, Mərkəzi Filial, Esmiradır.</span></div>
+        <div class="row"><span class="en">Hello, this is Tom from Baker Ltd.</span><span class="az">Salam, Baker Ltd-dən Tomdur.</span></div>
+        <div class="row"><span class="en">How can I help you?</span><span class="az">Sizə necə kömək edə bilərəm?</span></div>
+        <div class="row"><span class="en">I'm calling about last week's invoice.</span><span class="az">Keçən həftəki hesab-faktura ilə bağlı zəng edirəm.</span></div>
+        <div class="row"><span class="en">Let me just check and get back to you.</span><span class="az">Yoxlayıb sizə qayıdım.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Who are you?</div>
+        <div class="r v"><span class="s">✓</span>Who's calling, please?</div>
+      </div>
+      <p class="why">Sözbəsöz «kimsən?» kobud səslənir. Telefonda hazır forma
+      <b>Who's calling</b>-dır — başqa heç nə demək lazım deyil.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I am Esmira.</div>
+        <div class="r v"><span class="s">✓</span>This is Esmira. / Esmira speaking.</div>
+      </div>
+      <p class="why">Telefonda özünü <b>I am</b> ilə təqdim etmirlər. Üzbəüz görüşdə
+      <span class="kbd">I'm Esmira</span> düzdür, zəngdə isə <b>This is</b>.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I don't understand you.</div>
+        <div class="r v"><span class="s">✓</span>Sorry, could you repeat that?</div>
+      </div>
+      <p class="why">Birinci cümlə günahı qarşı tərəfə yükləyir. İkincisi eyni şeyi deyir,
+      amma <b>söhbəti davam etdirir</b> — zəngdə bu fərq böyükdür.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Hello, could I speak to Ms Hasanova?</div><div class="az">Salam, xanım Həsənova ilə danışa bilərəmmi?</div></div>
+        <div class="bub b"><div class="en">She's in a meeting. Can I take a message?</div><div class="az">O, iclasdadır. Mesajınızı qəbul edim?</div></div>
+        <div class="bub a"><div class="en">Yes, please. Could you ask her to call me back?</div><div class="az">Bəli. Geri zəng etməsini xahiş edə bilərsinizmi?</div></div>
+        <div class="bub b"><div class="en">Of course. Could I have your number?</div><div class="az">Əlbəttə. Nömrənizi ala bilərəm?</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">hold on</div><div class="t">gözləmək (telefonda)</div></div>
+        <div><div class="w">put through</div><div class="t">bağlamaq (zəngi)</div></div>
+        <div><div class="w">take a message</div><div class="t">mesaj qəbul etmək</div></div>
+        <div><div class="w">call back</div><div class="t">geri zəng etmək</div></div>
+        <div><div class="w">get back to you</div><div class="t">sizə qayıtmaq (cavabla)</div></div>
+        <div><div class="w">break up</div><div class="t">səs kəsilmək</div></div>
+        <div><div class="w">invoice</div><div class="t">hesab-faktura</div></div>
+        <div><div class="w">extension</div><div class="t">daxili nömrə</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t3"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t3">Yoxla</button>
+          <button class="btn ghost" data-reset="t3">Təmizlə</button>
+          <span class="score" id="s-t3"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 4 ============================ -->
+    <section id="d4" class="band p4"><div class="inner">
+      <div class="lhead"><span class="lno">04</span><span class="lcode">İŞ-04</span></div>
+      <h2>İclas — fikir bildirmək</h2>
+      <p>İclasda iki çətinlik var: söz almaq və razı olmadığını demək. İkisi də hazır
+      quruluşlarla həll olunur. İngilis iş mədəniyyətində birbaşa <span class="kbd">You are wrong</span>
+      demirlər — bu, mübahisəni dayandırır. Əvəzinə fikri öz üzərinə götürürlər:
+      «mən başqa cür görürəm».</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">razılıq</span><span class="v">I agree with you.</span><span class="a">sizinlə razıyam</span>
+          <span class="p">yumşaq etiraz</span><span class="v">I see it differently.</span><span class="a">mən başqa cür görürəm</span>
+          <span class="p">söz almaq</span><span class="v">Can I just add something?</span><span class="a">bir şey əlavə edə bilərəm?</span>
+          <span class="p">aydınlaşdırmaq</span><span class="v">Just to be clear, ...</span><span class="a">dəqiqləşdirmək üçün...</span>
+        </div>
+      </div>
+      <p>Qərar mərhələsində üç cümlə kifayətdir:
+      <span class="kbd">Shall we move on?</span> (keçək?),
+      <span class="kbd">Let's come back to this later</span> (buna sonra qayıdaq),
+      <span class="kbd">So, to sum up ...</span> (yekunlaşdırsaq...).</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I agree.</b></span><span class="az">Razıyam.</span></div>
+        <div class="row"><span class="en"><b>I'm not sure about that.</b></span><span class="az">Bundan əmin deyiləm.</span></div>
+        <div class="row"><span class="en"><b>Can I say something?</b></span><span class="az">Bir şey deyə bilərəm?</span></div>
+        <div class="row"><span class="en"><b>What do you think?</b></span><span class="az">Siz necə düşünürsünüz?</span></div>
+        <div class="row"><span class="en"><b>That's a good point.</b></span><span class="az">Bu, yaxşı fikirdir.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I see your point, but</b> the figures say otherwise.</span><span class="az">Fikrinizi başa düşürəm, amma rəqəmlər başqa şey deyir.</span></div>
+        <div class="row"><span class="en"><b>I'd like to come back to</b> what Leyla said.</span><span class="az">Leylanın dediyinə qayıtmaq istərdim.</span></div>
+        <div class="row"><span class="en"><b>Could we park that</b> for now?</span><span class="az">Onu hələlik kənara qoya bilərikmi?</span></div>
+        <div class="row"><span class="en"><b>From our side,</b> the main concern is the deadline.</span><span class="az">Bizim tərəfdən əsas narahatlıq son müddətdir.</span></div>
+        <div class="row"><span class="en"><b>So, to sum up,</b> we agreed on three things.</span><span class="az">Yekunlaşdırsaq, üç məsələdə razılaşdıq.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Shall we start with the budget?</span><span class="az">Büdcədən başlayaq?</span></div>
+        <div class="row"><span class="en">I see your point, but we don't have the data yet.</span><span class="az">Fikrinizi başa düşürəm, amma hələ məlumat yoxdur.</span></div>
+        <div class="row"><span class="en">Just to be clear, are we talking about this quarter?</span><span class="az">Dəqiqləşdirək: bu rübdən danışırıq?</span></div>
+        <div class="row"><span class="en">Could we park that and move on?</span><span class="az">Onu kənara qoyub davam edə bilərikmi?</span></div>
+        <div class="row"><span class="en">So, to sum up, Leyla will send the figures on Monday.</span><span class="az">Yekunlaşdırsaq, Leyla rəqəmləri bazar ertəsi göndərəcək.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I am agree with you.</div>
+        <div class="r v"><span class="s">✓</span>I agree with you.</div>
+      </div>
+      <p class="why">«Razıyam» sözündəki <b>-am</b> bizi aldadır. <b>agree</b> özü feldir —
+      cümlədə ikinci felə yer yoxdur. İclasda ən çox eşidilən səhv budur.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>You are wrong.</div>
+        <div class="r v"><span class="s">✓</span>I see it differently.</div>
+      </div>
+      <p class="why">Birinci cümlə adamı müdafiəyə keçirir. İkincisi eyni fikri deyir,
+      amma <b>mübahisəni açıq saxlayır</b>.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Excuse me, I want to speak.</div>
+        <div class="r v"><span class="s">✓</span>Sorry, can I just add something?</div>
+      </div>
+      <p class="why"><b>just</b> sözü burada sehrli işləyir: xahişi kiçildir, söz almağı
+      asanlaşdırır. İngiliscə iclas dilində ən çox işlənən sözlərdən biridir.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">I think we should postpone the launch.</div><div class="az">Məncə, başlanğıcı təxirə salmalıyıq.</div></div>
+        <div class="bub b"><div class="en">I see your point, but the client is waiting.</div><div class="az">Fikrinizi başa düşürəm, amma müştəri gözləyir.</div></div>
+        <div class="bub a"><div class="en">Sorry, can I just add something?</div><div class="az">Bağışlayın, bir şey əlavə edə bilərəm?</div></div>
+        <div class="bub b"><div class="en">Of course. Go ahead.</div><div class="az">Əlbəttə. Buyurun.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">agenda</div><div class="t">iclasın gündəliyi</div></div>
+        <div><div class="w">minutes</div><div class="t">iclas protokolu</div></div>
+        <div><div class="w">point</div><div class="t">fikir, məqam</div></div>
+        <div><div class="w">concern</div><div class="t">narahatlıq</div></div>
+        <div><div class="w">move on</div><div class="t">davam etmək, keçmək</div></div>
+        <div><div class="w">sum up</div><div class="t">yekunlaşdırmaq</div></div>
+        <div><div class="w">come back to</div><div class="t">qayıtmaq (mövzuya)</div></div>
+        <div><div class="w">go ahead</div><div class="t">buyurun, davam edin</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t4"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t4">Yoxla</button>
+          <button class="btn ghost" data-reset="t4">Təmizlə</button>
+          <span class="score" id="s-t4"></span>
+        </div>
+      </div>
+    </div></section>
+    <section id="rev1" class="band pr"><div class="inner">
+      <div class="lhead"><span class="lno">Təkrar</span><span class="lcode">modul 1–4</span></div>
+      <h2>Birinci təkrar — yazışma və danışıq</h2>
+      <p>Dörd modul bitdi: e-mail, xahiş və imtina, zəng, iclas. Bu blokda suallar
+      <b>qarışıqdır</b> — hansı moduldan olduğu yazılmır. Real iş günündə də belədir:
+      heç kim sizə «indi nəzakətli xahiş qur» demir.</p>
+      <p style="color:var(--faint);font-size:15px">Bir neçə səhv normaldır.
+      Səhv etdiyiniz mövzunun moduluna qayıdın, sonra təkrar cəhd edin.</p>
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="r1"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="r1">Yoxla</button>
+          <button class="btn ghost" data-reset="r1">Təmizlə</button>
+          <span class="score" id="s-r1"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 5 ============================ -->
+    <section id="d5" class="band p5"><div class="inner">
+      <div class="lhead"><span class="lno">05</span><span class="lcode">İŞ-05</span></div>
+      <h2>Təqdimat — rəqəmlər və qrafiklər</h2>
+      <p>Təqdimatda dinləyici slaydı görür, amma <b>harada olduğunu</b> sizin sözlərinizdən
+      anlayır. Ona görə təqdimatın dili iki hissədən ibarətdir: yol göstərən cümlələr
+      («indi buraya keçirik») və rəqəmi oxuyan cümlələr («on faiz artıb»). İkisi də qapalı
+      siyahıdır — öyrənmək çətin deyil.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">başlayırsan</span><span class="v">Today I'd like to talk about ...</span><span class="a">bu gün ... haqqında danışmaq istərdim</span>
+          <span class="p">keçid edirsən</span><span class="v">Let's move on to ...</span><span class="a">... keçək</span>
+          <span class="p">qrafiki göstərirsən</span><span class="v">As you can see from this chart, ...</span><span class="a">bu qrafikdən göründüyü kimi...</span>
+          <span class="p">yekunlaşdırırsan</span><span class="v">To sum up, ...</span><span class="a">yekunlaşdırsaq...</span>
+        </div>
+      </div>
+      <p>Rəqəmlərdə bir qayda hər şeyi həll edir:
+      <span class="kbd">by</span> — <b>nə qədər</b> dəyişib,
+      <span class="kbd">to</span> — <b>hara</b> çatıb.
+      <span class="kbd">Sales rose by 10%</span> (on faiz artdı) ≠
+      <span class="kbd">Sales rose to 10%</span> (on faizə qalxdı).</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Sales <b>went up</b> last year.</span><span class="az">Satış keçən il artdı.</span></div>
+        <div class="row"><span class="en">Costs <b>went down</b> in March.</span><span class="az">Xərclər martda azaldı.</span></div>
+        <div class="row"><span class="en">The number <b>stayed the same</b>.</span><span class="az">Rəqəm dəyişmədi.</span></div>
+        <div class="row"><span class="en"><b>This chart shows</b> the monthly figures.</span><span class="az">Bu qrafik aylıq rəqəmləri göstərir.</span></div>
+        <div class="row"><span class="en"><b>Let's move on to</b> the next slide.</span><span class="az">Növbəti slayda keçək.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Revenue <b>rose by</b> 12% <b>compared with</b> last year.</span><span class="az">Gəlir keçən illə müqayisədə 12% artdı.</span></div>
+        <div class="row"><span class="en">There was <b>a sharp fall</b> in the second quarter.</span><span class="az">İkinci rübdə kəskin azalma oldu.</span></div>
+        <div class="row"><span class="en">Expenses <b>remained stable</b> throughout the year.</span><span class="az">Xərclər il boyu sabit qaldı.</span></div>
+        <div class="row"><span class="en">These three regions <b>account for</b> half of the total.</span><span class="az">Bu üç region ümumi həcmin yarısını təşkil edir.</span></div>
+        <div class="row"><span class="en"><b>I'd like to draw your attention to</b> the red line.</span><span class="az">Diqqətinizi qırmızı xəttə yönəltmək istərdim.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Good morning. Today I'd like to talk about last year's results.</span><span class="az">Sabahınız xeyir. Bu gün keçən ilin nəticələrindən danışmaq istərdim.</span></div>
+        <div class="row"><span class="en">As you can see from this chart, revenue rose by 12%.</span><span class="az">Bu qrafikdən göründüyü kimi, gəlir 12% artdı.</span></div>
+        <div class="row"><span class="en">However, there was a sharp fall in the second quarter.</span><span class="az">Lakin ikinci rübdə kəskin azalma oldu.</span></div>
+        <div class="row"><span class="en">Let's move on to the reasons for that.</span><span class="az">Onun səbəblərinə keçək.</span></div>
+        <div class="row"><span class="en">To sum up, the year ended better than expected.</span><span class="az">Yekunlaşdırsaq, il gözləniləndən yaxşı bitdi.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Sales increased 10%.</div>
+        <div class="r v"><span class="s">✓</span>Sales increased by 10%.</div>
+      </div>
+      <p class="why">Dəyişmənin <b>həcmi</b> deyilirsə, <b>by</b> mütləqdir. Azərbaycanca
+      «10 faiz artdı» deyirik, ön söz yoxdur — ingiliscə isə onsuz cümlə yarımçıq qalır.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>In this slide you can see the data.</div>
+        <div class="r v"><span class="s">✓</span>On this slide you can see the data.</div>
+      </div>
+      <p class="why">Slayd, səhifə, ekran — <b>səth</b> sayılır, ona görə <b>on</b> işlənir.
+      <span class="kbd">in the report</span> düzdür, çünki hesabat həcmdir.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I will tell about our results.</div>
+        <div class="r v"><span class="s">✓</span>I will talk about our results.</div>
+      </div>
+      <p class="why"><b>tell</b> həmişə kiməsə deyilir: <span class="kbd">tell me</span>.
+      Mövzudan danışmaq üçün <b>talk about</b> işlənir.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Could you explain the drop in the second quarter?</div><div class="az">İkinci rübdəki düşməni izah edə bilərsiniz?</div></div>
+        <div class="bub b"><div class="en">Of course. As you can see, two regions fell sharply.</div><div class="az">Əlbəttə. Göründüyü kimi, iki regionda kəskin düşmə oldu.</div></div>
+        <div class="bub a"><div class="en">By how much?</div><div class="az">Nə qədər?</div></div>
+        <div class="bub b"><div class="en">By about fifteen percent compared with last year.</div><div class="az">Keçən illə müqayisədə təxminən on beş faiz.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">chart</div><div class="t">qrafik, diaqram</div></div>
+        <div><div class="w">slide</div><div class="t">slayd</div></div>
+        <div><div class="w">rise / rose</div><div class="t">artmaq</div></div>
+        <div><div class="w">fall / fell</div><div class="t">azalmaq</div></div>
+        <div><div class="w">sharp</div><div class="t">kəskin</div></div>
+        <div><div class="w">slight</div><div class="t">cüzi</div></div>
+        <div><div class="w">remain stable</div><div class="t">sabit qalmaq</div></div>
+        <div><div class="w">account for</div><div class="t">təşkil etmək (payı)</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t5"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t5">Yoxla</button>
+          <button class="btn ghost" data-reset="t5">Təmizlə</button>
+          <span class="score" id="s-t5"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 6 ============================ -->
+    <section id="d6" class="band p6"><div class="inner">
+      <div class="lhead"><span class="lno">06</span><span class="lcode">İŞ-06</span></div>
+      <h2>Hesabat dili</h2>
+      <p>Hesabat danışıq dilindən iki şeylə fərqlənir: <b>şəxs geri çəkilir</b> və
+      <b>söz seçimi latın kökünə keçir</b>. «Biz gördük ki» əvəzinə «it was found that»,
+      «aldıq» əvəzinə «received». Bu, soyuqluq deyil — oxuyanın diqqətini adamdan rəqəmə
+      yönəltməyin üsuludur.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">müşahidə</span><span class="v">It was found that ...</span><span class="a">müəyyən edildi ki...</span>
+          <span class="p">rəqəm</span><span class="v">The total amounted to 1.2 million.</span><span class="a">ümumi məbləğ 1,2 milyon təşkil etdi</span>
+          <span class="p">müqayisə</span><span class="v">compared with the previous year</span><span class="a">əvvəlki illə müqayisədə</span>
+          <span class="p">nəticə</span><span class="v">Therefore, we recommend ...</span><span class="a">buna görə tövsiyə edirik ki...</span>
+        </div>
+      </div>
+      <p>Hesabatda ehtiyatlı dil dəyər daşıyır. <span class="kbd">The data suggests</span>
+      (məlumat göstərir ki, ehtimalla) <span class="kbd">The data proves</span>-dən
+      (sübut edir) daha güclüdür — çünki sübut etmədiyiniz şeyi iddia etməmiş olursunuz.</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>The report shows</b> three main problems.</span><span class="az">Hesabat üç əsas problemi göstərir.</span></div>
+        <div class="row"><span class="en"><b>The number of</b> applications <b>increased</b>.</span><span class="az">Müraciətlərin sayı artdı.</span></div>
+        <div class="row"><span class="en"><b>In total,</b> 240 cases were reviewed.</span><span class="az">Ümumilikdə 240 hal nəzərdən keçirildi.</span></div>
+        <div class="row"><span class="en"><b>We recommend</b> checking the data again.</span><span class="az">Məlumatın yenidən yoxlanılmasını tövsiyə edirik.</span></div>
+        <div class="row"><span class="en"><b>The main reason is</b> the delay in payments.</span><span class="az">Əsas səbəb ödənişlərdəki gecikmədir.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>It was found that</b> 12% of records were incomplete.</span><span class="az">Müəyyən edildi ki, qeydlərin 12%-i natamamdır.</span></div>
+        <div class="row"><span class="en">The figure <b>amounted to</b> 1.2 million manats.</span><span class="az">Rəqəm 1,2 milyon manat təşkil etdi.</span></div>
+        <div class="row"><span class="en">This <b>represents</b> an increase of 8% <b>compared with</b> 2024.</span><span class="az">Bu, 2024-cü illə müqayisədə 8% artım deməkdir.</span></div>
+        <div class="row"><span class="en"><b>The data suggests that</b> the trend will continue.</span><span class="az">Məlumat göstərir ki, meyil davam edəcək.</span></div>
+        <div class="row"><span class="en"><b>Further analysis is required</b> before any decision.</span><span class="az">Qərardan əvvəl əlavə təhlil tələb olunur.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">This report covers the period from January to June.</span><span class="az">Bu hesabat yanvar–iyun dövrünü əhatə edir.</span></div>
+        <div class="row"><span class="en">In total, 240 cases were reviewed.</span><span class="az">Ümumilikdə 240 hal nəzərdən keçirildi.</span></div>
+        <div class="row"><span class="en">It was found that 12% of records were incomplete.</span><span class="az">Müəyyən edildi ki, qeydlərin 12%-i natamamdır.</span></div>
+        <div class="row"><span class="en">This represents an increase of 8% compared with 2024.</span><span class="az">Bu, 2024-cü illə müqayisədə 8% artım deməkdir.</span></div>
+        <div class="row"><span class="en">Therefore, we recommend reviewing the procedure.</span><span class="az">Buna görə prosedurun nəzərdən keçirilməsini tövsiyə edirik.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>We received many informations.</div>
+        <div class="r v"><span class="s">✓</span>We received a lot of information.</div>
+      </div>
+      <p class="why"><b>information</b> sayılmayan isimdir — cəm forması yoxdur.
+      Eyni qrupda: <span class="kbd">advice</span>, <span class="kbd">equipment</span>,
+      <span class="kbd">research</span>, <span class="kbd">feedback</span>.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>According to me, the result is good.</div>
+        <div class="r v"><span class="s">✓</span>In my opinion, the result is good.</div>
+      </div>
+      <p class="why"><b>According to</b> yalnız <b>başqasına</b> istinad edəndə işlənir:
+      <span class="kbd">according to the report</span>. Öz fikrinizi deyəndə
+      <b>In my opinion</b> və ya <b>In our view</b>.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>The number of applications were increased.</div>
+        <div class="r v"><span class="s">✓</span>The number of applications increased.</div>
+      </div>
+      <p class="why">İki səhv birlikdə. Birincisi: <b>the number of</b> təkdir, ona görə
+      <span class="kbd">were</span> yanlışdır. İkincisi: <b>increase</b> burada passiv deyil —
+      rəqəm özü artır, kimsə onu artırmır, ona görə <span class="kbd">be</span> feli tamamilə
+      artıqdır.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Can you summarise the findings in one line?</div><div class="az">Nəticələri bir sətirdə yekunlaşdıra bilərsiniz?</div></div>
+        <div class="bub b"><div class="en">It was found that 12% of records were incomplete.</div><div class="az">Müəyyən edildi ki, qeydlərin 12%-i natamamdır.</div></div>
+        <div class="bub a"><div class="en">Is that worse than last year?</div><div class="az">Bu, keçən ildən pisdir?</div></div>
+        <div class="bub b"><div class="en">Yes, it represents an increase of three points.</div><div class="az">Bəli, üç bənd artım deməkdir.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">findings</div><div class="t">nəticələr (araşdırmanın)</div></div>
+        <div><div class="w">amount to</div><div class="t">təşkil etmək (məbləğ)</div></div>
+        <div><div class="w">represent</div><div class="t">ifadə etmək, demək olmaq</div></div>
+        <div><div class="w">incomplete</div><div class="t">natamam</div></div>
+        <div><div class="w">period</div><div class="t">dövr</div></div>
+        <div><div class="w">cover</div><div class="t">əhatə etmək</div></div>
+        <div><div class="w">trend</div><div class="t">meyil</div></div>
+        <div><div class="w">require</div><div class="t">tələb etmək</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t6"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t6">Yoxla</button>
+          <button class="btn ghost" data-reset="t6">Təmizlə</button>
+          <span class="score" id="s-t6"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 7 ============================ -->
+    <section id="d7" class="band p7"><div class="inner">
+      <div class="lhead"><span class="lno">07</span><span class="lcode">İŞ-07</span></div>
+      <h2>Müsahibə və CV</h2>
+      <p>Müsahibədə dil biliyi yox, <b>cavabın quruluşu</b> yoxlanılır. «Özünüz haqqında danışın»
+      sualına tərcümeyi-hal demək lazım deyil — üç cümlə kifayətdir: indi nə edirsən, əvvəl nə
+      etmisən, niyə buradasan. CV-də isə qayda bir dənədir: <b>hər sətir fel ilə başlayır</b>.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">özün haqqında</span><span class="v">I currently work as ...</span><span class="a">hazırda ... işləyirəm</span>
+          <span class="p">təcrübə</span><span class="v">I have five years of experience in ...</span><span class="a">... sahəsində beş il təcrübəm var</span>
+          <span class="p">güclü tərəf</span><span class="v">I'm good at finding problems early.</span><span class="a">problemləri erkən tapmağı bacarıram</span>
+          <span class="p">niyə buradasan</span><span class="v">I'm looking for a role where ...</span><span class="a">elə bir vəzifə axtarıram ki...</span>
+        </div>
+      </div>
+      <p>CV-də felləri keçmiş zamanda və nəticə ilə yazın:
+      <span class="kbd">managed a team of six</span>,
+      <span class="kbd">reduced processing time by 20%</span>,
+      <span class="kbd">prepared monthly reports</span>. «Responsible for» da olar, amma
+      fel ilə başlayan sətir həmişə güclü görünür.</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I work as</b> a department manager.</span><span class="az">Şöbə müdiri işləyirəm.</span></div>
+        <div class="row"><span class="en"><b>I have worked here since</b> 2021.</span><span class="az">2021-ci ildən bəri burada işləyirəm.</span></div>
+        <div class="row"><span class="en"><b>I'm good at</b> working with data.</span><span class="az">Məlumatla işləməyi bacarıram.</span></div>
+        <div class="row"><span class="en"><b>I would like to</b> learn new systems.</span><span class="az">Yeni sistemlər öyrənmək istərdim.</span></div>
+        <div class="row"><span class="en"><b>Thank you for your time.</b></span><span class="az">Vaxtınıza görə təşəkkür edirəm.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>I have five years of experience in</b> statistical analysis.</span><span class="az">Statistik təhlil sahəsində beş il təcrübəm var.</span></div>
+        <div class="row"><span class="en"><b>In my current role, I am responsible for</b> monthly reporting.</span><span class="az">Hazırkı vəzifəmdə aylıq hesabatlara cavabdehəm.</span></div>
+        <div class="row"><span class="en">I <b>reduced</b> processing time <b>by</b> 20%.</span><span class="az">Emal vaxtını 20% azaltdım.</span></div>
+        <div class="row"><span class="en"><b>I'm looking for a role where</b> I can build systems.</span><span class="az">Sistem qura biləcəyim bir vəzifə axtarıram.</span></div>
+        <div class="row"><span class="en"><b>Could you tell me more about</b> the team?</span><span class="az">Komanda haqqında daha ətraflı danışa bilərsinizmi?</span></div>
+      </div>
+
+      <h3>CV sətirləri</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>Managed</b> a team of six.</span><span class="az">Altı nəfərlik komandaya rəhbərlik etdim.</span></div>
+        <div class="row"><span class="en"><b>Prepared</b> monthly statistical reports.</span><span class="az">Aylıq statistik hesabatlar hazırladım.</span></div>
+        <div class="row"><span class="en"><b>Reduced</b> processing time by 20%.</span><span class="az">Emal vaxtını 20% azaltdım.</span></div>
+        <div class="row"><span class="en"><b>Developed</b> a new reporting procedure.</span><span class="az">Yeni hesabat proseduru işləyib hazırladım.</span></div>
+        <div class="row"><span class="en"><b>Trained</b> four new employees.</span><span class="az">Dörd yeni əməkdaşı hazırladım.</span></div>
+      </div>
+      <p>Bu sətirlərin hamısı <b>fel ilə başlayır</b> və hər birində ölçü var — neçə nəfər,
+      neçə faiz, neçə hesabat. <span class="kbd">Responsible for reporting</span> da düzdür,
+      amma nə etdiyinizi yox, nəyə cavabdeh olduğunuzu deyir; birincisi həmişə güclü görünür.</p>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Tell me about yourself.</span><span class="az">Özünüz haqqında danışın.</span></div>
+        <div class="row"><span class="en">I currently work as a department manager at a state fund.</span><span class="az">Hazırda dövlət fondunda şöbə müdiri işləyirəm.</span></div>
+        <div class="row"><span class="en">I have five years of experience in statistical analysis.</span><span class="az">Statistik təhlil sahəsində beş il təcrübəm var.</span></div>
+        <div class="row"><span class="en">Last year I reduced our reporting time by 20%.</span><span class="az">Keçən il hesabat vaxtımızı 20% azaltdım.</span></div>
+        <div class="row"><span class="en">I'm looking for a role where I can build systems, not only run them.</span><span class="az">Sistemi yalnız işlətmək yox, qura biləcəyim vəzifə axtarıram.</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I have five years experience.</div>
+        <div class="r v"><span class="s">✓</span>I have five years of experience.</div>
+      </div>
+      <p class="why"><b>of</b> düşmür. İkinci düzgün variant apostrofludur:
+      <span class="kbd">five years' experience</span>. Defisli forma isə yalnız isimdən
+      əvvəl sifət kimi işlənir — <span class="kbd">a five-year contract</span> — və orada
+      <b>year</b> təkə düşür.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I am working here since 2021.</div>
+        <div class="r v"><span class="s">✓</span>I have been working here since 2021.</div>
+      </div>
+      <p class="why"><b>since</b> keçmişdən indiyə uzanan müddət deməkdir — Present Continuous
+      bunu daşımır. B1-in 1-ci dərsindəki Present Perfect Continuous buraya düşür.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>My English is not bad.</div>
+        <div class="r v"><span class="s">✓</span>My English is at an intermediate level.</div>
+      </div>
+      <p class="why">Bizdə təvazökarlıq hörmət əlamətidir, müsahibədə isə
+      <b>ölçülə bilən cavab</b> gözlənilir. «Pis deyil» heç nə demir.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">What would you say is your main strength?</div><div class="az">Əsas güclü tərəfiniz nədir?</div></div>
+        <div class="bub b"><div class="en">I'm good at finding problems before they grow.</div><div class="az">Problemləri böyüməmiş tapmağı bacarıram.</div></div>
+        <div class="bub a"><div class="en">Can you give an example?</div><div class="az">Nümunə verə bilərsiniz?</div></div>
+        <div class="bub b"><div class="en">Yes. Last year I found an error that saved us two weeks.</div><div class="az">Bəli. Keçən il iki həftə qazandıran bir səhv tapdım.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">role</div><div class="t">vəzifə</div></div>
+        <div><div class="w">experience</div><div class="t">təcrübə</div></div>
+        <div><div class="w">strength</div><div class="t">güclü tərəf</div></div>
+        <div><div class="w">responsible for</div><div class="t">cavabdeh</div></div>
+        <div><div class="w">achievement</div><div class="t">nailiyyət</div></div>
+        <div><div class="w">apply for</div><div class="t">müraciət etmək</div></div>
+        <div><div class="w">notice period</div><div class="t">xəbərdarlıq müddəti</div></div>
+        <div><div class="w">reduce</div><div class="t">azaltmaq</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t7"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t7">Yoxla</button>
+          <button class="btn ghost" data-reset="t7">Təmizlə</button>
+          <span class="score" id="s-t7"></span>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============================ MODUL 8 ============================ -->
+    <section id="d8" class="band p8"><div class="inner">
+      <div class="lhead"><span class="lno">08</span><span class="lcode">İŞ-08</span></div>
+      <h2>Rəsmi və qeyri-rəsmi üslub</h2>
+      <p>Bu modul yeni söz öyrətmir — əvvəlki yeddisini <b>düzgün yerə qoymağı</b> öyrədir.
+      Ən çox görünən səhv dil səhvi deyil, üslub qarışığıdır: rəsmi açılışdan sonra
+      qeyri-rəsmi cümlə. Oxuyan bunu dərhal hiss edir.</p>
+
+      <h3>Vəziyyət</h3>
+      <div class="rule">
+        <div class="forms">
+          <span class="p">söz seçimi</span><span class="v">get → receive</span><span class="a">phrasal verb → latın kökü</span>
+          <span class="p">qısa formalar</span><span class="v">don't → do not</span><span class="a">rəsmi yazıda açılır</span>
+          <span class="p">quruluş</span><span class="v">we checked → it was checked</span><span class="a">şəxs geri çəkilir</span>
+          <span class="p">yumşaltma</span><span class="v">It is wrong → It appears to be incorrect</span><span class="a">kəskinlik azalır</span>
+        </div>
+      </div>
+      <p>Rəsmi üslub həmişə daha yaxşı demək deyil. Komanda çatında
+      <span class="kbd">I would be grateful if you could</span> yazsanız, bu da üslub səhvidir —
+      sadəcə əks istiqamətdə. Ölçü sadədir: <b>qarşı tərəf sizə necə yazırsa, siz də elə yazın</b>.</p>
+
+      <h3>İfadə bankı · sadə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">We <b>got</b> your email. → We <b>received</b> your email.</span><span class="az">Məktubunuzu aldıq.</span></div>
+        <div class="row"><span class="en">We <b>put off</b> the meeting. → We <b>postponed</b> the meeting.</span><span class="az">İclası təxirə saldıq.</span></div>
+        <div class="row"><span class="en">We <b>need</b> more time. → We <b>require</b> more time.</span><span class="az">Daha çox vaxt lazımdır.</span></div>
+        <div class="row"><span class="en"><b>Sorry</b> for the delay. → <b>We apologise for</b> the delay.</span><span class="az">Gecikməyə görə üzr istəyirik.</span></div>
+        <div class="row"><span class="en"><b>Thanks.</b> → <b>Thank you.</b></span><span class="az">Təşəkkür edirəm.</span></div>
+      </div>
+
+      <h3>İfadə bankı · irəli</h3>
+      <div class="ex">
+        <div class="row"><span class="en"><b>With regard to</b> your request, we require further details.</span><span class="az">Müraciətinizlə bağlı əlavə məlumat tələb olunur.</span></div>
+        <div class="row"><span class="en"><b>Please do not hesitate to</b> contact us.</span><span class="az">Bizimlə əlaqə saxlamaqdan çəkinməyin.</span></div>
+        <div class="row"><span class="en"><b>It appears that</b> the figure is incorrect.</span><span class="az">Görünür, rəqəm səhvdir.</span></div>
+        <div class="row"><span class="en"><b>We would appreciate it if you could</b> reply by Friday.</span><span class="az">Cüməyə qədər cavab versəniz, məmnun olarıq.</span></div>
+        <div class="row"><span class="en"><b>Should you have any questions,</b> please let us know.</span><span class="az">Sualınız olarsa, bizə bildirin.</span></div>
+      </div>
+
+      <h3>Nümunə</h3>
+      <div class="ex">
+        <div class="row"><span class="en">Hi Leyla, got your mail, will check it tomorrow. Thanks!</span><span class="az">Salam Leyla, məktubunu aldım, sabah baxaram. Sağ ol!</span></div>
+        <div class="row"><span class="en">Dear Ms Hasanova,</span><span class="az">Hörmətli xanım Həsənova,</span></div>
+        <div class="row"><span class="en">We have received your email and will review it tomorrow.</span><span class="az">Məktubunuzu aldıq, sabah nəzərdən keçirəcəyik.</span></div>
+        <div class="row"><span class="en">Should you have any questions, please do not hesitate to contact us.</span><span class="az">Sualınız olarsa, bizimlə əlaqə saxlamaqdan çəkinməyin.</span></div>
+        <div class="row"><span class="en">Yours sincerely,</span><span class="az">Hörmətlə,</span></div>
+      </div>
+
+      <h3>Tipik səhv</h3>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>Dear Sir or Madam, hi! How are you doing?</div>
+        <div class="r v"><span class="s">✓</span>Dear Sir or Madam, I am writing with regard to ...</div>
+      </div>
+      <p class="why">Üslub qarışığı dil səhvindən daha çox gözə dəyir. Bir məktubun içində
+      <b>bir ton</b> olmalıdır.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>We don't have the data, so we can't do it.</div>
+        <div class="r v"><span class="s">✓</span>We do not currently have the data and are therefore unable to proceed.</div>
+      </div>
+      <p class="why">Rəsmi yazıda qısa formalar açılır, <b>so</b> yerinə <b>therefore</b>
+      işlənir. Məna eynidir, çəki fərqlidir.</p>
+      <div class="pair">
+        <div class="r x"><span class="s">✕</span>I think maybe perhaps it could possibly be wrong.</div>
+        <div class="r v"><span class="s">✓</span>It appears to be incorrect.</div>
+      </div>
+      <p class="why">Yumşaltmanı <b>üst-üstə yığmaq</b> əks nəticə verir: cümlə qeyri-müəyyən
+      və inamsız səslənir. Bir yumşaldıcı kifayətdir.</p>
+
+      <h3>Qısa dialoq</h3>
+      <div class="dlg">
+        <div class="bub a"><div class="en">Is this email too formal for a colleague?</div><div class="az">Bu məktub həmkar üçün çox rəsmi deyil ki?</div></div>
+        <div class="bub b"><div class="en">A little. How does she usually write to you?</div><div class="az">Bir az. O, sənə adətən necə yazır?</div></div>
+        <div class="bub a"><div class="en">Just "Hi Esmira, can you check this?"</div><div class="az">Sadəcə «Hi Esmira, can you check this?»</div></div>
+        <div class="bub b"><div class="en">Then match her tone. Same level, not higher.</div><div class="az">Onda onun tonuna uyğunlaş. Eyni səviyyə, daha yuxarı yox.</div></div>
+      </div>
+
+      <h3>Bu modulun sözləri</h3>
+      <div class="words">
+        <div><div class="w">formal</div><div class="t">rəsmi</div></div>
+        <div><div class="w">informal</div><div class="t">qeyri-rəsmi</div></div>
+        <div><div class="w">tone</div><div class="t">ton, üslub</div></div>
+        <div><div class="w">contraction</div><div class="t">qısa forma (don't)</div></div>
+        <div><div class="w">proceed</div><div class="t">davam etmək (rəsmi)</div></div>
+        <div><div class="w">appreciate</div><div class="t">qiymətləndirmək, məmnun olmaq</div></div>
+        <div><div class="w">hesitate</div><div class="t">tərəddüd etmək</div></div>
+        <div><div class="w">further</div><div class="t">əlavə, sonrakı</div></div>
+      </div>
+
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="t8"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="t8">Yoxla</button>
+          <button class="btn ghost" data-reset="t8">Təmizlə</button>
+          <span class="score" id="s-t8"></span>
+        </div>
+      </div>
+    </div></section>
+    <section id="rev2" class="band pr"><div class="inner">
+      <div class="lhead"><span class="lno">Təkrar</span><span class="lcode">modul 5–8</span></div>
+      <h2>Yekun təkrar — bütün iş ingiliscəsi</h2>
+      <p>Səkkiz modulun hamısı buradadır: açılışdan üsluba qədər. Bu blok dəsti
+      bağlayır — bütün suallar qarışıqdır, həm yazışmadan, həm danışıqdan.</p>
+      <p style="color:var(--faint);font-size:15px">Bu bloku səhvsiz keçsəniz,
+      gündəlik iş yazışmasını və adi iclası rahat aparacaqsınız.</p>
+      <div class="task">
+        <h3>Tapşırıq</h3>
+        <div id="r2"></div>
+        <div class="taskfoot">
+          <button class="btn" data-check="r2">Yoxla</button>
+          <button class="btn ghost" data-reset="r2">Təmizlə</button>
+          <span class="score" id="s-r2"></span>
+        </div>
+      </div>
+    </div></section>
+    <div class="band p0 foot"><div class="inner">
+      <p class="endnote">İş ingiliscəsi bitdi — 8 modul, 240 tapşırıq. Hər modulda iki pillə var: «sadə» ilə başlayın, rahat gələndə «irəli»yə keçin.</p>
+    </div></div>
+
+  </main>
+</div>
+
+<script>
+"use strict";
+
+/* ---------- tapşırıq bankı ---------- */
+const TASKS = {
+  t1: [
+    {k:'fill', q:'___ Mr Aliyev,', az:'Hörmətli cənab Əliyev,', a:['Dear'], why:'İş məktubunun yeganə normal açılışı — Dear.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['Respected Mr Aliyev,','Dear Mr Aliyev,','Honourable Mr Aliyev,'], c:1, why:'«Hörmətli» birbaşa çevrilmir; Dear işlənir.'},
+    {k:'tr', q:'Faylı əlavədə göndərirəm.', a:['Please find attached the file','Please find attached the file.','I am attaching the file'], why:'Hazır forma: Please find attached ...'},
+    {k:'wo', w:['I am writing','to ask','about the report.'], a:['I am writing to ask about the report.'], az:'Hesabatla bağlı soruşmaq üçün yazıram.', why:'Məqsəd bildirəndə to + fel.'},
+    {k:'fill', q:'I am writing ___ ask about the report.', az:'Hesabatla bağlı soruşmaq üçün yazıram.', a:['to'], why:'for deyil — məqsəd üçün to + fel.'},
+    {k:'mc', q:'Adını bilmədiyin adama yazırsan. Bağlanış?', o:['Yours sincerely','Yours faithfully','Best'], c:1, why:'Ad məlum deyilsə — Yours faithfully.'},
+    {k:'fill', q:'Dear Ms Hasanova, ... Yours ___,', az:'Alıcının adı məlumdur — bağlanışı tamamlayın.', a:['sincerely'], why:'Ad məlumdursa — Yours sincerely; məlum deyilsə — Yours faithfully.'},
+    {k:'tr', q:'Məktubunuza görə təşəkkür edirəm.', a:['Thank you for your email','Thank you for your email.','Thanks for your email'], why:'Thank you for + isim.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['Dear Mr Rashad,','Dear Mr Aliyev,','Dear Mr,'], c:1, why:'Mr yalnız soyadla işlənir.'},
+    {k:'fill', q:'I hope this email ___ you well.', az:'Ümid edirəm, yaxşısınız.', a:['finds'], why:'Hazır ifadə: finds you well.'},
+    {k:'wo', w:['I look forward','to hearing','from you.'], a:['I look forward to hearing from you.'], az:'Cavabınızı gözləyirəm.', why:'look forward to + -ing.'},
+    {k:'tr', q:'Baxışınız üçün layihəni göndərirəm.', a:['I am sending the draft for your review','I am sending the draft for your review.','Please find attached the draft for your review'], why:'for your review — hazır ifadə.'},
+    {k:'fill', q:'I am writing with ___ to your request.', az:'Müraciətinizlə bağlı yazıram.', a:['regard'], why:'with regard to — rəsmi başlanğıc.'},
+    {k:'mc', q:'Komanda daxilində həmkara yazırsan. Hansı daha uyğundur?', o:['Dear Sir or Madam,','Hi Leyla,','To whom it may concern,'], c:1, why:'Gündəlik daxili yazışmada Hi + ad.'},
+    {k:'fill', q:'Please find ___ the report.', az:'Hesabatı əlavədə göndərirəm.', a:['attached'], why:'find attached — dəyişməz ifadə.'},
+    {k:'tr', q:'Cavabınızı gözləyirəm.', a:['I look forward to hearing from you','I look forward to hearing from you.'], why:'Rəsmi bağlanış cümləsi.'},
+    {k:'mc', q:'«I am writing ___ ask» — boşluğa nə gəlir?', o:['for','to','of'], c:1, why:'Məqsəd: to + fel.'},
+    {k:'wo', w:['Thank you','for your','quick reply.'], a:['Thank you for your quick reply.'], az:'Tez cavabınıza görə təşəkkür edirəm.', why:'Thank you for + isim qrupu.'},
+    {k:'fill', q:'___ regards,', az:'Gündəlik yazışmanın bağlanışı.', a:['Best','Kind'], why:'Best regards / Kind regards — ən çox işlənən bağlanış.'},
+    {k:'tr', q:'Dünənki söhbətimizin davamı olaraq yazıram.', a:['Further to our conversation yesterday, I am writing','Further to our conversation yesterday','I am writing further to our conversation yesterday'], why:'Further to — əvvəlki təmasa istinad.'},
+    {k:'mc', q:'Hansı bağlanış ən qeyri-rəsmidir?', o:['Yours faithfully','Yours sincerely','Best'], c:2, why:'Best — qısa, gündəlik.'},
+    {k:'fill', q:'I would be ___ for your comments.', az:'Rəyinizə görə minnətdar olaram.', a:['grateful'], why:'be grateful for — rəsmi minnətdarlıq.'},
+    {k:'wo', w:['Please find','attached','the draft.'], a:['Please find attached the draft.'], az:'Layihəni əlavədə göndərirəm.', why:'Sıra dəyişmir: find attached + isim.'},
+    {k:'tr', q:'Mövzu sətrini qısa yazın.', a:['Write a short subject line','Write a short subject line.','Keep the subject line short'], why:'subject line — mövzu sətri.'},
+    {k:'mc', q:'«Dear Sir or Madam» nə vaxt yazılır?', o:['həmişə, təhlükəsizdir','adı bilinmədikdə','yalnız rəhbərə'], c:1, why:'Ad məlum deyilsə; mümkünsə adı tapmaq daha yaxşıdır.'}
+  ],
+
+  t2: [
+    {k:'fill', q:'___ you send the report, please?', az:'Hesabatı göndərə bilərsinizmi?', a:['Could','Can'], why:'Could — ən təhlükəsiz nəzakətli xahiş.'},
+    {k:'mc', q:'Həmkara yazırsan. Hansı daha uyğundur?', o:['I want you to send the report.','Could you send the report, please?','Send me the report.'], c:1, why:'Xahiş sual formasına salınır.'},
+    {k:'tr', q:'Təəssüf ki, bu gün bacarmıram.', a:["I'm afraid I can't today",'I am afraid I cannot today','I am afraid I can not today',"I'm afraid I can't today."], why:"I'm afraid — imtinanı yumşaldır."},
+    {k:'wo', w:['Would you mind','sending it','again?'], a:['Would you mind sending it again?'], az:'Zəhmət olmasa, bir də göndərərsinizmi?', why:'mind + -ing.'},
+    {k:'fill', q:'Would you mind ___ the file?', az:'Zəhmət olmasa, faylı göndərərsinizmi?', a:['sending'], why:'mind felindən sonra -ing gəlir.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['Would you mind to send it?','Would you mind sending it?','Would you mind send it?'], c:1, why:'mind + -ing — istisnasız.'},
+    {k:'tr', q:'Təsdiqləsəniz, minnətdar olaram.', a:['I would be grateful if you could confirm','I would be grateful if you could confirm.'], why:'Rəsmi xahişin standart qəlibi.'},
+    {k:'fill', q:"I'm ___ I won't be able to come.", az:'Təəssüf ki, gələ bilməyəcəyəm.', a:['afraid'], why:'I\'m afraid — pis xəbəri yumşaldan açar söz.'},
+    {k:'wo', w:['Would it be possible','to move','the meeting?'], a:['Would it be possible to move the meeting?'], az:'İclası köçürmək mümkündürmü?', why:'Would it be possible to + fel.'},
+    {k:'mc', q:'Ən nəzakətli variant hansıdır?', o:['Send it.','Can you send it?','I would be grateful if you could send it.'], c:2, why:'Xahiş uzadıqca nəzakət artır.'},
+    {k:'tr', q:'Narahatlığa görə üzr istəyirik.', a:['We apologise for the inconvenience','We apologize for the inconvenience','We apologise for the inconvenience.'], why:'apologise for + isim.'},
+    {k:'fill', q:'Thank you in ___.', az:'Əvvəlcədən təşəkkür edirəm.', a:['advance'], why:'in advance — əvvəlcədən.'},
+    {k:'mc', q:'Müştəriyə imtina yazırsan. Hansı daha yaxşıdır?', o:['No, we can\'t do that.','Unfortunately, we are unable to do that.','We don\'t want to do that.'], c:1, why:'Rəsmi imtina: Unfortunately + be unable to.'},
+    {k:'tr', q:'Cüməyə qədər xəbər verə bilərsinizmi?', a:['Could you let me know by Friday','Can you let me know by Friday','Could you let me know by Friday?'], why:'let me know — xəbər vermək.'},
+    {k:'fill', q:'We are ___ to meet that deadline.', az:'O müddətə çata bilmirik.', a:['unable'], why:'be unable to — rəsmi «bacarmırıq».'},
+    {k:'wo', w:['I would be grateful','if you could','confirm by Friday.'], a:['I would be grateful if you could confirm by Friday.'], az:'Cüməyə qədər təsdiqləsəniz, minnətdar olaram.', why:'Qəlib dəyişmir.'},
+    {k:'mc', q:'«Sorry for the delay» nə deməkdir?', o:['Gecikməyə görə üzr istəyirəm','Təxirə salıram','Tələsirəm'], c:0, why:'delay — gecikmə.'},
+    {k:'fill', q:'Could you ___ me know when it is ready?', az:'Hazır olanda mənə xəbər verə bilərsinizmi?', a:['let'], why:'let someone know — xəbər vermək.'},
+    {k:'tr', q:'İclası köçürmək mümkündürmü?', a:['Would it be possible to move the meeting','Would it be possible to move the meeting?','Is it possible to move the meeting'], why:'Nəzakətli təklif qəlibi.'},
+    {k:'mc', q:'Hansı cümlə əmr kimi səslənir?', o:['Could you check this?','Send me this.','Would you mind checking this?'], c:1, why:'Əmr forması iş yazışmasında kobud çıxır.'},
+    {k:'fill', q:'Of ___, I will do it today.', az:'Əlbəttə, bu gün edəcəyəm.', a:['course'], why:'Of course — razılıq.'},
+    {k:'wo', w:["I'm afraid",'we won\'t be able','to finish today.'], a:["I'm afraid we won't be able to finish today."], az:'Təəssüf ki, bu gün bitirə bilməyəcəyik.', why:'won\'t be able to — gələcəkdə bacarmamaq.'},
+    {k:'tr', q:'Bunu yoxlaya bilərsinizmi?', a:['Could you check this','Can you check this','Could you check this?'], why:'Could you + fel.'},
+    {k:'mc', q:'«urgent» sözünün mənası?', o:['təcili','gec','könüllü'], c:0, why:'urgent — təcili.'},
+    {k:'fill', q:'Please reply as soon as ___.', az:'Mümkün qədər tez cavab verin.', a:['possible'], why:'as soon as possible — dəyişməz ifadə.'}
+  ],
+
+  t3: [
+    {k:'fill', q:'Hello, ___ is Esmira.', az:'Salam, Esmiradır.', a:['this'], why:'Telefonda özünü This is ilə təqdim edirlər.'},
+    {k:'mc', q:'Telefonda hansı düzgündür?', o:['I am Esmira.','This is Esmira.','Here is Esmira.'], c:1, why:'This is / Esmira speaking.'},
+    {k:'tr', q:'Kimdir, zəhmət olmasa?', a:["Who's calling, please",'Who is calling, please',"Who's calling, please?"], why:'Telefonun hazır forması.'},
+    {k:'wo', w:['Sorry, could you','repeat that,','please?'], a:['Sorry, could you repeat that, please?'], az:'Bağışlayın, təkrar edə bilərsiniz?', why:'repeat that — eşitmədikdə.'},
+    {k:'fill', q:'Could you ___ on a moment?', az:'Bir az gözləyə bilərsiniz?', a:['hold'], why:'hold on — telefonda gözləmək.'},
+    {k:'mc', q:'Səs kəsilirsə nə deyirsən?', o:["You're breaking up.","You are broken.","The phone is dead."], c:0, why:'break up — səsin kəsilməsi.'},
+    {k:'tr', q:'Sizə necə kömək edə bilərəm?', a:['How can I help you','How can I help you?','How may I help you'], why:'Zəngə cavabın standart cümləsi.'},
+    {k:'fill', q:"I'm calling ___ the invoice.", az:'Hesab-faktura ilə bağlı zəng edirəm.', a:['about'], why:'call about — mövzu bildirir.'},
+    {k:'wo', w:['Let me just check','and get back','to you.'], a:['Let me just check and get back to you.'], az:'Yoxlayıb sizə qayıdım.', why:'get back to you — sonra cavab vermək.'},
+    {k:'mc', q:'Hansı daha nəzakətlidir?', o:["I don't understand you.","Sorry, could you repeat that?","Speak clearly."], c:1, why:'Günahı qarşı tərəfə yükləmir.'},
+    {k:'fill', q:'Can I ___ a message?', az:'Mesaj qəbul edə bilərəm?', a:['take'], why:'take a message — mesaj qəbul etmək.'},
+    {k:'tr', q:'Geri zəng edə bilərsinizmi?', a:['Could you call me back','Can you call me back','Could you call me back?'], why:'call back — geri zəng etmək.'},
+    {k:'mc', q:'«extension» nədir?', o:['daxili nömrə','uzatma kabeli','əlavə vaxt'], c:0, why:'Ofis telefonunda daxili nömrə.'},
+    {k:'fill', q:'Could you speak more ___, please?', az:'Daha yavaş danışa bilərsinizmi?', a:['slowly'], why:'slowly — zərf forması.'},
+    {k:'wo', w:['Can I speak','to Mr Aliyev,','please?'], a:['Can I speak to Mr Aliyev, please?'], az:'Cənab Əliyevlə danışa bilərəmmi?', why:'speak to someone.'},
+    {k:'tr', q:'Bağışlayın, tuta bilmədim.', a:["Sorry, I didn't catch that",'Sorry, I did not catch that',"Sorry, I didn't catch that."], why:'catch — eşidib anlamaq.'},
+    {k:'fill', q:'Good morning, Central Branch, Esmira ___.', az:'Sabahınız xeyir, Mərkəzi Filial, Esmiradır.', a:['speaking'], why:'... speaking — zəngə cavabın qısa forması.'},
+    {k:'mc', q:'Hansı sual telefonda kobud səslənir?', o:["Who's calling, please?",'Who are you?','Could I ask who is calling?'], c:1, why:'Sözbəsöz tərcümə kobud çıxır.'},
+    {k:'fill', q:'I will get ___ to you tomorrow.', az:'Sabah sizə qayıdacağam.', a:['back'], why:'get back to — cavabla qayıtmaq.'},
+    {k:'tr', q:'Zəng etdiyinizə görə sağ olun.', a:['Thanks for calling','Thank you for calling','Thanks for calling.'], why:'Zəngin sonunda deyilir.'},
+    {k:'wo', w:['Could you','put me through','to the accounts department?'], a:['Could you put me through to the accounts department?'], az:'Məni mühasibatlığa bağlaya bilərsinizmi?', why:'put through — zəngi bağlamaq.'},
+    {k:'mc', q:'«hold on» nə deməkdir?', o:['bağlamaq','gözləmək','davam etmək'], c:1, why:'Telefonda gözləmək.'},
+    {k:'fill', q:'Just to ___, the meeting is at ten.', az:'Təsdiqləmək üçün: iclas saat ondadır.', a:['confirm'], why:'Just to confirm — razılaşmanı təkrarlamaq.'},
+    {k:'tr', q:'Yaxşı eşitmirəm.', a:["I can't hear you very well",'I cannot hear you very well',"I can't hear you well"], why:'Əlaqə pis olanda.'},
+    {k:'mc', q:'Zəngdə ən faydalı strategiya hansıdır?', o:['uzun cümlələr qurmaq','hazır cümlələri əzbər bilmək','lüğətə baxmaq'], c:1, why:'Zəngdə düzəltməyə vaxt yoxdur.'}
+  ],
+
+  t4: [
+    {k:'fill', q:'I ___ with you.', az:'Sizinlə razıyam.', a:['agree'], why:'agree özü feldir, əvvəlinə am gəlmir.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['I am agree with you.','I agree with you.','I am agreed with you.'], c:1, why:'İclasda ən çox edilən səhv.'},
+    {k:'tr', q:'Mən başqa cür görürəm.', a:['I see it differently','I see it differently.'], why:'Yumşaq etiraz forması.'},
+    {k:'wo', w:['Sorry, can I','just add','something?'], a:['Sorry, can I just add something?'], az:'Bağışlayın, bir şey əlavə edə bilərəm?', why:'just — xahişi kiçildir.'},
+    {k:'fill', q:'I see your ___, but the figures say otherwise.', az:'Fikrinizi başa düşürəm, amma rəqəmlər başqa şey deyir.', a:['point'], why:'see your point — fikri qəbul etmək.'},
+    {k:'mc', q:'Həmkarınla razı deyilsən. Hansı daha yaxşıdır?', o:['You are wrong.','I see it differently.','That is not true.'], c:1, why:'Mübahisəni açıq saxlayır.'},
+    {k:'tr', q:'Yekunlaşdırsaq, üç məsələdə razılaşdıq.', a:['So, to sum up, we agreed on three things','To sum up, we agreed on three things','So to sum up we agreed on three things'], why:'sum up — yekunlaşdırmaq.'},
+    {k:'fill', q:'Shall we ___ on?', az:'Davam edək?', a:['move'], why:'move on — növbəti məsələyə keçmək.'},
+    {k:'wo', w:['Could we','come back to','this later?'], a:['Could we come back to this later?'], az:'Buna sonra qayıda bilərikmi?', why:'come back to — mövzuya qayıtmaq.'},
+    {k:'mc', q:'«agenda» nədir?', o:['iclasın gündəliyi','protokol','qərar'], c:0, why:'Agenda — müzakirə olunacaq məsələlər siyahısı.'},
+    {k:'fill', q:'Just to be ___, are we talking about this quarter?', az:'Dəqiqləşdirək: bu rübdən danışırıq?', a:['clear'], why:'Just to be clear — aydınlaşdırma.'},
+    {k:'tr', q:'Bu, yaxşı fikirdir.', a:["That's a good point",'That is a good point',"That's a good point."], why:'point — fikir, məqam.'},
+    {k:'mc', q:'«minutes» iclas kontekstində nə deməkdir?', o:['dəqiqələr','protokol','fasilə'], c:1, why:'Minutes — iclasın yazılı protokolu.'},
+    {k:'fill', q:'From our ___, the main concern is the deadline.', az:'Bizim tərəfdən əsas narahatlıq son müddətdir.', a:['side'], why:'From our side — mövqe bildirmək.'},
+    {k:'wo', w:['I would like','to come back to','what Leyla said.'], a:['I would like to come back to what Leyla said.'], az:'Leylanın dediyinə qayıtmaq istərdim.', why:'Söz almağın nəzakətli yolu.'},
+    {k:'tr', q:'Siz necə düşünürsünüz?', a:['What do you think','What do you think?'], why:'Fikir soruşmağın ən sadə yolu.'},
+    {k:'fill', q:'Could we ___ that for now?', az:'Onu hələlik kənara qoya bilərikmi?', a:['park'], why:'park an issue — müzakirəni təxirə salmaq.'},
+    {k:'mc', q:'Söz almaq üçün hansı daha təbiidir?', o:['Excuse me, I want to speak.','Sorry, can I just add something?','Listen to me.'], c:1, why:'just sözü xahişi yumşaldır.'},
+    {k:'fill', q:'That is a good ___.', az:'Bu, yaxşı fikirdir.', a:['point'], why:'good point — razılıq bildirən standart cavab.'},
+    {k:'tr', q:'Bundan əmin deyiləm.', a:["I'm not sure about that",'I am not sure about that',"I'm not sure about that."], why:'Ehtiyatlı etiraz.'},
+    {k:'wo', w:['So, to sum up,','we agreed','on three things.'], a:['So, to sum up, we agreed on three things.'], az:'Yekunlaşdırsaq, üç məsələdə razılaşdıq.', why:'İclasın bağlanış cümləsi.'},
+    {k:'mc', q:'«concern» sözünün mənası?', o:['narahatlıq','qərar','təklif'], c:0, why:'concern — narahatlıq, qayğı.'},
+    {k:'fill', q:'Of course. Go ___.', az:'Əlbəttə. Buyurun.', a:['ahead'], why:'Go ahead — buyurun, davam edin.'},
+    {k:'tr', q:'Büdcədən başlayaq?', a:['Shall we start with the budget','Shall we start with the budget?','Should we start with the budget'], why:'Shall we — təklif.'},
+    {k:'mc', q:'İngilis iclas mədəniyyətində birbaşa «You are wrong» demək necədir?', o:['normaldır','kəskindir, müzakirəni dayandırır','ən nəzakətli formadır'], c:1, why:'Fikri öz üzərinə götürmək qəbul olunub.'}
+  ],
+  t5: [
+    {k:'fill', q:'Sales increased ___ 10%.', az:'Satış 10% artdı.', a:['by'], why:'Dəyişmənin həcmi — by.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['Sales increased 10%.','Sales increased by 10%.','Sales increased on 10%.'], c:1, why:'by — nə qədər dəyişib.'},
+    {k:'tr', q:'Bu qrafikdən göründüyü kimi, gəlir artdı.', a:['As you can see from this chart, revenue rose','As you can see from this chart, revenue increased','As you can see from this chart revenue rose'], why:'As you can see from — qrafikə istinad.'},
+    {k:'wo', w:["Let's move on",'to the','next slide.'], a:["Let's move on to the next slide."], az:'Növbəti slayda keçək.', why:'move on to — keçid.'},
+    {k:'fill', q:'___ this slide you can see the data.', az:'Bu slaydda məlumatı görə bilərsiniz.', a:['On'], why:'Slayd səth sayılır — on.'},
+    {k:'mc', q:'«Sales rose to 10%» nə deməkdir?', o:['10 faiz artdı','10 faizə qalxdı','10 faiz azaldı'], c:1, why:'to — hara çatıb; by — nə qədər dəyişib.'},
+    {k:'tr', q:'Xərclər il boyu sabit qaldı.', a:['Expenses remained stable throughout the year','Costs remained stable throughout the year','Expenses remained stable during the year'], why:'remain stable — sabit qalmaq.'},
+    {k:'fill', q:'There was a ___ fall in the second quarter.', az:'İkinci rübdə kəskin azalma oldu.', a:['sharp'], why:'sharp — kəskin; slight — cüzi.'},
+    {k:'wo', w:['Today','I would like to talk','about last year.'], a:['Today I would like to talk about last year.'], az:'Bu gün keçən il haqqında danışmaq istərdim.', why:'Təqdimatın açılış cümləsi.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['I will tell about our results.','I will talk about our results.','I will say about our results.'], c:1, why:'talk about — mövzudan danışmaq.'},
+    {k:'fill', q:'These three regions ___ for half of the total.', az:'Bu üç region ümumi həcmin yarısını təşkil edir.', a:['account'], why:'account for — payı təşkil etmək.'},
+    {k:'tr', q:'Rəqəm dəyişmədi.', a:['The number stayed the same','The number remained the same','The figure stayed the same'], why:'stay / remain the same.'},
+    {k:'mc', q:'«slight» sözünün mənası?', o:['kəskin','cüzi','sabit'], c:1, why:'slight increase — cüzi artım.'},
+    {k:'fill', q:'Revenue rose by 12% ___ with last year.', az:'Gəlir keçən illə müqayisədə 12% artdı.', a:['compared'], why:'compared with / compared to.'},
+    {k:'wo', w:['I would like to draw','your attention','to the red line.'], a:['I would like to draw your attention to the red line.'], az:'Diqqətinizi qırmızı xəttə yönəltmək istərdim.', why:'draw attention to — diqqəti yönəltmək.'},
+    {k:'tr', q:'Xərclər martda azaldı.', a:['Costs went down in March','Costs fell in March','Expenses went down in March'], why:'go down / fall — azalmaq.'},
+    {k:'fill', q:'To sum ___, the year ended well.', az:'Yekunlaşdırsaq, il yaxşı bitdi.', a:['up'], why:'sum up — yekunlaşdırmaq.'},
+    {k:'mc', q:'Hesabat mətnində «in the report» yoxsa «on the report»?', o:['in the report','on the report','at the report'], c:0, why:'Hesabat həcmdir — in; slayd səthdir — on.'},
+    {k:'fill', q:'This chart ___ the monthly figures.', az:'Bu qrafik aylıq rəqəmləri göstərir.', a:['shows'], why:'chart shows — qrafik göstərir.'},
+    {k:'tr', q:'İkinci rübdə kəskin azalma oldu.', a:['There was a sharp fall in the second quarter','There was a sharp decrease in the second quarter'], why:'There was a sharp fall in ...'},
+    {k:'wo', w:['As you can see','from this chart,','revenue rose by 12%.'], a:['As you can see from this chart, revenue rose by 12%.'], az:'Bu qrafikdən göründüyü kimi, gəlir 12% artdı.', why:'Qrafik şərhinin standart cümləsi.'},
+    {k:'mc', q:'«by how much?» sualı nəyi soruşur?', o:['nə vaxt','nə qədər dəyişib','harada'], c:1, why:'by — dəyişmənin həcmi.'},
+    {k:'fill', q:'Costs went ___ in March.', az:'Xərclər martda azaldı.', a:['down'], why:'go down — azalmaq.'},
+    {k:'tr', q:'Növbəti slayda keçək.', a:["Let's move on to the next slide","Let us move on to the next slide","Let's move on to the next slide."], why:'Keçid cümləsi.'},
+    {k:'mc', q:'Təqdimatda yol göstərən cümlələr nə üçündür?', o:['vaxtı doldurmaq','dinləyicinin harada olduğunu bilməsi üçün','slaydı əvəz etmək'], c:1, why:'Dinləyici quruluşu sizin sözlərinizdən anlayır.'}
+  ],
+
+  t6: [
+    {k:'fill', q:'It was ___ that 12% of records were incomplete.', az:'Müəyyən edildi ki, qeydlərin 12%-i natamamdır.', a:['found'], why:'It was found that — hesabatın passiv qəlibi.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['We received many informations.','We received a lot of information.','We received informations.'], c:1, why:'information sayılmayan isimdir.'},
+    {k:'tr', q:'Ümumilikdə 240 hal nəzərdən keçirildi.', a:['In total, 240 cases were reviewed','In total 240 cases were reviewed','A total of 240 cases were reviewed'], why:'Passiv — icraçı vacib deyil.'},
+    {k:'wo', w:['This represents','an increase of 8%','compared with 2024.'], a:['This represents an increase of 8% compared with 2024.'], az:'Bu, 2024-cü illə müqayisədə 8% artım deməkdir.', why:'represent — ifadə etmək.'},
+    {k:'fill', q:'___ my opinion, the result is good.', az:'Məncə, nəticə yaxşıdır.', a:['In'], why:'In my opinion — öz fikrin.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['According to me, it is good.','In my opinion, it is good.','By me, it is good.'], c:1, why:'According to yalnız başqasına istinad edir.'},
+    {k:'tr', q:'Rəqəm 1,2 milyon manat təşkil etdi.', a:['The figure amounted to 1.2 million manats','The figure amounted to 1.2 million manat','The total amounted to 1.2 million manats'], why:'amount to — məbləğ təşkil etmək.'},
+    {k:'fill', q:'The data ___ that the trend will continue.', az:'Məlumat göstərir ki, meyil davam edəcək.', a:['suggests'], why:'suggest — ehtiyatlı iddia; prove-dan güclüdür.'},
+    {k:'wo', w:['Further analysis','is required','before any decision.'], a:['Further analysis is required before any decision.'], az:'Qərardan əvvəl əlavə təhlil tələb olunur.', why:'be required — rəsmi «lazımdır».'},
+    {k:'mc', q:'Hansı cümlə hesabat üçün daha uyğundur?', o:['We saw that the data was wrong.','It was found that the data was incorrect.','The data is bad.'], c:1, why:'Hesabatda şəxs geri çəkilir.'},
+    {k:'fill', q:'This report ___ the period from January to June.', az:'Bu hesabat yanvar–iyun dövrünü əhatə edir.', a:['covers'], why:'cover — əhatə etmək.'},
+    {k:'tr', q:'Buna görə prosedurun nəzərdən keçirilməsini tövsiyə edirik.', a:['Therefore, we recommend reviewing the procedure','Therefore we recommend reviewing the procedure','We therefore recommend reviewing the procedure'], why:'recommend + -ing.'},
+    {k:'mc', q:'«findings» nə deməkdir?', o:['nəticələr (araşdırmanın)','tapıntılar (itmiş əşya)','maliyyə'], c:0, why:'Hesabatda araşdırmanın nəticələri.'},
+    {k:'fill', q:'The number of applications ___ last year.', az:'Müraciətlərin sayı keçən il artdı.', a:['increased','rose'], why:'Rəqəm özü artır — passiv deyil.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['The number of applications were increased.','The number of applications increased.','The number of applications are increased.'], c:1, why:'the number of — tək; increase burada passiv deyil.'},
+    {k:'tr', q:'Əsas səbəb ödənişlərdəki gecikmədir.', a:['The main reason is the delay in payments','The main reason is the delay in payments.'], why:'delay in — gecikmə.'},
+    {k:'fill', q:'The figure ___ to 1.2 million.', az:'Rəqəm 1,2 milyon təşkil etdi.', a:['amounted'], why:'amount to — məbləğ bildirir.'},
+    {k:'wo', w:['It was found that','12% of records','were incomplete.'], a:['It was found that 12% of records were incomplete.'], az:'Müəyyən edildi ki, qeydlərin 12%-i natamamdır.', why:'Passiv quruluş.'},
+    {k:'mc', q:'Hansı söz sayılmayandır?', o:['report','advice','figure'], c:1, why:'advice, information, research — cəm forması yoxdur.'},
+    {k:'fill', q:'Further details are ___.', az:'Əlavə məlumat tələb olunur.', a:['required'], why:'be required — rəsmi.'},
+    {k:'tr', q:'Hesabat üç əsas problemi göstərir.', a:['The report shows three main problems','The report shows three main problems.'], why:'report shows — sadə forma.'},
+    {k:'mc', q:'«The data suggests» niyə «The data proves»-dan üstündür?', o:['daha qısadır','sübut etmədiyin şeyi iddia etmirsən','daha rəsmidir'], c:1, why:'Ehtiyatlı dil hesabatda dəyər daşıyır.'},
+    {k:'fill', q:'This ___ an increase of 8%.', az:'Bu, 8% artım deməkdir.', a:['represents'], why:'represent — ifadə etmək.'},
+    {k:'tr', q:'Əvvəlki illə müqayisədə', a:['compared with the previous year','compared to the previous year'], why:'compared with — müqayisə.'},
+    {k:'mc', q:'«incomplete» sözünün mənası?', o:['natamam','qeyri-rəsmi','yanlış'], c:0, why:'in- prefiksi mənanı tərsinə çevirir.'}
+  ],
+
+  t7: [
+    {k:'fill', q:'I have five years ___ experience.', az:'Beş il təcrübəm var.', a:['of'], why:'years of experience — of düşmür.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['I have five years experience.','I have five years of experience.','I have five year experience.'], c:1, why:'of mütləqdir.'},
+    {k:'tr', q:'Hazırda şöbə müdiri işləyirəm.', a:['I currently work as a department manager','I work as a department manager','I am currently working as a department manager'], why:'work as — vəzifə bildirir.'},
+    {k:'wo', w:['I have been working','here','since 2021.'], a:['I have been working here since 2021.'], az:'2021-ci ildən bəri burada işləyirəm.', why:'since + Present Perfect Continuous.'},
+    {k:'fill', q:'I have ___ working here since 2021.', az:'2021-ci ildən bəri burada işləyirəm.', a:['been'], why:'have been working — davam edən müddət.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['I am working here since 2021.','I have been working here since 2021.','I work here since 2021.'], c:1, why:'since Present Continuous ilə işlənmir.'},
+    {k:'tr', q:'Emal vaxtını 20% azaltdım.', a:['I reduced processing time by 20%','I reduced the processing time by 20%'], why:'reduce by — azalmanın həcmi.'},
+    {k:'fill', q:"I'm ___ at working with data.", az:'Məlumatla işləməyi bacarıram.', a:['good'], why:'be good at + -ing.'},
+    {k:'wo', w:["I'm looking for a role",'where I can','build systems.'], a:["I'm looking for a role where I can build systems."], az:'Sistem qura biləcəyim bir vəzifə axtarıram.', why:'a role where — vəzifə təsviri.'},
+    {k:'mc', q:'Müsahibədə hansı cavab daha güclüdür?', o:['My English is not bad.','My English is at an intermediate level.','My English is so-so.'], c:1, why:'Ölçülə bilən cavab gözlənilir.'},
+    {k:'fill', q:'In my current role, I am ___ for monthly reporting.', az:'Hazırkı vəzifəmdə aylıq hesabatlara cavabdehəm.', a:['responsible'], why:'responsible for — cavabdeh.'},
+    {k:'tr', q:'Vaxtınıza görə təşəkkür edirəm.', a:['Thank you for your time','Thank you for your time.'], why:'Müsahibənin bağlanış cümləsi.'},
+    {k:'mc', q:'CV-də sətir necə başlamalıdır?', o:['isimlə','fel ilə','sifətlə'], c:1, why:'managed, reduced, prepared — fel ilə başlayan sətir güclü görünür.'},
+    {k:'fill', q:'I ___ a team of six people.', az:'Altı nəfərlik komandaya rəhbərlik etdim.', a:['managed','led'], why:'CV-də keçmiş zaman və nəticə.'},
+    {k:'wo', w:['Could you tell me','more about','the team?'], a:['Could you tell me more about the team?'], az:'Komanda haqqında daha ətraflı danışa bilərsinizmi?', why:'Müsahibədə sual vermək də qiymətləndirilir.'},
+    {k:'tr', q:'Yeni sistemlər öyrənmək istərdim.', a:['I would like to learn new systems','I would like to learn new systems.'], why:'would like to — nəzakətli istək.'},
+    {k:'fill', q:'I would like to ___ for this position.', az:'Bu vəzifəyə müraciət etmək istərdim.', a:['apply'], why:'apply for — müraciət etmək.'},
+    {k:'mc', q:'«notice period» nədir?', o:['sınaq müddəti','xəbərdarlıq müddəti (işdən çıxma)','məzuniyyət'], c:1, why:'İşdən çıxmazdan əvvəl bildirmə müddəti.'},
+    {k:'fill', q:'What would you say is your main ___?', az:'Əsas güclü tərəfiniz nədir?', a:['strength'], why:'strength — güclü tərəf.'},
+    {k:'tr', q:'Nümunə verə bilərsiniz?', a:['Can you give an example','Could you give an example','Can you give an example?'], why:'Müsahibədə ən çox gələn davam sualı.'},
+    {k:'mc', q:'«Tell me about yourself» sualına nə qədər danışmaq lazımdır?', o:['bütün tərcümeyi-halı','üç cümlə: indi, əvvəl, niyə buradayam','bir söz'], c:1, why:'Qısa və quruluşlu cavab gözlənilir.'},
+    {k:'fill', q:'Last year I ___ our reporting time by 20%.', az:'Keçən il hesabat vaxtımızı 20% azaltdım.', a:['reduced'], why:'reduce by — nəticəni rəqəmlə göstərir.'},
+    {k:'wo', w:['I have five years','of experience','in statistical analysis.'], a:['I have five years of experience in statistical analysis.'], az:'Statistik təhlil sahəsində beş il təcrübəm var.', why:'experience in + sahə.'},
+    {k:'tr', q:'Problemləri erkən tapmağı bacarıram.', a:["I'm good at finding problems early",'I am good at finding problems early'], why:'be good at + -ing.'},
+    {k:'mc', q:'«achievement» sözünün mənası?', o:['nailiyyət','vəzifə','müraciət'], c:0, why:'CV-də nailiyyətlər bölməsi.'}
+  ],
+
+  t8: [
+    {k:'fill', q:'We have ___ your email.', az:'Məktubunuzu aldıq. (rəsmi)', a:['received'], why:'get → receive — rəsmi söz seçimi.'},
+    {k:'mc', q:'Rəsmi məktubda hansı daha uyğundur?', o:['We got your email.','We have received your email.','We took your email.'], c:1, why:'receive — latın kökü, rəsmi üslub.'},
+    {k:'tr', q:'İclas təxirə salınıb.', a:['The meeting has been postponed','The meeting has been postponed.'], why:'put off → postpone.'},
+    {k:'wo', w:['Should you have','any questions,','please let us know.'], a:['Should you have any questions, please let us know.'], az:'Sualınız olarsa, bizə bildirin.', why:'Should you have — rəsmi şərt forması.'},
+    {k:'fill', q:'Please do not ___ to contact us.', az:'Bizimlə əlaqə saxlamaqdan çəkinməyin.', a:['hesitate'], why:'Rəsmi məktubun bağlanış cümləsi.'},
+    {k:'mc', q:'Rəsmi yazıda qısa formalar necə olur?', o:['olduğu kimi qalır','açılır: do not, cannot','ümumiyyətlə işlənmir'], c:1, why:"don't → do not."},
+    {k:'tr', q:'Daha çox vaxt tələb olunur.', a:['More time is required','We require more time','More time is required.'], why:'need → require.'},
+    {k:'fill', q:'We ___ for the delay.', az:'Gecikməyə görə üzr istəyirik.', a:['apologise','apologize'], why:'sorry → apologise.'},
+    {k:'wo', w:['With regard to','your request,','we require further details.'], a:['With regard to your request, we require further details.'], az:'Müraciətinizlə bağlı əlavə məlumat tələb olunur.', why:'With regard to — rəsmi başlanğıc.'},
+    {k:'mc', q:'Hansı cümlə üslub səhvidir?', o:['Dear Sir or Madam, I am writing with regard to...','Dear Sir or Madam, hi! How are you doing?','Hi Leyla, can you check this?'], c:1, why:'Bir məktubda bir ton olmalıdır.'},
+    {k:'fill', q:'It ___ that the figure is incorrect.', az:'Görünür, rəqəm səhvdir.', a:['appears'], why:'It appears that — kəskinliyi azaldır.'},
+    {k:'tr', q:'Cüməyə qədər cavab versəniz, məmnun olarıq.', a:['We would appreciate it if you could reply by Friday','We would appreciate it if you could reply by Friday.'], why:'appreciate it if — rəsmi xahiş.'},
+    {k:'mc', q:'Komanda çatında «I would be grateful if you could» yazmaq necədir?', o:['ən doğru variant','üslub səhvidir — həddən artıq rəsmi','qrammatik səhvdir'], c:1, why:'Üslub hər iki istiqamətdə səhv ola bilər.'},
+    {k:'fill', q:'We do not have the data and are ___ unable to proceed.', az:'Məlumat yoxdur, buna görə davam edə bilmirik.', a:['therefore'], why:'so → therefore.'},
+    {k:'mc', q:'Hansı cümlə daha inamlı səslənir?', o:['I think maybe perhaps it could possibly be wrong.','It appears to be incorrect.','Maybe it is a little bit wrong, I think.'], c:1, why:'Bir yumşaldıcı kifayətdir.'},
+    {k:'tr', q:'Məktubunuzu dünən aldıq.', a:['We received your email yesterday','We received your email yesterday.'], why:'Rəsmi: receive.'},
+    {k:'fill', q:'We would ___ it if you could reply by Friday.', az:'Cüməyə qədər cavab versəniz, məmnun olarıq.', a:['appreciate'], why:'appreciate it if — rəsmi xahiş qəlibi.'},
+    {k:'wo', w:['We would appreciate it','if you could','reply by Friday.'], a:['We would appreciate it if you could reply by Friday.'], az:'Cüməyə qədər cavab versəniz, məmnun olarıq.', why:'Qəlib dəyişmir.'},
+    {k:'mc', q:'«proceed» sözünün mənası?', o:['davam etmək (rəsmi)','dayanmaq','təxirə salmaq'], c:0, why:'go on → proceed.'},
+    {k:'fill', q:'___ details are required.', az:'Əlavə məlumat tələb olunur.', a:['Further'], why:'further — əlavə, sonrakı.'},
+    {k:'tr', q:'Sualınız olarsa, bizə bildirin.', a:['Should you have any questions, please let us know','If you have any questions, please let us know'], why:'Should you have — ən rəsmi forma.'},
+    {k:'mc', q:'«put off» sözünün rəsmi qarşılığı?', o:['postpone','promote','proceed'], c:0, why:'Phrasal verb → latın kökü.'},
+    {k:'fill', q:'We ___ more time.', az:'Daha çox vaxt tələb edirik. (rəsmi)', a:['require'], why:'need → require.'},
+    {k:'tr', q:'Bizimlə əlaqə saxlamaqdan çəkinməyin.', a:['Please do not hesitate to contact us','Do not hesitate to contact us'], why:'Rəsmi bağlanış.'},
+    {k:'mc', q:'Bu modulun əsas fikri nədir?', o:['həmişə rəsmi yazmaq','üslubu vəziyyətə uyğunlaşdırmaq','heç vaxt qısa forma işlətməmək'], c:1, why:'Rəsmi üslub həmişə daha yaxşı demək deyil.'}
+  ],
+  r1: [
+    {k:'fill', q:'___ Mr Aliyev,', az:'Hörmətli cənab Əliyev,', a:['Dear'], why:'İş məktubunun yeganə normal açılışı.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['I am agree with you.','I agree with you.','I am agreed.'], c:1, why:'agree özü feldir.'},
+    {k:'tr', q:'Hesabatı göndərə bilərsinizmi?', a:['Could you send the report','Can you send the report','Could you send the report?'], why:'Xahiş sual formasına salınır.'},
+    {k:'wo', w:['Would you mind','sending it','again?'], a:['Would you mind sending it again?'], az:'Zəhmət olmasa, bir də göndərərsinizmi?', why:'mind + -ing.'},
+    {k:'fill', q:'I am writing ___ ask about the report.', az:'Hesabatla bağlı soruşmaq üçün yazıram.', a:['to'], why:'Məqsəd: to + fel.'},
+    {k:'mc', q:'Telefonda özünü necə təqdim edirsən?', o:['I am Esmira.','This is Esmira.','Here Esmira.'], c:1, why:'Zəngdə This is / ... speaking.'},
+    {k:'tr', q:'Təəssüf ki, gələ bilməyəcəyəm.', a:["I'm afraid I won't be able to come",'I am afraid I will not be able to come'], why:"I'm afraid — imtinanı yumşaldır."},
+    {k:'fill', q:'Sorry, could you ___ that?', az:'Bağışlayın, təkrar edə bilərsiniz?', a:['repeat'], why:'Zəngdə eşitmədikdə.'},
+    {k:'mc', q:'Adını bilmədiyin adama yazdın. Bağlanış?', o:['Yours sincerely','Yours faithfully','Best'], c:1, why:'Ad məlum deyilsə — faithfully.'},
+    {k:'wo', w:['Sorry, can I','just add','something?'], a:['Sorry, can I just add something?'], az:'Bağışlayın, bir şey əlavə edə bilərəm?', why:'İclasda söz almaq.'},
+    {k:'tr', q:'Mən başqa cür görürəm.', a:['I see it differently','I see it differently.'], why:'Yumşaq etiraz.'},
+    {k:'fill', q:'Please find ___ the report.', az:'Hesabatı əlavədə göndərirəm.', a:['attached'], why:'find attached — dəyişməz.'},
+    {k:'mc', q:'Hansı cümlə telefonda kobud səslənir?', o:["Who's calling, please?",'Who are you?','Could I ask who is calling?'], c:1, why:'Sözbəsöz tərcümə kobud çıxır.'},
+    {k:'fill', q:'Could you ___ on a moment?', az:'Bir az gözləyə bilərsiniz?', a:['hold'], why:'hold on — telefonda gözləmək.'},
+    {k:'tr', q:'Yekunlaşdırsaq, üç məsələdə razılaşdıq.', a:['To sum up, we agreed on three things','So, to sum up, we agreed on three things'], why:'sum up — yekunlaşdırmaq.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['Would you mind to send it?','Would you mind sending it?','Would you mind send it?'], c:1, why:'mind + -ing.'},
+    {k:'fill', q:'I would be ___ if you could confirm.', az:'Təsdiqləsəniz, minnətdar olaram.', a:['grateful'], why:'Rəsmi xahiş qəlibi.'},
+    {k:'wo', w:['Let me just check','and get back','to you.'], a:['Let me just check and get back to you.'], az:'Yoxlayıb sizə qayıdım.', why:'get back to you.'},
+    {k:'tr', q:'Bu, yaxşı fikirdir.', a:["That's a good point",'That is a good point'], why:'point — fikir, məqam.'},
+    {k:'mc', q:'Həmkarınla razı deyilsən. Hansı daha yaxşıdır?', o:['You are wrong.','I see it differently.','That is false.'], c:1, why:'Müzakirəni açıq saxlayır.'}
+  ],
+
+  r2: [
+    {k:'fill', q:'Sales increased ___ 10%.', az:'Satış 10% artdı.', a:['by'], why:'Dəyişmənin həcmi — by.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['We received many informations.','We received a lot of information.','We received informations.'], c:1, why:'information sayılmayandır.'},
+    {k:'tr', q:'Müəyyən edildi ki, qeydlərin 12%-i natamamdır.', a:['It was found that 12% of records were incomplete','It was found that 12% of the records were incomplete'], why:'Hesabatın passiv qəlibi.'},
+    {k:'wo', w:['I have five years','of experience','in statistical analysis.'], a:['I have five years of experience in statistical analysis.'], az:'Statistik təhlil sahəsində beş il təcrübəm var.', why:'years of experience.'},
+    {k:'fill', q:'I have ___ working here since 2021.', az:'2021-ci ildən bəri burada işləyirəm.', a:['been'], why:'since + Present Perfect Continuous.'},
+    {k:'mc', q:'Rəsmi məktubda hansı daha uyğundur?', o:['We got your email.','We have received your email.','We took your email.'], c:1, why:'get → receive.'},
+    {k:'tr', q:'Növbəti slayda keçək.', a:["Let's move on to the next slide","Let us move on to the next slide"], why:'move on to — keçid.'},
+    {k:'fill', q:'___ this slide you can see the data.', az:'Bu slaydda məlumatı görə bilərsiniz.', a:['On'], why:'Slayd səthdir — on.'},
+    {k:'mc', q:'Hansı düzgündür?', o:['According to me, it is good.','In my opinion, it is good.','To me opinion, it is good.'], c:1, why:'According to — başqasına istinad.'},
+    {k:'wo', w:['Should you have','any questions,','please let us know.'], a:['Should you have any questions, please let us know.'], az:'Sualınız olarsa, bizə bildirin.', why:'Rəsmi şərt forması.'},
+    {k:'tr', q:'Emal vaxtını 20% azaltdım.', a:['I reduced processing time by 20%','I reduced the processing time by 20%'], why:'reduce by — həcm.'},
+    {k:'fill', q:'The data ___ that the trend will continue.', az:'Məlumat göstərir ki, meyil davam edəcək.', a:['suggests'], why:'Ehtiyatlı iddia.'},
+    {k:'mc', q:'CV-də sətir necə başlamalıdır?', o:['isimlə','fel ilə','sifətlə'], c:1, why:'managed, reduced, prepared.'},
+    {k:'fill', q:'Please do not ___ to contact us.', az:'Bizimlə əlaqə saxlamaqdan çəkinməyin.', a:['hesitate'], why:'Rəsmi bağlanış.'},
+    {k:'tr', q:'İkinci rübdə kəskin azalma oldu.', a:['There was a sharp fall in the second quarter','There was a sharp decrease in the second quarter'], why:'sharp fall.'},
+    {k:'mc', q:'Hansı müsahibə cavabı daha güclüdür?', o:['My English is not bad.','My English is at an intermediate level.','My English is normal.'], c:1, why:'Ölçülə bilən cavab.'},
+    {k:'fill', q:'This ___ an increase of 8%.', az:'Bu, 8% artım deməkdir.', a:['represents'], why:'represent — ifadə etmək.'},
+    {k:'wo', w:['With regard to','your request,','we require further details.'], a:['With regard to your request, we require further details.'], az:'Müraciətinizlə bağlı əlavə məlumat tələb olunur.', why:'Rəsmi başlanğıc.'},
+    {k:'tr', q:'İclas təxirə salınıb.', a:['The meeting has been postponed','The meeting has been postponed.'], why:'put off → postpone.'},
+    {k:'mc', q:'Üslubu necə seçmək lazımdır?', o:['həmişə ən rəsmi','qarşı tərəfin tonuna uyğun','həmişə qeyri-rəsmi'], c:1, why:'Hər iki istiqamətdə səhv mümkündür.'}
+  ],
+};
+
+
+/* ---------- bazanı nizamlayan köməkçilər ---------- */
+// Determinik: eyni sual həmişə eyni nəticəni verir, ona görə PDF ilə veb üst-üstə düşür.
+function hsh(s){ let h = 2166136261; for (let i = 0; i < s.length; i++){
+  h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h; }
+
+// Söz kartlarını qarışdırır — cümlə sırası açıq qalmasın.
+function scramble(w, seed){
+  if (w.length < 2) return w.slice();
+  const a = w.slice();
+  let r = hsh(seed) || 1;
+  const next = () => (r = Math.imul(r ^ (r >>> 15), 2246822507) >>> 0);
+  for (let i = a.length - 1; i > 0; i--){
+    const j = next() % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  // ilk söz orijinalla üst-üstə düşməsin
+  if (a[0] === w[0] && a.length > 1){
+    const k = 1 + (next() % (a.length - 1));
+    [a[0], a[k]] = [a[k], a[0]];
+  }
+  return a;
+}
+
+// Variantları fırladır: düzgün cavab sualın özündən asılı xanaya düşür.
+function spread(q){
+  const n = q.o.length;
+  if (n < 2) return;
+  const target = hsh(q.q + '|' + q.o.join('|')) % n;
+  const s = (q.c - target + n) % n;
+  if (!s) { q.c = target; return; }
+  q.o = q.o.slice(s).concat(q.o.slice(0, s));
+  q.c = target;
+}
+
+// Tipləri qarışdırır: boşluq / test / tərcümə / söz sırası növbəsi əvvəlcədən bilinməsin.
+Object.keys(TASKS).forEach(id => {
+  const a = TASKS[id];
+  let r = hsh(id + '|' + a.length) || 1;
+  const nx = () => (r = Math.imul(r ^ (r >>> 15), 2246822507) >>> 0);
+  for (let i = a.length - 1; i > 0; i--){ const j = nx() % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  // eyni tipdən üçdən çox ardıcıl gəlməsin
+  for (let i = 2; i < a.length; i++){
+    if (a[i].k === a[i-1].k && a[i].k === a[i-2].k){
+      const j = a.findIndex((x, k) => k > i && x.k !== a[i].k);
+      if (j > 0) { [a[i], a[j]] = [a[j], a[i]]; }
+    }
+  }
+  // yumşaq başlanğıc: birinci sual boşluq doldurma olsun
+  const f = a.findIndex(x => x.k === 'fill');
+  if (f > 0) { [a[0], a[f]] = [a[f], a[0]]; }
+});
+
+Object.keys(TASKS).forEach(id => {
+  let p1 = -1, p2 = -1;                       // son iki cavab xanası
+  TASKS[id].forEach((q, i) => {
+    if (q.k === 'mc'){
+      spread(q);
+      if (q.c === p1 && q.c === p2){          // üç dəfə ardıcıl eyni olmasın
+        const n = q.o.length;
+        const t = (q.c + 1) % n;
+        const s = (q.c - t + n) % n;
+        q.o = q.o.slice(s).concat(q.o.slice(0, s));
+        q.c = t;
+      }
+      p2 = p1; p1 = q.c;
+    }
+    if (q.k === 'wo') q.w = scramble(q.w, (q.a && q.a[0]) || q.az || String(i));
+  });
+});
+
+/* ---------- qurma ---------- */
+const mix = a => { const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]]; }
+  return b.join('|') === a.join('|') && b.length > 1 ? mix(a) : b; };
+
+const norm = s => s.trim().toLowerCase()
+  .replace(/[.!?]+$/,'').replace(/[’ʼ´`]/g,"'").replace(/\s+/g,' ');
+
+function build(id){
+  const host = document.getElementById(id);
+  host.innerHTML = TASKS[id].map((q,i) => {
+    let body;
+    if (q.k === 'fill'){
+      body = `<div class="qt"><span class="n">${i+1}.</span> ${q.q.replace('___',
+        `<input class="fill" data-i="${i}" autocomplete="off" aria-label="Cavab ${i+1}">`)}
+        ${q.az ? `<span class="az">${q.az}</span>` : ''}</div>`;
+    } else if (q.k === 'tr'){
+      body = `<div class="qt"><span class="n">${i+1}.</span>
+        <span class="big">İngiliscəyə çevirin: <b>${q.q}</b></span>
+        <input class="fill wide" data-i="${i}" autocomplete="off"
+          placeholder="ingiliscə yazın" aria-label="Tərcümə ${i+1}"></div>`;
+    } else if (q.k === 'wo'){
+      body = `<div class="qt"><span class="n">${i+1}.</span>
+        <span class="big">Cümləni düzün: <b>${q.az}</b></span></div>
+        <div class="wo" data-wo="${i}">
+          <div class="slot" data-ph="Sözləri sıra ilə seçin"></div>
+          <div class="bank">${q.w.map(w =>
+            `<button type="button" class="chipw">${w}</button>`).join('')}</div>
+        </div>`;
+    } else {
+      body = `<div class="qt"><span class="n">${i+1}.</span> <span class="big">${q.q}</span></div>
+        <div class="opts">${q.o.map((o,j) =>
+          `<button class="opt" data-i="${i}" data-j="${j}">${o}</button>`).join('')}</div>`;
+    }
+    return `<div class="q" data-q="${i}">${body}<div class="fb" data-fb="${i}"></div></div>`;
+  }).join('');
+
+  host.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    const i = +b.dataset.i, j = +b.dataset.j, q = TASKS[id][i];
+    const row = host.querySelector(`[data-q="${i}"]`);
+    const opts = row.querySelectorAll('.opt');
+    opts.forEach(x => { x.disabled = true; x.classList.remove('ok','no'); });
+    opts[q.c].classList.add('ok');
+    if (j !== q.c) b.classList.add('no');
+    say(host, i, j === q.c, q.why);
+    tally(id);
+  }));
+
+  host.querySelectorAll('.wo').forEach(wo => {
+    const slot = wo.querySelector('.slot'), bank = wo.querySelector('.bank');
+    wo.addEventListener('click', e => {
+      const c = e.target.closest('.chipw');
+      if (!c) return;
+      (c.parentElement === bank ? slot : bank).appendChild(c);
+      wo.classList.remove('ok','no');
+      wo.parentElement.querySelector('.fb').classList.remove('show');
+    });
+  });
+
+  host.querySelectorAll('input.fill').forEach(el =>
+    el.addEventListener('keydown', e => { if (e.key === 'Enter') check(id); }));
+}
+
+function say(host, i, ok, why){
+  const fb = host.querySelector(`[data-fb="${i}"]`);
+  fb.className = 'fb show ' + (ok ? 'ok' : 'no');
+  fb.innerHTML = (ok ? '✓ Düzdür. ' : '✕ Səhvdir. ') + `<i>${why}</i>`;
+}
+
+function check(id){
+  const host = document.getElementById(id);
+  TASKS[id].forEach((q,i) => {
+    if (q.k === 'mc') return;
+    if (q.k === 'wo'){
+      const wo = host.querySelector(`[data-wo="${i}"]`);
+      const v = norm([...wo.querySelectorAll('.slot .chipw')]
+        .map(c => c.textContent).join(' '));
+      if (!v) return;
+      const ok = q.a.some(a => norm(a) === v);
+      wo.classList.toggle('ok', ok); wo.classList.toggle('no', !ok);
+      say(host, i, ok, ok ? q.why : `Düzgün cavab: <b>${q.a[0]}</b> — ${q.why}`);
+      return;
+    }
+    const el = host.querySelector(`input[data-i="${i}"]`);
+    const v = norm(el.value);
+    if (!v) return;
+    const ok = q.a.some(a => norm(a) === v);
+    el.classList.toggle('ok', ok); el.classList.toggle('no', !ok);
+    say(host, i, ok, ok ? q.why : `Düzgün cavab: <b>${q.a[0]}</b> — ${q.why}`);
+  });
+  tally(id);
+}
+
+function tally(id){
+  const host = document.getElementById(id), T = TASKS[id];
+  let done = 0, right = 0;
+  T.forEach((q,i) => {
+    const fb = host.querySelector(`[data-fb="${i}"]`);
+    if (!fb.classList.contains('show')) return;
+    done++; if (fb.classList.contains('ok')) right++;
+  });
+  document.getElementById('s-' + id).innerHTML =
+    done ? `<b>${right}</b> / ${done} düzgün` : '';
+  if (done === T.length) mark(id, right === T.length);
+}
+
+function reset(id){
+  build(id);
+  document.getElementById('s-' + id).innerHTML = '';
+}
+
+/* ---------- indeks nişanı (yalnız bu brauzerdə saxlanır) ---------- */
+const KEY = 'ls-i̇ş-done', SEC = {};
+Object.keys(TASKS).forEach(id => {
+  const s = document.getElementById(id)?.closest('section');
+  if (s) SEC[id] = '#' + s.id;
+});
+function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e){ return {}; } }
+function mark(id, full){
+  if (!full) return;
+  document.querySelector(`.idx a[href="${SEC[id]}"]`)?.classList.add('done');
+  try { const s = load(); s[id] = 1; localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){}
+}
+Object.keys(load()).forEach(id =>
+  document.querySelector(`.idx a[href="${SEC[id]}"]`)?.classList.add('done'));
+
+/* ---------- qoşmalar ---------- */
+Object.keys(TASKS).forEach(build);
+document.querySelectorAll('[data-check]').forEach(b =>
+  b.addEventListener('click', () => check(b.dataset.check)));
+document.querySelectorAll('[data-reset]').forEach(b =>
+  b.addEventListener('click', () => reset(b.dataset.reset)));
+
+const navbtn = document.getElementById('navbtn'), idx = document.getElementById('idx');
+navbtn.addEventListener('click', () => {
+  const open = idx.classList.toggle('open');
+  navbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+document.querySelectorAll('.idx a.live').forEach(a =>
+  a.addEventListener('click', () => { idx.classList.remove('open');
+    navbtn.setAttribute('aria-expanded','false'); }));
+
+/* oxunan dərsi indeksdə işarələ */
+const io = new IntersectionObserver(es => {
+  es.forEach(e => {
+    if (!e.isIntersecting) return;
+    document.querySelectorAll('.idx a').forEach(a => a.classList.remove('on'));
+    document.querySelector(`.idx a[href="#${e.target.id}"]`)?.classList.add('on');
+  });
+}, { rootMargin: '-25% 0px -65% 0px' });
+document.querySelectorAll('main section').forEach(s => io.observe(s));
+
+/* ---------- səsləndirmə (en-GB) ---------- */
+(function(){
+  if (!('speechSynthesis' in window)) return;
+  var synth = window.speechSynthesis, voice = null, armed = false;
+  var ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">' +
+    '<path d="M8.4 2.6 5 5.4H2.4v5.2H5l3.4 2.8z"/>' +
+    '<path d="M11 5.6a3.4 3.4 0 0 1 0 4.8"/><path d="M12.9 3.6a6.1 6.1 0 0 1 0 8.8"/></svg>';
+
+  function pick(){
+    var v = [];
+    try { v = synth.getVoices() || []; } catch (e) { return false; }
+    if (!v.length) return false;
+    var en = v.filter(function(x){ return /^en(-|_|$)/i.test(x.lang || ''); });
+    if (!en.length) return false;
+    voice = en.filter(function(x){ return /^en[-_]GB/i.test(x.lang); })[0] ||
+            en.filter(function(x){ return /^en[-_](AU|IE|NZ|ZA)/i.test(x.lang); })[0] ||
+            en[0];
+    return true;
+  }
+  function arm(){ if (!armed && pick()) { armed = true; document.documentElement.classList.add('tts'); } }
+
+  function deck(el){
+    var t = (el.textContent || '').replace(/→/g, '.').replace(/\s+/g, ' ').trim();
+    if (!t || el.querySelector('.say')) return;
+    var b = document.createElement('button');
+    b.className = 'say'; b.type = 'button';
+    b.setAttribute('aria-label', 'Tələffüzü dinlə'); b.title = 'Tələffüzü dinlə';
+    b.innerHTML = ICON;
+    b.setAttribute('data-say', t);
+    el.appendChild(b);
+  }
+  ['.words .w', '.ex .row .en', '.bub .en'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(deck);
+  });
+
+  document.addEventListener('click', function(ev){
+    var b = ev.target && ev.target.closest ? ev.target.closest('.say') : null;
+    if (!b) return;
+    ev.preventDefault(); ev.stopPropagation();
+    try {
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(b.getAttribute('data-say'));
+      if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = 'en-GB'; }
+      u.rate = 0.92; u.pitch = 1;
+      b.classList.add('on');
+      u.onend = u.onerror = function(){ b.classList.remove('on'); };
+      synth.speak(u);
+    } catch (e) { b.classList.remove('on'); }
+  });
+
+  arm();
+  try { synth.onvoiceschanged = arm; } catch (e) {}
+  setTimeout(arm, 400); setTimeout(arm, 1400);
+})();
+</script>
+
+</body>
+</html>
